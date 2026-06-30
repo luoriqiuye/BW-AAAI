@@ -1,0 +1,569 @@
+{
+  "book_name": "012_guan_chang_xian_xing_ji",
+  "group_id": "group_005",
+  "source_group_dir": "split_clip_data/012_guan_chang_xian_xing_ji/_vlm_refined_strict_clips/group_005",
+  "group_metadata_path": "metadata/groups/012_guan_chang_xian_xing_ji/group_005.json",
+  "num_clips": 10,
+  "clips": [
+    {
+      "sample_id": "sample_000935",
+      "clip_id": "clip_001",
+      "original_clip_id": "group_005__clip_001",
+      "source_image": "split_clip_data/012_guan_chang_xian_xing_ji/_vlm_refined_strict_clips/group_005/clip_001/panel_001.png",
+      "target_reference_image": "split_clip_data/012_guan_chang_xian_xing_ji/_vlm_refined_strict_clips/group_005/clip_001/panel_002.png",
+      "source_caption_en": "Two individuals converse near a table, one holding a document and the other gesturing with a fan.",
+      "target_caption_en": "Two individuals examine a document on the table, one pointing at it while the other gesturing approval.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Cap-wearing individual",
+          "type": "main_character",
+          "description": "A person wearing a cap and traditional attire, interacting with another individual.",
+          "visual_features": [
+            "cap",
+            "traditional attire",
+            "engaged in conversation"
+          ],
+          "expected_target_role": "main_character"
+        },
+        {
+          "entity_id": "char_02",
+          "name": "Queue-haired individual",
+          "type": "main_character",
+          "description": "A person with a queue hairstyle holding a fan, engaged in a discussion.",
+          "visual_features": [
+            "queue hairstyle",
+            "traditional attire",
+            "gesturing"
+          ],
+          "expected_target_role": "main_character"
+        },
+        {
+          "entity_id": "obj_01",
+          "name": "Main table",
+          "type": "prop",
+          "description": "A wooden table with various items placed on it, centrally located.",
+          "visual_features": [
+            "wooden structure",
+            "items placed"
+          ],
+          "expected_target_role": "prop"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nTwo individuals converse near a table, one holding a document and the other gesturing with a fan.\n\nTarget panel description:\nTwo individuals examine a document on the table, one pointing at it while the other gesturing approval.\n\nPreserve the following recurring entities from the previous panel:\n1. Cap-wearing individual: A person wearing a cap and traditional attire, interacting with another individual.. Visual features: cap; traditional attire; engaged in conversation. Expected role in next panel: main_character\n2. Queue-haired individual: A person with a queue hairstyle holding a fan, engaged in a discussion.. Visual features: queue hairstyle; traditional attire; gesturing. Expected role in next panel: main_character\n3. Main table: A wooden table with various items placed on it, centrally located.. Visual features: wooden structure; items placed. Expected role in next panel: prop\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: Two individuals examine a document on the table, one pointing at it while the other gesturing approval. Keep these shared entities recognizable: Cap-wearing individual, Queue-haired individual, Main table. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/012_guan_chang_xian_xing_ji/_vlm_refined_strict_clips/group_005/clip_001/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_000936",
+      "clip_id": "clip_002",
+      "original_clip_id": "group_005__clip_002",
+      "source_image": "split_clip_data/012_guan_chang_xian_xing_ji/_vlm_refined_strict_clips/group_005/clip_002/panel_001.png",
+      "target_reference_image": "split_clip_data/012_guan_chang_xian_xing_ji/_vlm_refined_strict_clips/group_005/clip_002/panel_002.png",
+      "source_caption_en": "A man examines coins on a table while another man is speaking beside him in a busy environment.",
+      "target_caption_en": "More individuals have gathered around the table as discussions continue and coins are added to the scene.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "man examining coins",
+          "type": "main_character",
+          "description": "The character sitting at the table, paying attention to the coins in front of him.",
+          "visual_features": [
+            "short hair",
+            "wears traditional clothing",
+            "examining coins on a table"
+          ],
+          "expected_target_role": "active participant in the discussion"
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "table with items",
+          "type": "scene_landmark",
+          "description": "The table around which action and discussion occur, featuring stacks of coins and documents.",
+          "visual_features": [
+            "rectangular shape",
+            "legs visible underneath",
+            "placed with tools and objects on top"
+          ],
+          "expected_target_role": "central set piece for the action"
+        },
+        {
+          "entity_id": "obj_01",
+          "name": "coins",
+          "type": "prop",
+          "description": "Multiple stacks and groups of coins placed on the table, subject of examination.",
+          "visual_features": [
+            "cylindrical stacks",
+            "spread and stacked on table surface"
+          ],
+          "expected_target_role": "to represent valuables or currency"
+        },
+        {
+          "entity_id": "supp_01",
+          "name": "man gesturing",
+          "type": "supporting_character",
+          "description": "A character interacting and gesturing, contributing to the events discussed.",
+          "visual_features": [
+            "balding with spectacles",
+            "wearing traditional clothing"
+          ],
+          "expected_target_role": "active participant in the discussion, gesturing"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA man examines coins on a table while another man is speaking beside him in a busy environment.\n\nTarget panel description:\nMore individuals have gathered around the table as discussions continue and coins are added to the scene.\n\nPreserve the following recurring entities from the previous panel:\n1. man examining coins: The character sitting at the table, paying attention to the coins in front of him.. Visual features: short hair; wears traditional clothing; examining coins on a table. Expected role in next panel: active participant in the discussion\n2. table with items: The table around which action and discussion occur, featuring stacks of coins and documents.. Visual features: rectangular shape; legs visible underneath; placed with tools and objects on top. Expected role in next panel: central set piece for the action\n3. coins: Multiple stacks and groups of coins placed on the table, subject of examination.. Visual features: cylindrical stacks; spread and stacked on table surface. Expected role in next panel: to represent valuables or currency\n4. man gesturing: A character interacting and gesturing, contributing to the events discussed.. Visual features: balding with spectacles; wearing traditional clothing. Expected role in next panel: active participant in the discussion, gesturing\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: More individuals have gathered around the table as discussions continue and coins are added to the scene. Keep these shared entities recognizable: man examining coins, table with items, coins, man gesturing. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/012_guan_chang_xian_xing_ji/_vlm_refined_strict_clips/group_005/clip_002/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_000937",
+      "clip_id": "clip_003",
+      "original_clip_id": "group_005__clip_003",
+      "source_image": "split_clip_data/012_guan_chang_xian_xing_ji/_vlm_refined_strict_clips/group_005/clip_003/panel_001.png",
+      "target_reference_image": "split_clip_data/012_guan_chang_xian_xing_ji/_vlm_refined_strict_clips/group_005/clip_003/panel_002.png",
+      "source_caption_en": "A group of people stand outdoors under a tree, with one man bowing and another observing from behind a pillar.",
+      "target_caption_en": "Indoors, two figures converse while holding objects, with other characters interacting in the background near ornate decorations.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Main figure with ornate robe and hat",
+          "type": "main_character",
+          "description": "Primary figure appearing prominently in both outdoor and indoor settings, performing actions.",
+          "visual_features": [
+            "long robe",
+            "decorative hat",
+            "distinctive stance",
+            "ornate detailing on clothing"
+          ],
+          "expected_target_role": "Interact with other characters in focus"
+        },
+        {
+          "entity_id": "supp_01",
+          "name": "Bowing individual in decorated attire",
+          "type": "supporting_character",
+          "description": "Secondary figure interacting with the main character while maintaining a stance of deference.",
+          "visual_features": [
+            "ornate robe",
+            "decorative hat",
+            "bowing gestures"
+          ],
+          "expected_target_role": "Exhibit deference and interact with the main character"
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Supporting architectural pillar",
+          "type": "background_entity",
+          "description": "Structural elements providing context, distinctly visible in both outdoor porch and indoor room.",
+          "visual_features": [
+            "vertical columns"
+          ],
+          "expected_target_role": "Define the boundaries of the settings"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA group of people stand outdoors under a tree, with one man bowing and another observing from behind a pillar.\n\nTarget panel description:\nIndoors, two figures converse while holding objects, with other characters interacting in the background near ornate decorations.\n\nPreserve the following recurring entities from the previous panel:\n1. Main figure with ornate robe and hat: Primary figure appearing prominently in both outdoor and indoor settings, performing actions.. Visual features: long robe; decorative hat; distinctive stance; ornate detailing on clothing. Expected role in next panel: Interact with other characters in focus\n2. Bowing individual in decorated attire: Secondary figure interacting with the main character while maintaining a stance of deference.. Visual features: ornate robe; decorative hat; bowing gestures. Expected role in next panel: Exhibit deference and interact with the main character\n3. Supporting architectural pillar: Structural elements providing context, distinctly visible in both outdoor porch and indoor room.. Visual features: vertical columns. Expected role in next panel: Define the boundaries of the settings\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: Indoors, two figures converse while holding objects, with other characters interacting in the background near ornate decorations. Keep these shared entities recognizable: Main figure with ornate robe and hat, Bowing individual in decorated attire, Supporting architectural pillar. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/012_guan_chang_xian_xing_ji/_vlm_refined_strict_clips/group_005/clip_003/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_000938",
+      "clip_id": "clip_004",
+      "original_clip_id": "group_005__clip_004",
+      "source_image": "split_clip_data/012_guan_chang_xian_xing_ji/_vlm_refined_strict_clips/group_005/clip_004/panel_001.png",
+      "target_reference_image": "split_clip_data/012_guan_chang_xian_xing_ji/_vlm_refined_strict_clips/group_005/clip_004/panel_002.png",
+      "source_caption_en": "Several individuals are seated around a table engaged in a meeting, while another person wearing a traditional outfit appears to be addressing them.",
+      "target_caption_en": "The group continues their discussion while a meal is served and individuals partake in eating at the table.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Speaker in traditional attire",
+          "type": "main_character",
+          "description": "An individual wearing traditional attire is addressing others in both panels.",
+          "visual_features": [
+            "wearing traditional outfit",
+            "standing"
+          ],
+          "expected_target_role": "main_character"
+        },
+        {
+          "entity_id": "grp_01",
+          "name": "Seated group",
+          "type": "crowd",
+          "description": "A group of seated individuals at a table present in both panels.",
+          "visual_features": [
+            "seated",
+            "engaged in communication and dining"
+          ],
+          "expected_target_role": "crowd"
+        },
+        {
+          "entity_id": "obj_01",
+          "name": "Dining table",
+          "type": "prop",
+          "description": "A rectangular table visible in both panels where the group is seated.",
+          "visual_features": [
+            "rectangular shape",
+            "central in layout"
+          ],
+          "expected_target_role": "prop"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nSeveral individuals are seated around a table engaged in a meeting, while another person wearing a traditional outfit appears to be addressing them.\n\nTarget panel description:\nThe group continues their discussion while a meal is served and individuals partake in eating at the table.\n\nPreserve the following recurring entities from the previous panel:\n1. Speaker in traditional attire: An individual wearing traditional attire is addressing others in both panels.. Visual features: wearing traditional outfit; standing. Expected role in next panel: main_character\n2. Seated group: A group of seated individuals at a table present in both panels.. Visual features: seated; engaged in communication and dining. Expected role in next panel: crowd\n3. Dining table: A rectangular table visible in both panels where the group is seated.. Visual features: rectangular shape; central in layout. Expected role in next panel: prop\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The group continues their discussion while a meal is served and individuals partake in eating at the table. Keep these shared entities recognizable: Speaker in traditional attire, Seated group, Dining table. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/012_guan_chang_xian_xing_ji/_vlm_refined_strict_clips/group_005/clip_004/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_000939",
+      "clip_id": "clip_005",
+      "original_clip_id": "group_005__clip_005",
+      "source_image": "split_clip_data/012_guan_chang_xian_xing_ji/_vlm_refined_strict_clips/group_005/clip_005/panel_001.png",
+      "target_reference_image": "split_clip_data/012_guan_chang_xian_xing_ji/_vlm_refined_strict_clips/group_005/clip_005/panel_002.png",
+      "source_caption_en": "The man pours water into a bowl while onlookers stand by.",
+      "target_caption_en": "The seated man converses while others listen attentively near the table.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Man with spectacles",
+          "type": "main_character",
+          "description": "An older individual wearing spectacles and interacting actively with others in the scenes.",
+          "visual_features": [
+            "spectacles",
+            "simplistic clothing",
+            "seated stance in second panel"
+          ],
+          "expected_target_role": "main_character"
+        },
+        {
+          "entity_id": "supp_01",
+          "name": "Man with hat and cultural attire",
+          "type": "supporting_character",
+          "description": "A figure in cultural attire, participating notably in both panels.",
+          "visual_features": [
+            "traditional hat",
+            "robe-like outfit",
+            "observer stance"
+          ],
+          "expected_target_role": "supporting_character"
+        },
+        {
+          "entity_id": "obj_01",
+          "name": "Wooden table",
+          "type": "prop",
+          "description": "A distinct table structure supporting interaction in both panels.",
+          "visual_features": [
+            "smooth surface",
+            "family setting",
+            "central to conversation"
+          ],
+          "expected_target_role": "prop"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nThe man pours water into a bowl while onlookers stand by.\n\nTarget panel description:\nThe seated man converses while others listen attentively near the table.\n\nPreserve the following recurring entities from the previous panel:\n1. Man with spectacles: An older individual wearing spectacles and interacting actively with others in the scenes.. Visual features: spectacles; simplistic clothing; seated stance in second panel. Expected role in next panel: main_character\n2. Man with hat and cultural attire: A figure in cultural attire, participating notably in both panels.. Visual features: traditional hat; robe-like outfit; observer stance. Expected role in next panel: supporting_character\n3. Wooden table: A distinct table structure supporting interaction in both panels.. Visual features: smooth surface; family setting; central to conversation. Expected role in next panel: prop\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The seated man converses while others listen attentively near the table. Keep these shared entities recognizable: Man with spectacles, Man with hat and cultural attire, Wooden table. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/012_guan_chang_xian_xing_ji/_vlm_refined_strict_clips/group_005/clip_005/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_000940",
+      "clip_id": "clip_006",
+      "original_clip_id": "group_005__clip_006",
+      "source_image": "split_clip_data/012_guan_chang_xian_xing_ji/_vlm_refined_strict_clips/group_005/clip_006/panel_001.png",
+      "target_reference_image": "split_clip_data/012_guan_chang_xian_xing_ji/_vlm_refined_strict_clips/group_005/clip_006/panel_002.png",
+      "source_caption_en": "A group of villagers carrying baskets and goods walks along a forest path, some individuals attending to a seated elderly person with a child in a basket.",
+      "target_caption_en": "The villagers proceed, with one person interacting with a standing child, while another elderly individual rests near a basket as others carry larger loads.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Seated Elderly",
+          "type": "main_character",
+          "description": "A seated elderly character interacting with items.",
+          "visual_features": [
+            "Sitting posture",
+            "Older individual",
+            "Engaged in action"
+          ],
+          "expected_target_role": "Sitting and holding position."
+        },
+        {
+          "entity_id": "supp_01",
+          "name": "Person Carrying Child",
+          "type": "supporting_character",
+          "description": "The individual holding a basket with a child inside.",
+          "visual_features": [
+            "Holding basket",
+            "Child seated"
+          ],
+          "expected_target_role": "Carrying child."
+        },
+        {
+          "entity_id": "grp_01",
+          "name": "Villager Group",
+          "type": "crowd",
+          "description": "Group of villagers traveling together.",
+          "visual_features": [
+            "Multiple individuals",
+            "Walking path"
+          ],
+          "expected_target_role": "Movement and carrying."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA group of villagers carrying baskets and goods walks along a forest path, some individuals attending to a seated elderly person with a child in a basket.\n\nTarget panel description:\nThe villagers proceed, with one person interacting with a standing child, while another elderly individual rests near a basket as others carry larger loads.\n\nPreserve the following recurring entities from the previous panel:\n1. Seated Elderly: A seated elderly character interacting with items.. Visual features: Sitting posture; Older individual; Engaged in action. Expected role in next panel: Sitting and holding position.\n2. Person Carrying Child: The individual holding a basket with a child inside.. Visual features: Holding basket; Child seated. Expected role in next panel: Carrying child.\n3. Villager Group: Group of villagers traveling together.. Visual features: Multiple individuals; Walking path. Expected role in next panel: Movement and carrying.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The villagers proceed, with one person interacting with a standing child, while another elderly individual rests near a basket as others carry larger loads. Keep these shared entities recognizable: Seated Elderly, Person Carrying Child, Villager Group. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/012_guan_chang_xian_xing_ji/_vlm_refined_strict_clips/group_005/clip_006/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_000941",
+      "clip_id": "clip_007",
+      "original_clip_id": "group_005__clip_007",
+      "source_image": "split_clip_data/012_guan_chang_xian_xing_ji/_vlm_refined_strict_clips/group_005/clip_007/panel_001.png",
+      "target_reference_image": "split_clip_data/012_guan_chang_xian_xing_ji/_vlm_refined_strict_clips/group_005/clip_007/panel_002.png",
+      "source_caption_en": "A group of individuals converses inside a room as one holds a paper and another approaches a distinctive door.",
+      "target_caption_en": "The scene progresses with the entrance of a distinguished person engaging in a greeting while others continue their interactions.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Man with long tunic at the door",
+          "type": "main_character",
+          "description": "A man wearing a tunic standing next to the distinctive patterned door",
+          "visual_features": [
+            "long tunic",
+            "near door in both panels"
+          ],
+          "expected_target_role": "Observe ongoing interactions"
+        },
+        {
+          "entity_id": "supp_01",
+          "name": "Man at the desk",
+          "type": "supporting_character",
+          "description": "A bald individual wearing a vest, seen standing next to a desk in the room",
+          "visual_features": [
+            "bald",
+            "vest",
+            "next to a desk"
+          ],
+          "expected_target_role": "Interacting with the environment and others"
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Patterned door",
+          "type": "background_entity",
+          "description": "A decorative door with visible patterns, located to the left side of the room",
+          "visual_features": [
+            "decorative door",
+            "distinctive patterns",
+            "left of the room"
+          ],
+          "expected_target_role": "Provides background detail"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA group of individuals converses inside a room as one holds a paper and another approaches a distinctive door.\n\nTarget panel description:\nThe scene progresses with the entrance of a distinguished person engaging in a greeting while others continue their interactions.\n\nPreserve the following recurring entities from the previous panel:\n1. Man with long tunic at the door: A man wearing a tunic standing next to the distinctive patterned door. Visual features: long tunic; near door in both panels. Expected role in next panel: Observe ongoing interactions\n2. Man at the desk: A bald individual wearing a vest, seen standing next to a desk in the room. Visual features: bald; vest; next to a desk. Expected role in next panel: Interacting with the environment and others\n3. Patterned door: A decorative door with visible patterns, located to the left side of the room. Visual features: decorative door; distinctive patterns; left of the room. Expected role in next panel: Provides background detail\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The scene progresses with the entrance of a distinguished person engaging in a greeting while others continue their interactions. Keep these shared entities recognizable: Man with long tunic at the door, Man at the desk, Patterned door. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/012_guan_chang_xian_xing_ji/_vlm_refined_strict_clips/group_005/clip_007/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_000942",
+      "clip_id": "clip_008",
+      "original_clip_id": "group_005__clip_008",
+      "source_image": "split_clip_data/012_guan_chang_xian_xing_ji/_vlm_refined_strict_clips/group_005/clip_008/panel_001.png",
+      "target_reference_image": "split_clip_data/012_guan_chang_xian_xing_ji/_vlm_refined_strict_clips/group_005/clip_008/panel_002.png",
+      "source_caption_en": "An elderly man hands a document to another seated man who gestures toward it.",
+      "target_caption_en": "The seated man watches attentively as the elderly man examines the document.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "elderly man",
+          "type": "main_character",
+          "description": "An elderly man actively engaged with a document, associated with gestures of examination.",
+          "visual_features": [
+            "standing posture",
+            "reading document",
+            "characteristically bald head"
+          ],
+          "expected_target_role": "performing a detailed action"
+        },
+        {
+          "entity_id": "supp_01",
+          "name": "seated man",
+          "type": "supporting_character",
+          "description": "A seated man observing and interacting within the scene, involved in conversation and inspection.",
+          "visual_features": [
+            "sitting posture",
+            "traditional clothing"
+          ],
+          "expected_target_role": "attentive observer and speaker"
+        }
+      ],
+      "entity_status": "usable_low_entity_count",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nAn elderly man hands a document to another seated man who gestures toward it.\n\nTarget panel description:\nThe seated man watches attentively as the elderly man examines the document.\n\nPreserve the following recurring entities from the previous panel:\n1. elderly man: An elderly man actively engaged with a document, associated with gestures of examination.. Visual features: standing posture; reading document; characteristically bald head. Expected role in next panel: performing a detailed action\n2. seated man: A seated man observing and interacting within the scene, involved in conversation and inspection.. Visual features: sitting posture; traditional clothing. Expected role in next panel: attentive observer and speaker\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The seated man watches attentively as the elderly man examines the document. Keep these shared entities recognizable: elderly man, seated man. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/012_guan_chang_xian_xing_ji/_vlm_refined_strict_clips/group_005/clip_008/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": "Included entity metadata with status=usable_low_entity_count: Fewer than 3 persistent entities were extracted."
+    },
+    {
+      "sample_id": "sample_000943",
+      "clip_id": "clip_009",
+      "original_clip_id": "group_005__clip_009",
+      "source_image": "split_clip_data/012_guan_chang_xian_xing_ji/_vlm_refined_strict_clips/group_005/clip_009/panel_001.png",
+      "target_reference_image": "split_clip_data/012_guan_chang_xian_xing_ji/_vlm_refined_strict_clips/group_005/clip_009/panel_002.png",
+      "source_caption_en": "One character is sitting near a desk and adjusting their glasses while talking to a standing character holding an object.",
+      "target_caption_en": "The sitting character has turned to look down, while the standing character reads a document near the desk.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Sitting character",
+          "type": "main_character",
+          "description": "Character sitting near the desk, wearing traditional clothing while adjusting their glasses.",
+          "visual_features": [
+            "glasses",
+            "traditional attire with decorative patterns",
+            "sitting posture"
+          ],
+          "expected_target_role": "main"
+        },
+        {
+          "entity_id": "char_02",
+          "name": "Standing character",
+          "type": "main_character",
+          "description": "Character standing near the desk holding and later reading a document.",
+          "visual_features": [
+            "bald",
+            "traditional long robe",
+            "reading gesture with document"
+          ],
+          "expected_target_role": "main"
+        },
+        {
+          "entity_id": "obj_01",
+          "name": "Desk and objects",
+          "type": "prop",
+          "description": "The desk visible in both panels with objects including a document and other items.",
+          "visual_features": [
+            "wooden desk structure",
+            "multiple items placed on top"
+          ],
+          "expected_target_role": "prop"
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Wall scrolls",
+          "type": "scene_landmark",
+          "description": "Background writings on scrolls seen on the wall near the desk.",
+          "visual_features": [
+            "traditional scroll writings",
+            "vertical layout against the wall"
+          ],
+          "expected_target_role": "background"
+        },
+        {
+          "entity_id": "bg_02",
+          "name": "Framed painting",
+          "type": "scene_landmark",
+          "description": "Decorative artwork or wall element visible in the background.",
+          "visual_features": [
+            "frame design",
+            "artistic details and patterns"
+          ],
+          "expected_target_role": "background"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nOne character is sitting near a desk and adjusting their glasses while talking to a standing character holding an object.\n\nTarget panel description:\nThe sitting character has turned to look down, while the standing character reads a document near the desk.\n\nPreserve the following recurring entities from the previous panel:\n1. Sitting character: Character sitting near the desk, wearing traditional clothing while adjusting their glasses.. Visual features: glasses; traditional attire with decorative patterns; sitting posture. Expected role in next panel: main\n2. Standing character: Character standing near the desk holding and later reading a document.. Visual features: bald; traditional long robe; reading gesture with document. Expected role in next panel: main\n3. Desk and objects: The desk visible in both panels with objects including a document and other items.. Visual features: wooden desk structure; multiple items placed on top. Expected role in next panel: prop\n4. Wall scrolls: Background writings on scrolls seen on the wall near the desk.. Visual features: traditional scroll writings; vertical layout against the wall. Expected role in next panel: background\n5. Framed painting: Decorative artwork or wall element visible in the background.. Visual features: frame design; artistic details and patterns. Expected role in next panel: background\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The sitting character has turned to look down, while the standing character reads a document near the desk. Keep these shared entities recognizable: Sitting character, Standing character, Desk and objects, Wall scrolls, Framed painting. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/012_guan_chang_xian_xing_ji/_vlm_refined_strict_clips/group_005/clip_009/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_000944",
+      "clip_id": "clip_010",
+      "original_clip_id": "group_005__clip_010",
+      "source_image": "split_clip_data/012_guan_chang_xian_xing_ji/_vlm_refined_strict_clips/group_005/clip_010/panel_001.png",
+      "target_reference_image": "split_clip_data/012_guan_chang_xian_xing_ji/_vlm_refined_strict_clips/group_005/clip_010/panel_002.png",
+      "source_caption_en": "An older man gestures in conversation with a man beside a desk holding a paper while discussing a matter.",
+      "target_caption_en": "The older man now sits and drinks while the other man points at a cabinet and speaks animatedly.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Older man",
+          "type": "main_character",
+          "description": "A balding man wearing traditional attire, gesturing and holding a document",
+          "visual_features": [
+            "wide sleeves of robe",
+            "headwrap",
+            "hand gesture"
+          ],
+          "expected_target_role": "supporting_character"
+        },
+        {
+          "entity_id": "char_02",
+          "name": "Elderly man",
+          "type": "main_character",
+          "description": "An elderly man wearing traditional clothes with elaborate patterns, holding a drink",
+          "visual_features": [
+            "ornate details",
+            "seated posture",
+            "distinctive hat"
+          ],
+          "expected_target_role": "main_character"
+        },
+        {
+          "entity_id": "obj_01",
+          "name": "Cabinet",
+          "type": "prop",
+          "description": "A cabinet used during the scene conversation",
+          "visual_features": [
+            "wooden frame",
+            "handles",
+            "distinct position"
+          ],
+          "expected_target_role": "background_element"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nAn older man gestures in conversation with a man beside a desk holding a paper while discussing a matter.\n\nTarget panel description:\nThe older man now sits and drinks while the other man points at a cabinet and speaks animatedly.\n\nPreserve the following recurring entities from the previous panel:\n1. Older man: A balding man wearing traditional attire, gesturing and holding a document. Visual features: wide sleeves of robe; headwrap; hand gesture. Expected role in next panel: supporting_character\n2. Elderly man: An elderly man wearing traditional clothes with elaborate patterns, holding a drink. Visual features: ornate details; seated posture; distinctive hat. Expected role in next panel: main_character\n3. Cabinet: A cabinet used during the scene conversation. Visual features: wooden frame; handles; distinct position. Expected role in next panel: background_element\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The older man now sits and drinks while the other man points at a cabinet and speaks animatedly. Keep these shared entities recognizable: Older man, Elderly man, Cabinet. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/012_guan_chang_xian_xing_ji/_vlm_refined_strict_clips/group_005/clip_010/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    }
+  ]
+}

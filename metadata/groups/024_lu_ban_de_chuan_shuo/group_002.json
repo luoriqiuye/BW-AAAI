@@ -1,0 +1,50 @@
+{
+  "book_name": "024_lu_ban_de_chuan_shuo",
+  "group_id": "group_002",
+  "source_group_dir": "split_clip_data/024_lu_ban_de_chuan_shuo/_vlm_refined_strict_clips/group_002",
+  "group_metadata_path": "metadata/groups/024_lu_ban_de_chuan_shuo/group_002.json",
+  "num_clips": 1,
+  "clips": [
+    {
+      "sample_id": "sample_002233",
+      "clip_id": "clip_001",
+      "original_clip_id": "group_002__clip_001",
+      "source_image": "split_clip_data/024_lu_ban_de_chuan_shuo/_vlm_refined_strict_clips/group_002/clip_001/panel_001.png",
+      "target_reference_image": "split_clip_data/024_lu_ban_de_chuan_shuo/_vlm_refined_strict_clips/group_002/clip_001/panel_002.png",
+      "source_caption_en": "A man walks on a path through a natural landscape carrying an umbrella and a small bundle.",
+      "target_caption_en": "The man arrives at a village with houses and trees, while a woman stands in a doorway holding an object and birds fly overhead.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Man with umbrella",
+          "type": "main_character",
+          "description": "A central character walking through the narrative setting, carrying an umbrella and a bundle.",
+          "visual_features": [
+            "carrying items",
+            "distinct headgear"
+          ],
+          "expected_target_role": "Maintain focus as the story progresses"
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Pathway",
+          "type": "scene_landmark",
+          "description": "The pathway traversed by the main character as the setting transitions.",
+          "visual_features": [
+            "path running through landscape",
+            "natural surroundings"
+          ],
+          "expected_target_role": "Connect narrative actions by providing spatial continuity"
+        }
+      ],
+      "entity_status": "usable_low_entity_count",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA man walks on a path through a natural landscape carrying an umbrella and a small bundle.\n\nTarget panel description:\nThe man arrives at a village with houses and trees, while a woman stands in a doorway holding an object and birds fly overhead.\n\nPreserve the following recurring entities from the previous panel:\n1. Man with umbrella: A central character walking through the narrative setting, carrying an umbrella and a bundle.. Visual features: carrying items; distinct headgear. Expected role in next panel: Maintain focus as the story progresses\n2. Pathway: The pathway traversed by the main character as the setting transitions.. Visual features: path running through landscape; natural surroundings. Expected role in next panel: Connect narrative actions by providing spatial continuity\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The man arrives at a village with houses and trees, while a woman stands in a doorway holding an object and birds fly overhead. Keep these shared entities recognizable: Man with umbrella, Pathway. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/024_lu_ban_de_chuan_shuo/_vlm_refined_strict_clips/group_002/clip_001/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": "Included entity metadata with status=usable_low_entity_count: Entities have been identified as those consistently depicted across panels with relevance to the narrative."
+    }
+  ]
+}

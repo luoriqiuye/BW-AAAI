@@ -1,0 +1,600 @@
+{
+  "book_name": "025 san_guo_yan_yi",
+  "group_id": "group_015",
+  "source_group_dir": "split_clip_data/025 san_guo_yan_yi/group_015",
+  "group_metadata_path": "metadata/groups/025 san_guo_yan_yi/group_015.json",
+  "num_clips": 10,
+  "clips": [
+    {
+      "sample_id": "sample_002384",
+      "clip_id": "clip_001",
+      "original_clip_id": "group_015__clip_001",
+      "source_image": "split_clip_data/025 san_guo_yan_yi/group_015/clip_001/panel_001.png",
+      "target_reference_image": "split_clip_data/025 san_guo_yan_yi/group_015/clip_001/panel_002.png",
+      "source_caption_en": "A group of civilians gather on the road as soldiers on horseback, carrying flags, approach a city wall with an open gate.",
+      "target_caption_en": "One of the prominent figures addresses a crowd in front of a building, with guards and other observers nearby.",
+      "persistent_entities": [
+        {
+          "entity_id": "bg_01",
+          "name": "City wall",
+          "type": "scene_landmark",
+          "description": "A distant fortification with a pronounced arched gateway.",
+          "visual_features": [
+            "stone",
+            "arched gate"
+          ],
+          "expected_target_role": "Provides the setting background in both scenes."
+        },
+        {
+          "entity_id": "supp_01",
+          "name": "Horseback soldiers",
+          "type": "supporting_character",
+          "description": "A group of armed individuals mounted on horses, visible approaching in panel 1 and later present near the crowd in panel 2.",
+          "visual_features": [
+            "horse-riding",
+            "flags carried"
+          ],
+          "expected_target_role": "Represent the military presence throughout the depicted events."
+        },
+        {
+          "entity_id": "grp_01",
+          "name": "Civilian Crowd",
+          "type": "crowd",
+          "description": "A group of gathered individuals facing the scene, shown in a formation in panel 1 and interacting or listening in panel 2.",
+          "visual_features": [
+            "varied attires",
+            "gathered"
+          ],
+          "expected_target_role": "Listeners and participants in both panels observing the events."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA group of civilians gather on the road as soldiers on horseback, carrying flags, approach a city wall with an open gate.\n\nTarget panel description:\nOne of the prominent figures addresses a crowd in front of a building, with guards and other observers nearby.\n\nPreserve the following recurring entities from the previous panel:\n1. City wall: A distant fortification with a pronounced arched gateway.. Visual features: stone; arched gate. Expected role in next panel: Provides the setting background in both scenes.\n2. Horseback soldiers: A group of armed individuals mounted on horses, visible approaching in panel 1 and later present near the crowd in panel 2.. Visual features: horse-riding; flags carried. Expected role in next panel: Represent the military presence throughout the depicted events.\n3. Civilian Crowd: A group of gathered individuals facing the scene, shown in a formation in panel 1 and interacting or listening in panel 2.. Visual features: varied attires; gathered. Expected role in next panel: Listeners and participants in both panels observing the events.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: One of the prominent figures addresses a crowd in front of a building, with guards and other observers nearby. Keep these shared entities recognizable: City wall, Horseback soldiers, Civilian Crowd. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/025 san_guo_yan_yi/group_015/clip_001/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_002385",
+      "clip_id": "clip_002",
+      "original_clip_id": "group_015__clip_002",
+      "source_image": "split_clip_data/025 san_guo_yan_yi/group_015/clip_002/panel_001.png",
+      "target_reference_image": "split_clip_data/025 san_guo_yan_yi/group_015/clip_002/panel_002.png",
+      "source_caption_en": "The figure dressed in elaborate robes examines the scene silently, standing near patterned curtains.",
+      "target_caption_en": "The standing figure begins to interact with another figure kneeling across from them, who appears to react emotionally.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Standing Figure",
+          "type": "main_character",
+          "description": "A standing figure wearing elaborate robes and a headdress.",
+          "visual_features": [
+            "elaborate robes",
+            "decorative headdress"
+          ],
+          "expected_target_role": "main character continuity"
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Patterned Curtains",
+          "type": "scene_landmark",
+          "description": "Decorative curtains with a distinctive pattern, positioned in the background.",
+          "visual_features": [
+            "curtain texture",
+            "ornamental patterns"
+          ],
+          "expected_target_role": "background consistency"
+        }
+      ],
+      "entity_status": "usable_low_entity_count",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nThe figure dressed in elaborate robes examines the scene silently, standing near patterned curtains.\n\nTarget panel description:\nThe standing figure begins to interact with another figure kneeling across from them, who appears to react emotionally.\n\nPreserve the following recurring entities from the previous panel:\n1. Standing Figure: A standing figure wearing elaborate robes and a headdress.. Visual features: elaborate robes; decorative headdress. Expected role in next panel: main character continuity\n2. Patterned Curtains: Decorative curtains with a distinctive pattern, positioned in the background.. Visual features: curtain texture; ornamental patterns. Expected role in next panel: background consistency\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The standing figure begins to interact with another figure kneeling across from them, who appears to react emotionally. Keep these shared entities recognizable: Standing Figure, Patterned Curtains. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/025 san_guo_yan_yi/group_015/clip_002/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": "Included entity metadata with status=usable_low_entity_count: Only two entities were identifiable as clear and persistent across both panels."
+    },
+    {
+      "sample_id": "sample_002386",
+      "clip_id": "clip_003",
+      "original_clip_id": "group_015__clip_003",
+      "source_image": "split_clip_data/025 san_guo_yan_yi/group_015/clip_003/panel_001.png",
+      "target_reference_image": "split_clip_data/025 san_guo_yan_yi/group_015/clip_003/panel_002.png",
+      "source_caption_en": "Two men on horseback proceed along a path while flags and soldiers are visible in the background.",
+      "target_caption_en": "One of the men on horseback gestures and speaks, while soldiers and banners are stationed nearby.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Rider gesturing",
+          "type": "main_character",
+          "description": "Person riding a horse, wearing a traditional outfit and pointing in the second panel.",
+          "visual_features": [
+            "human figure",
+            "on horseback",
+            "traditional attire",
+            "gesturing"
+          ],
+          "expected_target_role": "Central figure participating in the dialogue."
+        },
+        {
+          "entity_id": "supp_01",
+          "name": "The other rider",
+          "type": "supporting_character",
+          "description": "Second person on horseback, wearing distinctive attire indicating status.",
+          "visual_features": [
+            "human figure",
+            "on horseback",
+            "traditional attire"
+          ],
+          "expected_target_role": "Secondary participant and observer."
+        },
+        {
+          "entity_id": "animal_01",
+          "name": "Main rider's horse",
+          "type": "animal",
+          "description": "A horse ridden by one of the main characters.",
+          "visual_features": [
+            "horse",
+            "saddle",
+            "adornments"
+          ],
+          "expected_target_role": "Transportation for the central character."
+        },
+        {
+          "entity_id": "grp_01",
+          "name": "Background soldiers and flags",
+          "type": "crowd",
+          "description": "Group of soldiers with banners visible in the background.",
+          "visual_features": [
+            "human figures",
+            "banners",
+            "spears"
+          ],
+          "expected_target_role": "Depicts the situation and gives context."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nTwo men on horseback proceed along a path while flags and soldiers are visible in the background.\n\nTarget panel description:\nOne of the men on horseback gestures and speaks, while soldiers and banners are stationed nearby.\n\nPreserve the following recurring entities from the previous panel:\n1. Rider gesturing: Person riding a horse, wearing a traditional outfit and pointing in the second panel.. Visual features: human figure; on horseback; traditional attire; gesturing. Expected role in next panel: Central figure participating in the dialogue.\n2. The other rider: Second person on horseback, wearing distinctive attire indicating status.. Visual features: human figure; on horseback; traditional attire. Expected role in next panel: Secondary participant and observer.\n3. Main rider's horse: A horse ridden by one of the main characters.. Visual features: horse; saddle; adornments. Expected role in next panel: Transportation for the central character.\n4. Background soldiers and flags: Group of soldiers with banners visible in the background.. Visual features: human figures; banners; spears. Expected role in next panel: Depicts the situation and gives context.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: One of the men on horseback gestures and speaks, while soldiers and banners are stationed nearby. Keep these shared entities recognizable: Rider gesturing, The other rider, Main rider's horse, Background soldiers and flags. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/025 san_guo_yan_yi/group_015/clip_003/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_002387",
+      "clip_id": "clip_004",
+      "original_clip_id": "group_015__clip_004",
+      "source_image": "split_clip_data/025 san_guo_yan_yi/group_015/clip_004/panel_001.png",
+      "target_reference_image": "split_clip_data/025 san_guo_yan_yi/group_015/clip_004/panel_002.png",
+      "source_caption_en": "Two seated figures talk to two standing characters in robes in a formally decorated room with ornate objects on a table.",
+      "target_caption_en": "The seated figures and standing characters engage in a more intense discussion, with an additional item presented among them.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Seated Noble 1",
+          "type": "main_character",
+          "description": "A seated noble dressed in ornate attire, visible across the panels.",
+          "visual_features": [
+            "sitting posture",
+            "ornate attire",
+            "headwear"
+          ],
+          "expected_target_role": "main_character"
+        },
+        {
+          "entity_id": "supp_01",
+          "name": "Standing Character 1",
+          "type": "supporting_character",
+          "description": "A standing figure interacting with seated characters, wearing a robe.",
+          "visual_features": [
+            "standing posture",
+            "traditional robe",
+            "gesturing"
+          ],
+          "expected_target_role": "supporting_character"
+        },
+        {
+          "entity_id": "obj_01",
+          "name": "Decorative Table",
+          "type": "prop",
+          "description": "A decorative table with items which remains consistent across panels.",
+          "visual_features": [
+            "rectangular surface",
+            "ornamental design",
+            "placed centrally"
+          ],
+          "expected_target_role": "prop"
+        },
+        {
+          "entity_id": "obj_02",
+          "name": "Tall Candlestick",
+          "type": "prop",
+          "description": "A visible object resembling a tall candlestick, residing on the table.",
+          "visual_features": [
+            "slender vertical design",
+            "base and head feature",
+            "tall object"
+          ],
+          "expected_target_role": "prop"
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Ornamental Background Screen",
+          "type": "scene_landmark",
+          "description": "An ornamental background screen with intricate patterns, unchanged between panels.",
+          "visual_features": [
+            "decorative screen",
+            "intricate ornamentation",
+            "background element"
+          ],
+          "expected_target_role": "scene_landmark"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nTwo seated figures talk to two standing characters in robes in a formally decorated room with ornate objects on a table.\n\nTarget panel description:\nThe seated figures and standing characters engage in a more intense discussion, with an additional item presented among them.\n\nPreserve the following recurring entities from the previous panel:\n1. Seated Noble 1: A seated noble dressed in ornate attire, visible across the panels.. Visual features: sitting posture; ornate attire; headwear. Expected role in next panel: main_character\n2. Standing Character 1: A standing figure interacting with seated characters, wearing a robe.. Visual features: standing posture; traditional robe; gesturing. Expected role in next panel: supporting_character\n3. Decorative Table: A decorative table with items which remains consistent across panels.. Visual features: rectangular surface; ornamental design; placed centrally. Expected role in next panel: prop\n4. Tall Candlestick: A visible object resembling a tall candlestick, residing on the table.. Visual features: slender vertical design; base and head feature; tall object. Expected role in next panel: prop\n5. Ornamental Background Screen: An ornamental background screen with intricate patterns, unchanged between panels.. Visual features: decorative screen; intricate ornamentation; background element. Expected role in next panel: scene_landmark\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The seated figures and standing characters engage in a more intense discussion, with an additional item presented among them. Keep these shared entities recognizable: Seated Noble 1, Standing Character 1, Decorative Table, Tall Candlestick, Ornamental Background Screen. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/025 san_guo_yan_yi/group_015/clip_004/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_002388",
+      "clip_id": "clip_005",
+      "original_clip_id": "group_015__clip_005",
+      "source_image": "split_clip_data/025 san_guo_yan_yi/group_015/clip_005/panel_001.png",
+      "target_reference_image": "split_clip_data/025 san_guo_yan_yi/group_015/clip_005/panel_002.png",
+      "source_caption_en": "A group of people sit around tables with food and drink in a decorated hall, while a messenger speaks to the seated individuals.",
+      "target_caption_en": "One individual rises as a messenger continues speaking, while others remain seated and observe in the same decorated hall.",
+      "persistent_entities": [
+        {
+          "entity_id": "bg_01",
+          "name": "Decorated Hall",
+          "type": "scene_landmark",
+          "description": "A decorated and spacious hall with ornate curtains and ornaments.",
+          "visual_features": [
+            "Ornate curtains",
+            "Decoration motifs"
+          ],
+          "expected_target_role": "Visual setting for the scene."
+        },
+        {
+          "entity_id": "char_01",
+          "name": "Seated Individual in Robe",
+          "type": "main_character",
+          "description": "A figure in an ornate robe sitting near the center table, involved in the scene.",
+          "visual_features": [
+            "Ornate robe",
+            "Seated posture"
+          ],
+          "expected_target_role": "Key participant in the conversation and actions."
+        },
+        {
+          "entity_id": "obj_01",
+          "name": "Table with food and vessels",
+          "type": "prop",
+          "description": "A table spread with various foods and vessels, prominently featured.",
+          "visual_features": [
+            "Foods",
+            "Serving vessels"
+          ],
+          "expected_target_role": "Used to depict the feast or gathering."
+        },
+        {
+          "entity_id": "supp_01",
+          "name": "Messenger",
+          "type": "supporting_character",
+          "description": "One figure depicted as a messenger, clearly speaking or addressing the group.",
+          "visual_features": [
+            "Speaking posture",
+            "Standing position"
+          ],
+          "expected_target_role": "Delivers the message central to the plot."
+        },
+        {
+          "entity_id": "bg_02",
+          "name": "Patterned Floor",
+          "type": "background_entity",
+          "description": "The patterned floor visible in both panels, part of the location's defining features.",
+          "visual_features": [
+            "Ornate floor patterns"
+          ],
+          "expected_target_role": "Adds continuity and establishes environment."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA group of people sit around tables with food and drink in a decorated hall, while a messenger speaks to the seated individuals.\n\nTarget panel description:\nOne individual rises as a messenger continues speaking, while others remain seated and observe in the same decorated hall.\n\nPreserve the following recurring entities from the previous panel:\n1. Decorated Hall: A decorated and spacious hall with ornate curtains and ornaments.. Visual features: Ornate curtains; Decoration motifs. Expected role in next panel: Visual setting for the scene.\n2. Seated Individual in Robe: A figure in an ornate robe sitting near the center table, involved in the scene.. Visual features: Ornate robe; Seated posture. Expected role in next panel: Key participant in the conversation and actions.\n3. Table with food and vessels: A table spread with various foods and vessels, prominently featured.. Visual features: Foods; Serving vessels. Expected role in next panel: Used to depict the feast or gathering.\n4. Messenger: One figure depicted as a messenger, clearly speaking or addressing the group.. Visual features: Speaking posture; Standing position. Expected role in next panel: Delivers the message central to the plot.\n5. Patterned Floor: The patterned floor visible in both panels, part of the location's defining features.. Visual features: Ornate floor patterns. Expected role in next panel: Adds continuity and establishes environment.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: One individual rises as a messenger continues speaking, while others remain seated and observe in the same decorated hall. Keep these shared entities recognizable: Decorated Hall, Seated Individual in Robe, Table with food and vessels, Messenger, Patterned Floor. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/025 san_guo_yan_yi/group_015/clip_005/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_002389",
+      "clip_id": "clip_006",
+      "original_clip_id": "group_015__clip_006",
+      "source_image": "split_clip_data/025 san_guo_yan_yi/group_015/clip_006/panel_001.png",
+      "target_reference_image": "split_clip_data/025 san_guo_yan_yi/group_015/clip_006/panel_002.png",
+      "source_caption_en": "A meeting is held in an ornate chamber with an official seated on a throne surrounded by attendants and guards.",
+      "target_caption_en": "A group rides horses in a countryside setting carrying flags, prepared for travel.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Leader",
+          "type": "main_character",
+          "description": "An individual wearing ceremonial robes in Panel 1 and leading the group in Panel 2.",
+          "visual_features": [
+            "ceremonial robes",
+            "defined posture"
+          ],
+          "expected_target_role": "leader of the group in transport."
+        },
+        {
+          "entity_id": "obj_01",
+          "name": "Group Flags",
+          "type": "prop",
+          "description": "Flags seen in both panels carried by attendees in Panel 1 and riders in Panel 2.",
+          "visual_features": [
+            "ornate designs",
+            "carried"
+          ],
+          "expected_target_role": "Identifiers of the group."
+        },
+        {
+          "entity_id": "animal_01",
+          "name": "Horse Group",
+          "type": "animal",
+          "description": "Horses visible transporting the group in both settings.",
+          "visual_features": [
+            "group",
+            "used for riding"
+          ],
+          "expected_target_role": "Means of transport."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA meeting is held in an ornate chamber with an official seated on a throne surrounded by attendants and guards.\n\nTarget panel description:\nA group rides horses in a countryside setting carrying flags, prepared for travel.\n\nPreserve the following recurring entities from the previous panel:\n1. Leader: An individual wearing ceremonial robes in Panel 1 and leading the group in Panel 2.. Visual features: ceremonial robes; defined posture. Expected role in next panel: leader of the group in transport.\n2. Group Flags: Flags seen in both panels carried by attendees in Panel 1 and riders in Panel 2.. Visual features: ornate designs; carried. Expected role in next panel: Identifiers of the group.\n3. Horse Group: Horses visible transporting the group in both settings.. Visual features: group; used for riding. Expected role in next panel: Means of transport.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: A group rides horses in a countryside setting carrying flags, prepared for travel. Keep these shared entities recognizable: Leader, Group Flags, Horse Group. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/025 san_guo_yan_yi/group_015/clip_006/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_002390",
+      "clip_id": "clip_007",
+      "original_clip_id": "group_015__clip_007",
+      "source_image": "split_clip_data/025 san_guo_yan_yi/group_015/clip_007/panel_001.png",
+      "target_reference_image": "split_clip_data/025 san_guo_yan_yi/group_015/clip_007/panel_002.png",
+      "source_caption_en": "A group of riders on horseback is traveling outside a city wall accompanied by dogs under a banner.",
+      "target_caption_en": "The riders enter a grassy field, where some dogs chase rabbits while individuals observe.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Rider under the banner",
+          "type": "main_character",
+          "description": "A rider under the banner leading the group",
+          "visual_features": [
+            "human figure",
+            "mounted on horseback",
+            "positioned prominently centrally under a banner"
+          ],
+          "expected_target_role": "main group member visible across panels"
+        },
+        {
+          "entity_id": "grp_01",
+          "name": "Horse riders",
+          "type": "crowd",
+          "description": "Group of horse riders in the procession",
+          "visual_features": [
+            "group of individuals mounted on horses",
+            "array formation"
+          ],
+          "expected_target_role": "supporting characters forming the group"
+        },
+        {
+          "entity_id": "animal_01",
+          "name": "Dogs accompanying the riders",
+          "type": "animal",
+          "description": "Dogs accompanying the traveling and hunting scenes",
+          "visual_features": [
+            "canines running alongside horses",
+            "medium-sized",
+            "dynamic movement"
+          ],
+          "expected_target_role": "group entity participating in the scenes"
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "City wall background",
+          "type": "background_entity",
+          "description": "The high city wall appearing in both panels",
+          "visual_features": [
+            "stone structure stretching horizontally",
+            "turrets on top"
+          ],
+          "expected_target_role": "environmental feature connecting settings for scene transition"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA group of riders on horseback is traveling outside a city wall accompanied by dogs under a banner.\n\nTarget panel description:\nThe riders enter a grassy field, where some dogs chase rabbits while individuals observe.\n\nPreserve the following recurring entities from the previous panel:\n1. Rider under the banner: A rider under the banner leading the group. Visual features: human figure; mounted on horseback; positioned prominently centrally under a banner. Expected role in next panel: main group member visible across panels\n2. Horse riders: Group of horse riders in the procession. Visual features: group of individuals mounted on horses; array formation. Expected role in next panel: supporting characters forming the group\n3. Dogs accompanying the riders: Dogs accompanying the traveling and hunting scenes. Visual features: canines running alongside horses; medium-sized; dynamic movement. Expected role in next panel: group entity participating in the scenes\n4. City wall background: The high city wall appearing in both panels. Visual features: stone structure stretching horizontally; turrets on top. Expected role in next panel: environmental feature connecting settings for scene transition\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The riders enter a grassy field, where some dogs chase rabbits while individuals observe. Keep these shared entities recognizable: Rider under the banner, Horse riders, Dogs accompanying the riders, City wall background. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/025 san_guo_yan_yi/group_015/clip_007/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_002391",
+      "clip_id": "clip_008",
+      "original_clip_id": "group_015__clip_008",
+      "source_image": "split_clip_data/025 san_guo_yan_yi/group_015/clip_008/panel_001.png",
+      "target_reference_image": "split_clip_data/025 san_guo_yan_yi/group_015/clip_008/panel_002.png",
+      "source_caption_en": "Two individuals are seated at a table amidst a serene garden terrace, conversing while being served beverages.",
+      "target_caption_en": "The pair continues their dialogue on the garden terrace as the weather becomes ominous, hinting at possible approaching rain.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Seated individual 1",
+          "type": "main_character",
+          "description": "The individual seated on the left side of the table.",
+          "visual_features": [
+            "sitting posture",
+            "traditional attire",
+            "headwear"
+          ],
+          "expected_target_role": "Maintains conversation in both panels."
+        },
+        {
+          "entity_id": "char_02",
+          "name": "Seated individual 2",
+          "type": "main_character",
+          "description": "The individual seated on the right side of the table.",
+          "visual_features": [
+            "sitting posture",
+            "traditional attire",
+            "gestures"
+          ],
+          "expected_target_role": "Maintains conversation in both panels."
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Terrace railing",
+          "type": "scene_landmark",
+          "description": "The terrace structure visible in the garden area in both panels.",
+          "visual_features": [
+            "decorative columns",
+            "elevated structure"
+          ],
+          "expected_target_role": "Establishes the context and continuity of the garden."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nTwo individuals are seated at a table amidst a serene garden terrace, conversing while being served beverages.\n\nTarget panel description:\nThe pair continues their dialogue on the garden terrace as the weather becomes ominous, hinting at possible approaching rain.\n\nPreserve the following recurring entities from the previous panel:\n1. Seated individual 1: The individual seated on the left side of the table.. Visual features: sitting posture; traditional attire; headwear. Expected role in next panel: Maintains conversation in both panels.\n2. Seated individual 2: The individual seated on the right side of the table.. Visual features: sitting posture; traditional attire; gestures. Expected role in next panel: Maintains conversation in both panels.\n3. Terrace railing: The terrace structure visible in the garden area in both panels.. Visual features: decorative columns; elevated structure. Expected role in next panel: Establishes the context and continuity of the garden.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The pair continues their dialogue on the garden terrace as the weather becomes ominous, hinting at possible approaching rain. Keep these shared entities recognizable: Seated individual 1, Seated individual 2, Terrace railing. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/025 san_guo_yan_yi/group_015/clip_008/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_002392",
+      "clip_id": "clip_009",
+      "original_clip_id": "group_015__clip_009",
+      "source_image": "split_clip_data/025 san_guo_yan_yi/group_015/clip_009/panel_001.png",
+      "target_reference_image": "split_clip_data/025 san_guo_yan_yi/group_015/clip_009/panel_002.png",
+      "source_caption_en": "A group of individuals dressed in traditional attire communicates in an ornate room, with several bearing weapons at their sides.",
+      "target_caption_en": "An animated discussion occurs as two individuals dressed in armor are confronted, while others observe in an elaborate interior setting.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Coated Figure",
+          "type": "main_character",
+          "description": "An individual dressed in a traditional ornate robe, seemingly a figure of significance.",
+          "visual_features": [
+            "long robes",
+            "ornate design",
+            "crown-like headgear"
+          ],
+          "expected_target_role": "A central figure engaging with others in the scene."
+        },
+        {
+          "entity_id": "char_02",
+          "name": "Armored Person",
+          "type": "main_character",
+          "description": "A person in armor with weapons present, possibly a soldier or guard.",
+          "visual_features": [
+            "armored",
+            "stylized weapon"
+          ],
+          "expected_target_role": "One of two armored individuals involved in the unfolding animated discussion."
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Room Setting",
+          "type": "scene_landmark",
+          "description": "The interior setting remains consistent, with intricate architectural features.",
+          "visual_features": [
+            "ornate room design",
+            "elaborate backgrounds"
+          ],
+          "expected_target_role": "The central location—the ornate room—where the events transpire."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA group of individuals dressed in traditional attire communicates in an ornate room, with several bearing weapons at their sides.\n\nTarget panel description:\nAn animated discussion occurs as two individuals dressed in armor are confronted, while others observe in an elaborate interior setting.\n\nPreserve the following recurring entities from the previous panel:\n1. Coated Figure: An individual dressed in a traditional ornate robe, seemingly a figure of significance.. Visual features: long robes; ornate design; crown-like headgear. Expected role in next panel: A central figure engaging with others in the scene.\n2. Armored Person: A person in armor with weapons present, possibly a soldier or guard.. Visual features: armored; stylized weapon. Expected role in next panel: One of two armored individuals involved in the unfolding animated discussion.\n3. Room Setting: The interior setting remains consistent, with intricate architectural features.. Visual features: ornate room design; elaborate backgrounds. Expected role in next panel: The central location—the ornate room—where the events transpire.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: An animated discussion occurs as two individuals dressed in armor are confronted, while others observe in an elaborate interior setting. Keep these shared entities recognizable: Coated Figure, Armored Person, Room Setting. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/025 san_guo_yan_yi/group_015/clip_009/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_002393",
+      "clip_id": "clip_010",
+      "original_clip_id": "group_015__clip_010",
+      "source_image": "split_clip_data/025 san_guo_yan_yi/group_015/clip_010/panel_001.png",
+      "target_reference_image": "split_clip_data/025 san_guo_yan_yi/group_015/clip_010/panel_002.png",
+      "source_caption_en": "Two warriors on horseback clash with weapons amidst a chaotic battlefield filled with soldiers.",
+      "target_caption_en": "The battle intensifies as the warriors on horseback engage with surrounding fighters under the raised banner.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Warrior on horseback wearing armor",
+          "type": "main_character",
+          "description": "A prominent character leading combat efforts, likely one of the warriors engaged in the primary conflict.",
+          "visual_features": [
+            "Equipped with a weapon",
+            "Riding a horse",
+            "Dressed in detailed armor"
+          ],
+          "expected_target_role": "Representative figure in ongoing combat"
+        },
+        {
+          "entity_id": "obj_01",
+          "name": "Large war banner",
+          "type": "prop",
+          "description": "A significant banner visible throughout the scene, providing a reference to group alignment or location.",
+          "visual_features": [
+            "Large size",
+            "Decorative markings",
+            "Often raised high above other elements"
+          ],
+          "expected_target_role": "Visual reference for location continuity"
+        },
+        {
+          "entity_id": "grp_01",
+          "name": "Group of soldiers with shields",
+          "type": "crowd",
+          "description": "A cluster of soldiers forming part of the background framing the battle setting.",
+          "visual_features": [
+            "Carrying shields and weapons",
+            "Grouped in formation in the background"
+          ],
+          "expected_target_role": "Illustrative element of battlescape background"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nTwo warriors on horseback clash with weapons amidst a chaotic battlefield filled with soldiers.\n\nTarget panel description:\nThe battle intensifies as the warriors on horseback engage with surrounding fighters under the raised banner.\n\nPreserve the following recurring entities from the previous panel:\n1. Warrior on horseback wearing armor: A prominent character leading combat efforts, likely one of the warriors engaged in the primary conflict.. Visual features: Equipped with a weapon; Riding a horse; Dressed in detailed armor. Expected role in next panel: Representative figure in ongoing combat\n2. Large war banner: A significant banner visible throughout the scene, providing a reference to group alignment or location.. Visual features: Large size; Decorative markings; Often raised high above other elements. Expected role in next panel: Visual reference for location continuity\n3. Group of soldiers with shields: A cluster of soldiers forming part of the background framing the battle setting.. Visual features: Carrying shields and weapons; Grouped in formation in the background. Expected role in next panel: Illustrative element of battlescape background\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The battle intensifies as the warriors on horseback engage with surrounding fighters under the raised banner. Keep these shared entities recognizable: Warrior on horseback wearing armor, Large war banner, Group of soldiers with shields. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/025 san_guo_yan_yi/group_015/clip_010/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    }
+  ]
+}

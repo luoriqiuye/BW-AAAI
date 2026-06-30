@@ -1,0 +1,343 @@
+{
+  "book_name": "021_lian_huan_hua_wai_guo_min_jian_gu_shi",
+  "group_id": "group_006",
+  "source_group_dir": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_006",
+  "group_metadata_path": "metadata/groups/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_006.json",
+  "num_clips": 7,
+  "clips": [
+    {
+      "sample_id": "sample_001777",
+      "clip_id": "001_clip",
+      "original_clip_id": "group_006__001_clip",
+      "source_image": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_006/001_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_006/001_clip/panel_002.png",
+      "source_caption_en": "A man with a sword approaches a seated crowned woman amidst flowers in a serene lakeside setting, initiating a dialogue.",
+      "target_caption_en": "The man holds the crowned woman’s hand as he pledges his devotion, with heightened emotion evident in his posture.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Sword Man",
+          "type": "main_character",
+          "description": "A man wearing an ornate vest and holding a sword on his hip.",
+          "visual_features": [
+            "vest",
+            "sword",
+            "ornate design"
+          ],
+          "expected_target_role": "Remain the main male character throughout."
+        },
+        {
+          "entity_id": "char_02",
+          "name": "Crowned Woman",
+          "type": "main_character",
+          "description": "A woman wearing a crown and a flowing gown.",
+          "visual_features": [
+            "crown",
+            "flowing gown"
+          ],
+          "expected_target_role": "Remain the main female character and central to the scene."
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Serene Lakeside",
+          "type": "scene_landmark",
+          "description": "A serene background with a lakeside setup and floral embellishments.",
+          "visual_features": [
+            "trees",
+            "lake",
+            "flowers"
+          ],
+          "expected_target_role": "Provide continuity for the tranquil setting."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA man with a sword approaches a seated crowned woman amidst flowers in a serene lakeside setting, initiating a dialogue.\n\nTarget panel description:\nThe man holds the crowned woman’s hand as he pledges his devotion, with heightened emotion evident in his posture.\n\nPreserve the following recurring entities from the previous panel:\n1. Sword Man: A man wearing an ornate vest and holding a sword on his hip.. Visual features: vest; sword; ornate design. Expected role in next panel: Remain the main male character throughout.\n2. Crowned Woman: A woman wearing a crown and a flowing gown.. Visual features: crown; flowing gown. Expected role in next panel: Remain the main female character and central to the scene.\n3. Serene Lakeside: A serene background with a lakeside setup and floral embellishments.. Visual features: trees; lake; flowers. Expected role in next panel: Provide continuity for the tranquil setting.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The man holds the crowned woman’s hand as he pledges his devotion, with heightened emotion evident in his posture. Keep these shared entities recognizable: Sword Man, Crowned Woman, Serene Lakeside. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_006/001_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001778",
+      "clip_id": "002_clip",
+      "original_clip_id": "group_006__002_clip",
+      "source_image": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_006/002_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_006/002_clip/panel_002.png",
+      "source_caption_en": "A prince speaks with the king and queen in a regal room while discussing a matter.",
+      "target_caption_en": "The prince is married to a princess in a grand ceremony surrounded by attendees in a royal hall.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "King",
+          "type": "main_character",
+          "description": "The king, standing in both the conversation scene and marriage ceremony",
+          "visual_features": [
+            "crown on head",
+            "decorative robe"
+          ],
+          "expected_target_role": "leader"
+        },
+        {
+          "entity_id": "char_02",
+          "name": "Prince",
+          "type": "main_character",
+          "description": "The prince, featuring prominently as a key figure in both panels",
+          "visual_features": [
+            "young appearance",
+            "fitted royal suit"
+          ],
+          "expected_target_role": "main"
+        },
+        {
+          "entity_id": "supp_01",
+          "name": "Queen",
+          "type": "supporting_character",
+          "description": "The queen, visible consistently beside the king and embodying royal status",
+          "visual_features": [
+            "adorned garment",
+            "appearing close to the king"
+          ],
+          "expected_target_role": "guide"
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Regal Room Columns",
+          "type": "scene_landmark",
+          "description": "The columns signify the adjacent consistent background in the scenes",
+          "visual_features": [
+            "ornamental vertical structures"
+          ],
+          "expected_target_role": "background"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA prince speaks with the king and queen in a regal room while discussing a matter.\n\nTarget panel description:\nThe prince is married to a princess in a grand ceremony surrounded by attendees in a royal hall.\n\nPreserve the following recurring entities from the previous panel:\n1. King: The king, standing in both the conversation scene and marriage ceremony. Visual features: crown on head; decorative robe. Expected role in next panel: leader\n2. Prince: The prince, featuring prominently as a key figure in both panels. Visual features: young appearance; fitted royal suit. Expected role in next panel: main\n3. Queen: The queen, visible consistently beside the king and embodying royal status. Visual features: adorned garment; appearing close to the king. Expected role in next panel: guide\n4. Regal Room Columns: The columns signify the adjacent consistent background in the scenes. Visual features: ornamental vertical structures. Expected role in next panel: background\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The prince is married to a princess in a grand ceremony surrounded by attendees in a royal hall. Keep these shared entities recognizable: King, Prince, Queen, Regal Room Columns. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_006/002_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001779",
+      "clip_id": "003_clip",
+      "original_clip_id": "group_006__003_clip",
+      "source_image": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_006/003_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_006/003_clip/panel_002.png",
+      "source_caption_en": "A person in ceremonial attire stands alongside another individual in ornate clothing while holding a scepter.",
+      "target_caption_en": "A group of people, including a woman adorned with a necklace, interact in the presence of a crowned figure.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Crowned Figure",
+          "type": "main_character",
+          "description": "A figure wearing a crown, likely of royal status.",
+          "visual_features": [
+            "ceremonial attire",
+            "crown"
+          ],
+          "expected_target_role": "main_character"
+        },
+        {
+          "entity_id": "supp_01",
+          "name": "Scepter Bearer",
+          "type": "supporting_character",
+          "description": "An individual holding a scepter, dressed in ceremonial attire.",
+          "visual_features": [
+            "ceremonial outfit",
+            "scepter"
+          ],
+          "expected_target_role": "supporting_character"
+        },
+        {
+          "entity_id": "obj_01",
+          "name": "Ornate Necklace",
+          "type": "prop",
+          "description": "An ornate necklace worn by a woman visible in both panels.",
+          "visual_features": [
+            "round ornament",
+            "placed around neck"
+          ],
+          "expected_target_role": "prop"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA person in ceremonial attire stands alongside another individual in ornate clothing while holding a scepter.\n\nTarget panel description:\nA group of people, including a woman adorned with a necklace, interact in the presence of a crowned figure.\n\nPreserve the following recurring entities from the previous panel:\n1. Crowned Figure: A figure wearing a crown, likely of royal status.. Visual features: ceremonial attire; crown. Expected role in next panel: main_character\n2. Scepter Bearer: An individual holding a scepter, dressed in ceremonial attire.. Visual features: ceremonial outfit; scepter. Expected role in next panel: supporting_character\n3. Ornate Necklace: An ornate necklace worn by a woman visible in both panels.. Visual features: round ornament; placed around neck. Expected role in next panel: prop\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: A group of people, including a woman adorned with a necklace, interact in the presence of a crowned figure. Keep these shared entities recognizable: Crowned Figure, Scepter Bearer, Ornate Necklace. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_006/003_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001780",
+      "clip_id": "004_clip",
+      "original_clip_id": "group_006__004_clip",
+      "source_image": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_006/004_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_006/004_clip/panel_002.png",
+      "source_caption_en": "A royal man and a woman stand together with a group of people dressed in dark cloaks and ornate garments against a backdrop of mountains.",
+      "target_caption_en": "A royal man and a new woman stand near a statue of a figure on horseback surrounded by icy caverns and intricate decoration.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Royal man",
+          "type": "main_character",
+          "description": "A character depicted as a regal individual",
+          "visual_features": [
+            "crown on head",
+            "royal garments",
+            "distinct hairstyle"
+          ],
+          "expected_target_role": "main_character"
+        }
+      ],
+      "entity_status": "usable_low_entity_count",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA royal man and a woman stand together with a group of people dressed in dark cloaks and ornate garments against a backdrop of mountains.\n\nTarget panel description:\nA royal man and a new woman stand near a statue of a figure on horseback surrounded by icy caverns and intricate decoration.\n\nPreserve the following recurring entities from the previous panel:\n1. Royal man: A character depicted as a regal individual. Visual features: crown on head; royal garments; distinct hairstyle. Expected role in next panel: main_character\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: A royal man and a new woman stand near a statue of a figure on horseback surrounded by icy caverns and intricate decoration. Keep these shared entities recognizable: Royal man. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_006/004_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": "Included entity metadata with status=usable_low_entity_count: Only one clearly identifiable shared visual entity exists across both panels."
+    },
+    {
+      "sample_id": "sample_001781",
+      "clip_id": "005_clip",
+      "original_clip_id": "group_006__005_clip",
+      "source_image": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_006/005_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_006/005_clip/panel_002.png",
+      "source_caption_en": "A woman dances gracefully in front of seated royalty amid an opulent hall.",
+      "target_caption_en": "A woman in an elegant gown stands before a bowing individual against a grand background.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Central woman",
+          "type": "main_character",
+          "description": "Woman with long dress, central in both panels. Gestures change slightly.",
+          "visual_features": [
+            "long dress",
+            "center focus",
+            "elegant stance"
+          ],
+          "expected_target_role": "A main character in the narrative."
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Throne room",
+          "type": "scene_landmark",
+          "description": "Throne room with patterned flooring and columns, provides background consistency.",
+          "visual_features": [
+            "geometric flooring",
+            "pillars"
+          ],
+          "expected_target_role": "Primary setting for both panels."
+        }
+      ],
+      "entity_status": "usable_low_entity_count",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA woman dances gracefully in front of seated royalty amid an opulent hall.\n\nTarget panel description:\nA woman in an elegant gown stands before a bowing individual against a grand background.\n\nPreserve the following recurring entities from the previous panel:\n1. Central woman: Woman with long dress, central in both panels. Gestures change slightly.. Visual features: long dress; center focus; elegant stance. Expected role in next panel: A main character in the narrative.\n2. Throne room: Throne room with patterned flooring and columns, provides background consistency.. Visual features: geometric flooring; pillars. Expected role in next panel: Primary setting for both panels.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: A woman in an elegant gown stands before a bowing individual against a grand background. Keep these shared entities recognizable: Central woman, Throne room. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_006/005_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": "Included entity metadata with status=usable_low_entity_count: There are minimal overlapping features possible between the two panels."
+    },
+    {
+      "sample_id": "sample_001782",
+      "clip_id": "006_clip",
+      "original_clip_id": "group_006__006_clip",
+      "source_image": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_006/006_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_006/006_clip/panel_002.png",
+      "source_caption_en": "A sorrowful character, wearing a distinctive crown and cloak, covers their face in despair, with imagery of flying birds and a distant castle visible behind them.",
+      "target_caption_en": "The character looks at their hands while their thoughts are filled with the vision of a serene and radiant female figure, their expression reflecting deep emotion and contemplation.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Sorrowful King",
+          "type": "main_character",
+          "description": "The character depicted appears to be royalty, as indicated by the crown and regal clothing.",
+          "visual_features": [
+            "distinctive crown",
+            "decorated cloak",
+            "facial expressions indicating emotion"
+          ],
+          "expected_target_role": "The primary focus of the emotional narrative in both panels."
+        },
+        {
+          "entity_id": "obj_01",
+          "name": "Decorative Crown",
+          "type": "prop",
+          "description": "The crown worn by the king symbolizes his position and appears in both panels as a distinct prop.",
+          "visual_features": [
+            "ornate design",
+            "royal symbolism"
+          ],
+          "expected_target_role": "Represents royalty and status, recurring in depictions of the king."
+        }
+      ],
+      "entity_status": "usable_low_entity_count",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA sorrowful character, wearing a distinctive crown and cloak, covers their face in despair, with imagery of flying birds and a distant castle visible behind them.\n\nTarget panel description:\nThe character looks at their hands while their thoughts are filled with the vision of a serene and radiant female figure, their expression reflecting deep emotion and contemplation.\n\nPreserve the following recurring entities from the previous panel:\n1. Sorrowful King: The character depicted appears to be royalty, as indicated by the crown and regal clothing.. Visual features: distinctive crown; decorated cloak; facial expressions indicating emotion. Expected role in next panel: The primary focus of the emotional narrative in both panels.\n2. Decorative Crown: The crown worn by the king symbolizes his position and appears in both panels as a distinct prop.. Visual features: ornate design; royal symbolism. Expected role in next panel: Represents royalty and status, recurring in depictions of the king.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The character looks at their hands while their thoughts are filled with the vision of a serene and radiant female figure, their expression reflecting deep emotion and contemplation. Keep these shared entities recognizable: Sorrowful King, Decorative Crown. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_006/006_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": "Included entity metadata with status=usable_low_entity_count: The crown and elaborate clothing clearly make the main character a recognizable shared entity between panels."
+    },
+    {
+      "sample_id": "sample_001783",
+      "clip_id": "007_clip",
+      "original_clip_id": "group_006__007_clip",
+      "source_image": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_006/007_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_006/007_clip/panel_002.png",
+      "source_caption_en": "A crowned individual reclines inside an ornate setting under the nighttime sky.",
+      "target_caption_en": "A figure adorned in elaborate clothing appears amidst a forested nightscape.",
+      "persistent_entities": [
+        {
+          "entity_id": "bg_01",
+          "name": "Nighttime sky",
+          "type": "background_entity",
+          "description": "A crescent moon features prominently in the night sky in both panels.",
+          "visual_features": [
+            "crescent moon",
+            "dark sky"
+          ],
+          "expected_target_role": "background"
+        },
+        {
+          "entity_id": "char_01",
+          "name": "Crowned individual",
+          "type": "main_character",
+          "description": "A character adorned with a crown and flowing attire is present.",
+          "visual_features": [
+            "crown",
+            "flowing garments"
+          ],
+          "expected_target_role": "main_character"
+        },
+        {
+          "entity_id": "bg_02",
+          "name": "Patterned trees",
+          "type": "scene_landmark",
+          "description": "Distinct stylized trees visible in both panels framing the scene.",
+          "visual_features": [
+            "patterned tree structure"
+          ],
+          "expected_target_role": "background"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA crowned individual reclines inside an ornate setting under the nighttime sky.\n\nTarget panel description:\nA figure adorned in elaborate clothing appears amidst a forested nightscape.\n\nPreserve the following recurring entities from the previous panel:\n1. Nighttime sky: A crescent moon features prominently in the night sky in both panels.. Visual features: crescent moon; dark sky. Expected role in next panel: background\n2. Crowned individual: A character adorned with a crown and flowing attire is present.. Visual features: crown; flowing garments. Expected role in next panel: main_character\n3. Patterned trees: Distinct stylized trees visible in both panels framing the scene.. Visual features: patterned tree structure. Expected role in next panel: background\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: A figure adorned in elaborate clothing appears amidst a forested nightscape. Keep these shared entities recognizable: Nighttime sky, Crowned individual, Patterned trees. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_006/007_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    }
+  ]
+}

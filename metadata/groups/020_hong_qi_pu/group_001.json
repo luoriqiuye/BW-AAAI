@@ -1,0 +1,223 @@
+{
+  "book_name": "020_hong_qi_pu",
+  "group_id": "group_001",
+  "source_group_dir": "split_clip_data/020_hong_qi_pu/group_001",
+  "group_metadata_path": "metadata/groups/020_hong_qi_pu/group_001.json",
+  "num_clips": 4,
+  "clips": [
+    {
+      "sample_id": "sample_001715",
+      "clip_id": "001_clip",
+      "original_clip_id": "group_001__001_clip",
+      "source_image": "split_clip_data/020_hong_qi_pu/group_001/001_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/020_hong_qi_pu/group_001/001_clip/panel_002.png",
+      "source_caption_en": "A man sharpens a long blade while a child rests on a platform in a dimly lit room.",
+      "target_caption_en": "The man, holding the sharpened blade, speaks to the child who has awakened and looks on attentively.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Man",
+          "type": "main_character",
+          "description": "The man appearing in both panels, wielding and later holding the sharpened blade.",
+          "visual_features": [
+            "long blade",
+            "upright posture"
+          ],
+          "expected_target_role": "A central figure interacting with the others in the context."
+        },
+        {
+          "entity_id": "supp_01",
+          "name": "Child",
+          "type": "supporting_character",
+          "description": "The child lying in the first panel and sitting awake in the second panel.",
+          "visual_features": [
+            "on platform",
+            "childlike features"
+          ],
+          "expected_target_role": "Engaging with the main character."
+        },
+        {
+          "entity_id": "obj_01",
+          "name": "Blade",
+          "type": "prop",
+          "description": "The blade the man is sharpening and subsequently holding.",
+          "visual_features": [
+            "rectangular",
+            "flat"
+          ],
+          "expected_target_role": "Central focus of the man's activity between panels."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA man sharpens a long blade while a child rests on a platform in a dimly lit room.\n\nTarget panel description:\nThe man, holding the sharpened blade, speaks to the child who has awakened and looks on attentively.\n\nPreserve the following recurring entities from the previous panel:\n1. Man: The man appearing in both panels, wielding and later holding the sharpened blade.. Visual features: long blade; upright posture. Expected role in next panel: A central figure interacting with the others in the context.\n2. Child: The child lying in the first panel and sitting awake in the second panel.. Visual features: on platform; childlike features. Expected role in next panel: Engaging with the main character.\n3. Blade: The blade the man is sharpening and subsequently holding.. Visual features: rectangular; flat. Expected role in next panel: Central focus of the man's activity between panels.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The man, holding the sharpened blade, speaks to the child who has awakened and looks on attentively. Keep these shared entities recognizable: Man, Child, Blade. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/020_hong_qi_pu/group_001/001_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001716",
+      "clip_id": "002_clip",
+      "original_clip_id": "group_001__002_clip",
+      "source_image": "split_clip_data/020_hong_qi_pu/group_001/002_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/020_hong_qi_pu/group_001/002_clip/panel_002.png",
+      "source_caption_en": "A seated individual cares for a sick person in bed, offering a bowl, with various items placed on nearby surfaces.",
+      "target_caption_en": "A man leans over the bed to comfort a man lying unwell, with household items around the room.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "caregiver",
+          "type": "main_character",
+          "description": "A seated person slightly leaning over a bed to comfort another individual.",
+          "visual_features": [
+            "hair style",
+            "posture"
+          ],
+          "expected_target_role": "serves as the caregiver providing comfort to the sick."
+        },
+        {
+          "entity_id": "char_02",
+          "name": "sick man",
+          "type": "main_character",
+          "description": "An unwell individual lying in bed being looked after.",
+          "visual_features": [
+            "outfits",
+            "location"
+          ],
+          "expected_target_role": "depicts the person receiving care."
+        },
+        {
+          "entity_id": "obj_01",
+          "name": "bowl",
+          "type": "prop",
+          "description": "A visible bowl that might be used for food or medicine.",
+          "visual_features": [
+            "material",
+            "contextual use"
+          ],
+          "expected_target_role": "signifies care and provisioning for the sick."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA seated individual cares for a sick person in bed, offering a bowl, with various items placed on nearby surfaces.\n\nTarget panel description:\nA man leans over the bed to comfort a man lying unwell, with household items around the room.\n\nPreserve the following recurring entities from the previous panel:\n1. caregiver: A seated person slightly leaning over a bed to comfort another individual.. Visual features: hair style; posture. Expected role in next panel: serves as the caregiver providing comfort to the sick.\n2. sick man: An unwell individual lying in bed being looked after.. Visual features: outfits; location. Expected role in next panel: depicts the person receiving care.\n3. bowl: A visible bowl that might be used for food or medicine.. Visual features: material; contextual use. Expected role in next panel: signifies care and provisioning for the sick.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: A man leans over the bed to comfort a man lying unwell, with household items around the room. Keep these shared entities recognizable: caregiver, sick man, bowl. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/020_hong_qi_pu/group_001/002_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001717",
+      "clip_id": "003_clip",
+      "original_clip_id": "group_001__003_clip",
+      "source_image": "split_clip_data/020_hong_qi_pu/group_001/003_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/020_hong_qi_pu/group_001/003_clip/panel_002.png",
+      "source_caption_en": "A person holds a broom on a raised platform while another stands behind them in a courtyard beside a wooden structure.",
+      "target_caption_en": "Two individuals enter through an opened door as one person on the platform raises the broom to defend.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "person on platform",
+          "type": "main_character",
+          "description": "The individual on the raised platform wielding a broom to react to others entering.",
+          "visual_features": [
+            "standing on raised surface",
+            "holding broom",
+            "facing towards door"
+          ],
+          "expected_target_role": "main_character"
+        },
+        {
+          "entity_id": "obj_01",
+          "name": "broom",
+          "type": "prop",
+          "description": "The broom being utilized as a defensive tool by the person on the platform.",
+          "visual_features": [
+            "long handle",
+            "brush end",
+            "being held"
+          ],
+          "expected_target_role": "prop"
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "wooden structure with door",
+          "type": "scene_landmark",
+          "description": "The wooden structure featuring an open door frame in the scene.",
+          "visual_features": [
+            "wooden panels",
+            "door frame",
+            "partially open"
+          ],
+          "expected_target_role": "background_entity"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA person holds a broom on a raised platform while another stands behind them in a courtyard beside a wooden structure.\n\nTarget panel description:\nTwo individuals enter through an opened door as one person on the platform raises the broom to defend.\n\nPreserve the following recurring entities from the previous panel:\n1. person on platform: The individual on the raised platform wielding a broom to react to others entering.. Visual features: standing on raised surface; holding broom; facing towards door. Expected role in next panel: main_character\n2. broom: The broom being utilized as a defensive tool by the person on the platform.. Visual features: long handle; brush end; being held. Expected role in next panel: prop\n3. wooden structure with door: The wooden structure featuring an open door frame in the scene.. Visual features: wooden panels; door frame; partially open. Expected role in next panel: background_entity\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: Two individuals enter through an opened door as one person on the platform raises the broom to defend. Keep these shared entities recognizable: person on platform, broom, wooden structure with door. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/020_hong_qi_pu/group_001/003_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001718",
+      "clip_id": "004_clip",
+      "original_clip_id": "group_001__004_clip",
+      "source_image": "split_clip_data/020_hong_qi_pu/group_001/004_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/020_hong_qi_pu/group_001/004_clip/panel_002.png",
+      "source_caption_en": "A person is held comfortingly by another near a rustic building entrance.",
+      "target_caption_en": "Sitting on the ground, a pair embraces and consoles each other amidst their belongings.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Emotional Male Character",
+          "type": "main_character",
+          "description": "A male character involved in the interaction, visibly emotional.",
+          "visual_features": [
+            "human figure",
+            "short dark hair",
+            "present in expressively emotional posture"
+          ],
+          "expected_target_role": "main focus representative of emotional expression in both panels"
+        },
+        {
+          "entity_id": "char_02",
+          "name": "Comforting Female Character",
+          "type": "main_character",
+          "description": "A female character providing comfort, identifiable by clothing and emotional interaction.",
+          "visual_features": [
+            "human figure",
+            "characteristic striped garment",
+            "interacting with another character"
+          ],
+          "expected_target_role": "providing emotional counterpoint through comforting presence"
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Brick Wall with Window",
+          "type": "background_entity",
+          "description": "A rustic brick structure present in the background, serving as a consistent location reference.",
+          "visual_features": [
+            "brick texture",
+            "structural window outline",
+            "indicative of building entrance"
+          ],
+          "expected_target_role": "background element providing scene consistency"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA person is held comfortingly by another near a rustic building entrance.\n\nTarget panel description:\nSitting on the ground, a pair embraces and consoles each other amidst their belongings.\n\nPreserve the following recurring entities from the previous panel:\n1. Emotional Male Character: A male character involved in the interaction, visibly emotional.. Visual features: human figure; short dark hair; present in expressively emotional posture. Expected role in next panel: main focus representative of emotional expression in both panels\n2. Comforting Female Character: A female character providing comfort, identifiable by clothing and emotional interaction.. Visual features: human figure; characteristic striped garment; interacting with another character. Expected role in next panel: providing emotional counterpoint through comforting presence\n3. Brick Wall with Window: A rustic brick structure present in the background, serving as a consistent location reference.. Visual features: brick texture; structural window outline; indicative of building entrance. Expected role in next panel: background element providing scene consistency\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: Sitting on the ground, a pair embraces and consoles each other amidst their belongings. Keep these shared entities recognizable: Emotional Male Character, Comforting Female Character, Brick Wall with Window. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/020_hong_qi_pu/group_001/004_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    }
+  ]
+}

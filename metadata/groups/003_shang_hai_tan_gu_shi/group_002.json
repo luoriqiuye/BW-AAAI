@@ -1,0 +1,1099 @@
+{
+  "book_name": "003_shang_hai_tan_gu_shi",
+  "group_id": "group_002",
+  "source_group_dir": "split_clip_data/003_shang_hai_tan_gu_shi/_vlm_refined_strict_clips/group_002",
+  "group_metadata_path": "metadata/groups/003_shang_hai_tan_gu_shi/group_002.json",
+  "num_clips": 21,
+  "clips": [
+    {
+      "sample_id": "sample_000037",
+      "clip_id": "clip_001",
+      "original_clip_id": "group_002__clip_001",
+      "source_image": "split_clip_data/003_shang_hai_tan_gu_shi/_vlm_refined_strict_clips/group_002/clip_001/panel_001.png",
+      "target_reference_image": "split_clip_data/003_shang_hai_tan_gu_shi/_vlm_refined_strict_clips/group_002/clip_001/panel_002.png",
+      "source_caption_en": "A man in a patterned robe reclines in a chair while others interact with him at the table.",
+      "target_caption_en": "A group of people gathers at the table, a man leaning forward smiles as others participate in the discussion.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Seated man with patterned robe",
+          "type": "main_character",
+          "description": "A person wearing a detailed patterned robe, seated in a chair, likely involved in a discussion.",
+          "visual_features": [
+            "patterned robe",
+            "reclining position"
+          ],
+          "expected_target_role": "A central figure participating in the scene."
+        },
+        {
+          "entity_id": "obj_01",
+          "name": "Central table",
+          "type": "prop",
+          "description": "A table with utensils and other items used in the gathering.",
+          "visual_features": [
+            "rectangular shape",
+            "tableware depicted"
+          ],
+          "expected_target_role": "An item around which the scene's interactions occur."
+        }
+      ],
+      "entity_status": "usable_low_entity_count",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA man in a patterned robe reclines in a chair while others interact with him at the table.\n\nTarget panel description:\nA group of people gathers at the table, a man leaning forward smiles as others participate in the discussion.\n\nPreserve the following recurring entities from the previous panel:\n1. Seated man with patterned robe: A person wearing a detailed patterned robe, seated in a chair, likely involved in a discussion.. Visual features: patterned robe; reclining position. Expected role in next panel: A central figure participating in the scene.\n2. Central table: A table with utensils and other items used in the gathering.. Visual features: rectangular shape; tableware depicted. Expected role in next panel: An item around which the scene's interactions occur.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: A group of people gathers at the table, a man leaning forward smiles as others participate in the discussion. Keep these shared entities recognizable: Seated man with patterned robe, Central table. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/003_shang_hai_tan_gu_shi/_vlm_refined_strict_clips/group_002/clip_001/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": "Included entity metadata with status=usable_low_entity_count: Due to image complexity, fewer than 3 entities have been identified."
+    },
+    {
+      "sample_id": "sample_000038",
+      "clip_id": "clip_002",
+      "original_clip_id": "group_002__clip_002",
+      "source_image": "split_clip_data/003_shang_hai_tan_gu_shi/_vlm_refined_strict_clips/group_002/clip_002/panel_001.png",
+      "target_reference_image": "split_clip_data/003_shang_hai_tan_gu_shi/_vlm_refined_strict_clips/group_002/clip_002/panel_002.png",
+      "source_caption_en": "Three men are seated around a table talking, with objects such as plates and bottles on the table.",
+      "target_caption_en": "A fourth person wearing a patterned blanket joins the group at the table, engaging with the discussion.",
+      "persistent_entities": [
+        {
+          "entity_id": "obj_01",
+          "name": "bottle",
+          "type": "prop",
+          "description": "A bottle placed on the table occupying a noticeable position.",
+          "visual_features": [
+            "tall",
+            "narrow",
+            "cylindrical neck"
+          ],
+          "expected_target_role": "to continue as participants in the conversation"
+        },
+        {
+          "entity_id": "obj_02",
+          "name": "plate",
+          "type": "prop",
+          "description": "A plate with distinguishable food items visible on the table.",
+          "visual_features": [
+            "round",
+            "flat"
+          ],
+          "expected_target_role": "to continue as ambient participants around the table"
+        },
+        {
+          "entity_id": "char_01",
+          "name": "man in a patterned robe",
+          "type": "main_character",
+          "description": "A man engaging actively in the discussion at the table.",
+          "visual_features": [
+            "patterned robe",
+            "seated posture"
+          ],
+          "expected_target_role": "to continue involvement in the discussion"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nThree men are seated around a table talking, with objects such as plates and bottles on the table.\n\nTarget panel description:\nA fourth person wearing a patterned blanket joins the group at the table, engaging with the discussion.\n\nPreserve the following recurring entities from the previous panel:\n1. bottle: A bottle placed on the table occupying a noticeable position.. Visual features: tall; narrow; cylindrical neck. Expected role in next panel: to continue as participants in the conversation\n2. plate: A plate with distinguishable food items visible on the table.. Visual features: round; flat. Expected role in next panel: to continue as ambient participants around the table\n3. man in a patterned robe: A man engaging actively in the discussion at the table.. Visual features: patterned robe; seated posture. Expected role in next panel: to continue involvement in the discussion\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: A fourth person wearing a patterned blanket joins the group at the table, engaging with the discussion. Keep these shared entities recognizable: bottle, plate, man in a patterned robe. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/003_shang_hai_tan_gu_shi/_vlm_refined_strict_clips/group_002/clip_002/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_000039",
+      "clip_id": "clip_003",
+      "original_clip_id": "group_002__clip_003",
+      "source_image": "split_clip_data/003_shang_hai_tan_gu_shi/_vlm_refined_strict_clips/group_002/clip_003/panel_001.png",
+      "target_reference_image": "split_clip_data/003_shang_hai_tan_gu_shi/_vlm_refined_strict_clips/group_002/clip_003/panel_002.png",
+      "source_caption_en": "A person wearing a jacket sits at a table in a bustling establishment while reaching for something, with a bottle and a glass in front of them.",
+      "target_caption_en": "A second person leans towards the seated person at the table, engaging in close communication, with the surroundings still bustling with activity.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Seated individual",
+          "type": "main_character",
+          "description": "A main character seated at the table wearing a jacket.",
+          "visual_features": [
+            "seated posture",
+            "jacket",
+            "visible at table"
+          ],
+          "expected_target_role": "primary presence in communication context."
+        },
+        {
+          "entity_id": "obj_01",
+          "name": "Table bottle",
+          "type": "prop",
+          "description": "A bottle placed on the table.",
+          "visual_features": [
+            "glass material",
+            "cylindrical shape"
+          ],
+          "expected_target_role": "stable prop in both panels."
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Round table",
+          "type": "scene_landmark",
+          "description": "A round table used as a gathering spot.",
+          "visual_features": [
+            "circular shape",
+            "supports objects and seating"
+          ],
+          "expected_target_role": "central gathering spot for interaction."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA person wearing a jacket sits at a table in a bustling establishment while reaching for something, with a bottle and a glass in front of them.\n\nTarget panel description:\nA second person leans towards the seated person at the table, engaging in close communication, with the surroundings still bustling with activity.\n\nPreserve the following recurring entities from the previous panel:\n1. Seated individual: A main character seated at the table wearing a jacket.. Visual features: seated posture; jacket; visible at table. Expected role in next panel: primary presence in communication context.\n2. Table bottle: A bottle placed on the table.. Visual features: glass material; cylindrical shape. Expected role in next panel: stable prop in both panels.\n3. Round table: A round table used as a gathering spot.. Visual features: circular shape; supports objects and seating. Expected role in next panel: central gathering spot for interaction.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: A second person leans towards the seated person at the table, engaging in close communication, with the surroundings still bustling with activity. Keep these shared entities recognizable: Seated individual, Table bottle, Round table. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/003_shang_hai_tan_gu_shi/_vlm_refined_strict_clips/group_002/clip_003/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_000040",
+      "clip_id": "clip_004",
+      "original_clip_id": "group_002__clip_004",
+      "source_image": "split_clip_data/003_shang_hai_tan_gu_shi/_vlm_refined_strict_clips/group_002/clip_004/panel_001.png",
+      "target_reference_image": "split_clip_data/003_shang_hai_tan_gu_shi/_vlm_refined_strict_clips/group_002/clip_004/panel_002.png",
+      "source_caption_en": "A group of individuals are seated around a table engaging in a discussion, with a visible chair and traditional decorations surrounding the scene.",
+      "target_caption_en": "The group leans closer together at the table, appearing involved in a deeper and more focused discussion.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Figure with prominent hairstyle",
+          "type": "main_character",
+          "description": "An individual with distinct hair features seated at the table.",
+          "visual_features": [
+            "short hair",
+            "seated",
+            "engaged in discussion"
+          ],
+          "expected_target_role": "main-participant in the discussion"
+        },
+        {
+          "entity_id": "obj_01",
+          "name": "Wooden Chair",
+          "type": "prop",
+          "description": "The chair near the table where individuals are seated.",
+          "visual_features": [
+            "wooden construction",
+            "near table",
+            "partially visible armrest"
+          ],
+          "expected_target_role": "supporting prop in the scene"
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Woven Partition",
+          "type": "background_entity",
+          "description": "Decorative background element surrounding the gathering.",
+          "visual_features": [
+            "geometric patterns",
+            "traditional style",
+            "visible behind characters"
+          ],
+          "expected_target_role": "enhances traditional atmosphere"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA group of individuals are seated around a table engaging in a discussion, with a visible chair and traditional decorations surrounding the scene.\n\nTarget panel description:\nThe group leans closer together at the table, appearing involved in a deeper and more focused discussion.\n\nPreserve the following recurring entities from the previous panel:\n1. Figure with prominent hairstyle: An individual with distinct hair features seated at the table.. Visual features: short hair; seated; engaged in discussion. Expected role in next panel: main-participant in the discussion\n2. Wooden Chair: The chair near the table where individuals are seated.. Visual features: wooden construction; near table; partially visible armrest. Expected role in next panel: supporting prop in the scene\n3. Woven Partition: Decorative background element surrounding the gathering.. Visual features: geometric patterns; traditional style; visible behind characters. Expected role in next panel: enhances traditional atmosphere\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The group leans closer together at the table, appearing involved in a deeper and more focused discussion. Keep these shared entities recognizable: Figure with prominent hairstyle, Wooden Chair, Woven Partition. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/003_shang_hai_tan_gu_shi/_vlm_refined_strict_clips/group_002/clip_004/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_000041",
+      "clip_id": "clip_005",
+      "original_clip_id": "group_002__clip_005",
+      "source_image": "split_clip_data/003_shang_hai_tan_gu_shi/_vlm_refined_strict_clips/group_002/clip_005/panel_001.png",
+      "target_reference_image": "split_clip_data/003_shang_hai_tan_gu_shi/_vlm_refined_strict_clips/group_002/clip_005/panel_002.png",
+      "source_caption_en": "Several individuals are conversing on a bustling street surrounded by buildings and advertisements.",
+      "target_caption_en": "A car is temporarily halted among a busy crowd of pedestrians as individuals interact nearby.",
+      "persistent_entities": [
+        {
+          "entity_id": "bg_01",
+          "name": "Central Tower",
+          "type": "scene_landmark",
+          "description": "A distinctive multi-story tower located prominently in the scene.",
+          "visual_features": [
+            "multi-tier architecture",
+            "high tower"
+          ],
+          "expected_target_role": "Architectural background landmark present in both scenes."
+        },
+        {
+          "entity_id": "vehicle_01",
+          "name": "Stopped Car",
+          "type": "vehicle",
+          "description": "A car, standing still in the busy street among a crowd of onlookers.",
+          "visual_features": [
+            "large size",
+            "side windows"
+          ],
+          "expected_target_role": "Primary action focus; a vehicle seen in the busy street."
+        },
+        {
+          "entity_id": "char_01",
+          "name": "Man with Hat",
+          "type": "main_character",
+          "description": "A person wearing a hat, depicted from the front while conversing.",
+          "visual_features": [
+            "wide-brim hat",
+            "in the front"
+          ],
+          "expected_target_role": "Character engaging with others in the narrative."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nSeveral individuals are conversing on a bustling street surrounded by buildings and advertisements.\n\nTarget panel description:\nA car is temporarily halted among a busy crowd of pedestrians as individuals interact nearby.\n\nPreserve the following recurring entities from the previous panel:\n1. Central Tower: A distinctive multi-story tower located prominently in the scene.. Visual features: multi-tier architecture; high tower. Expected role in next panel: Architectural background landmark present in both scenes.\n2. Stopped Car: A car, standing still in the busy street among a crowd of onlookers.. Visual features: large size; side windows. Expected role in next panel: Primary action focus; a vehicle seen in the busy street.\n3. Man with Hat: A person wearing a hat, depicted from the front while conversing.. Visual features: wide-brim hat; in the front. Expected role in next panel: Character engaging with others in the narrative.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: A car is temporarily halted among a busy crowd of pedestrians as individuals interact nearby. Keep these shared entities recognizable: Central Tower, Stopped Car, Man with Hat. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/003_shang_hai_tan_gu_shi/_vlm_refined_strict_clips/group_002/clip_005/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_000042",
+      "clip_id": "clip_006",
+      "original_clip_id": "group_002__clip_006",
+      "source_image": "split_clip_data/003_shang_hai_tan_gu_shi/_vlm_refined_strict_clips/group_002/clip_006/panel_001.png",
+      "target_reference_image": "split_clip_data/003_shang_hai_tan_gu_shi/_vlm_refined_strict_clips/group_002/clip_006/panel_002.png",
+      "source_caption_en": "A car carrying multiple passengers drives through a city street featuring tall, ornate buildings.",
+      "target_caption_en": "The car arrives at a gate near a tall building while another vehicle is parked nearby, with passengers preparing to disembark.",
+      "persistent_entities": [
+        {
+          "entity_id": "vehicle_01",
+          "name": "Primary Car",
+          "type": "vehicle",
+          "description": "A classic car, distinctively drawn, carrying multiple passengers.",
+          "visual_features": [
+            "classic design",
+            "frontal headlights",
+            "passenger views"
+          ],
+          "expected_target_role": "A recurring vehicle in the plot likely transporting passengers."
+        },
+        {
+          "entity_id": "building_01",
+          "name": "Background Building",
+          "type": "building",
+          "description": "A tall ornate building visible in the background in both panels.",
+          "visual_features": [
+            "tall structure",
+            "ornate architecture",
+            "multiple domes or towers"
+          ],
+          "expected_target_role": "Serves as a prominent landmark in the scene."
+        }
+      ],
+      "entity_status": "usable_low_entity_count",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA car carrying multiple passengers drives through a city street featuring tall, ornate buildings.\n\nTarget panel description:\nThe car arrives at a gate near a tall building while another vehicle is parked nearby, with passengers preparing to disembark.\n\nPreserve the following recurring entities from the previous panel:\n1. Primary Car: A classic car, distinctively drawn, carrying multiple passengers.. Visual features: classic design; frontal headlights; passenger views. Expected role in next panel: A recurring vehicle in the plot likely transporting passengers.\n2. Background Building: A tall ornate building visible in the background in both panels.. Visual features: tall structure; ornate architecture; multiple domes or towers. Expected role in next panel: Serves as a prominent landmark in the scene.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The car arrives at a gate near a tall building while another vehicle is parked nearby, with passengers preparing to disembark. Keep these shared entities recognizable: Primary Car, Background Building. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/003_shang_hai_tan_gu_shi/_vlm_refined_strict_clips/group_002/clip_006/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": "Included entity metadata with status=usable_low_entity_count: Extracted entities based on clarity and persistence in the panels."
+    },
+    {
+      "sample_id": "sample_000043",
+      "clip_id": "clip_007",
+      "original_clip_id": "group_002__clip_007",
+      "source_image": "split_clip_data/003_shang_hai_tan_gu_shi/_vlm_refined_strict_clips/group_002/clip_007/panel_001.png",
+      "target_reference_image": "split_clip_data/003_shang_hai_tan_gu_shi/_vlm_refined_strict_clips/group_002/clip_007/panel_002.png",
+      "source_caption_en": "Two men with hats and coats emerge armed from a stopped car as another figure remains inside.",
+      "target_caption_en": "The armed men confront the passengers and driver of another vehicle, demanding their attention.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Tall Hat-Wearing Man",
+          "type": "main_character",
+          "description": "An individual wearing a coat and tilting their hat forward, holding a weapon.",
+          "visual_features": [
+            "hat",
+            "weapon",
+            "coat"
+          ],
+          "expected_target_role": "Main participant in on-foot interaction."
+        },
+        {
+          "entity_id": "char_02",
+          "name": "Companion with Weapon",
+          "type": "main_character",
+          "description": "An individual next to the hat-wearing man, holding a weapon as well.",
+          "visual_features": [
+            "coat",
+            "weapon"
+          ],
+          "expected_target_role": "Important participant advancing confrontation."
+        },
+        {
+          "entity_id": "vehicle_01",
+          "name": "Original Vehicle",
+          "type": "vehicle",
+          "description": "The vehicle from which the characters egressed.",
+          "visual_features": [
+            "four doors",
+            "curved roof"
+          ],
+          "expected_target_role": "Important setting element."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nTwo men with hats and coats emerge armed from a stopped car as another figure remains inside.\n\nTarget panel description:\nThe armed men confront the passengers and driver of another vehicle, demanding their attention.\n\nPreserve the following recurring entities from the previous panel:\n1. Tall Hat-Wearing Man: An individual wearing a coat and tilting their hat forward, holding a weapon.. Visual features: hat; weapon; coat. Expected role in next panel: Main participant in on-foot interaction.\n2. Companion with Weapon: An individual next to the hat-wearing man, holding a weapon as well.. Visual features: coat; weapon. Expected role in next panel: Important participant advancing confrontation.\n3. Original Vehicle: The vehicle from which the characters egressed.. Visual features: four doors; curved roof. Expected role in next panel: Important setting element.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The armed men confront the passengers and driver of another vehicle, demanding their attention. Keep these shared entities recognizable: Tall Hat-Wearing Man, Companion with Weapon, Original Vehicle. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/003_shang_hai_tan_gu_shi/_vlm_refined_strict_clips/group_002/clip_007/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_000044",
+      "clip_id": "clip_008",
+      "original_clip_id": "group_002__clip_008",
+      "source_image": "split_clip_data/003_shang_hai_tan_gu_shi/_vlm_refined_strict_clips/group_002/clip_008/panel_001.png",
+      "target_reference_image": "split_clip_data/003_shang_hai_tan_gu_shi/_vlm_refined_strict_clips/group_002/clip_008/panel_002.png",
+      "source_caption_en": "A person in a car is approached by an official holding a document while others observe nearby.",
+      "target_caption_en": "The individual steps out of the car and is escorted towards another vehicle by two figures.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Car Passenger A",
+          "type": "main_character",
+          "description": "A character sitting in the car, fielded by officials.",
+          "visual_features": [
+            "sitting in car",
+            "light shirt",
+            "hand visible"
+          ],
+          "expected_target_role": "A key individual interacting with the officials."
+        },
+        {
+          "entity_id": "supp_01",
+          "name": "Official with Document",
+          "type": "supporting_character",
+          "description": "An official presenting a document to the character in the car.",
+          "visual_features": [
+            "standing character",
+            "holding a paper",
+            "wearing function-oriented outfit"
+          ],
+          "expected_target_role": "An authoritative figure guiding events."
+        },
+        {
+          "entity_id": "vehicle_01",
+          "name": "Main Car",
+          "type": "vehicle",
+          "description": "The car used by the main character in the scenes.",
+          "visual_features": [
+            "four-door car",
+            "close-view paneling",
+            "visible wheels"
+          ],
+          "expected_target_role": "Transportation and setting focus of the events."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA person in a car is approached by an official holding a document while others observe nearby.\n\nTarget panel description:\nThe individual steps out of the car and is escorted towards another vehicle by two figures.\n\nPreserve the following recurring entities from the previous panel:\n1. Car Passenger A: A character sitting in the car, fielded by officials.. Visual features: sitting in car; light shirt; hand visible. Expected role in next panel: A key individual interacting with the officials.\n2. Official with Document: An official presenting a document to the character in the car.. Visual features: standing character; holding a paper; wearing function-oriented outfit. Expected role in next panel: An authoritative figure guiding events.\n3. Main Car: The car used by the main character in the scenes.. Visual features: four-door car; close-view paneling; visible wheels. Expected role in next panel: Transportation and setting focus of the events.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The individual steps out of the car and is escorted towards another vehicle by two figures. Keep these shared entities recognizable: Car Passenger A, Official with Document, Main Car. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/003_shang_hai_tan_gu_shi/_vlm_refined_strict_clips/group_002/clip_008/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_000045",
+      "clip_id": "clip_009",
+      "original_clip_id": "group_002__clip_009",
+      "source_image": "split_clip_data/003_shang_hai_tan_gu_shi/_vlm_refined_strict_clips/group_002/clip_009/panel_001.png",
+      "target_reference_image": "split_clip_data/003_shang_hai_tan_gu_shi/_vlm_refined_strict_clips/group_002/clip_009/panel_002.png",
+      "source_caption_en": "A car approaches and stops near residential buildings and a utility pole.",
+      "target_caption_en": "Several individuals interact near a parked car, discussing or negotiating.",
+      "persistent_entities": [
+        {
+          "entity_id": "vehicle_01",
+          "name": "Parked car",
+          "type": "vehicle",
+          "description": "A classic-style parked automobile",
+          "visual_features": [
+            "details such as headlights, curved design"
+          ],
+          "expected_target_role": "To indicate the presence and events linked to transportation."
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Residential building",
+          "type": "scene_landmark",
+          "description": "A residential building with distinct outline",
+          "visual_features": [
+            "tall structure, design indicating residential or commercial use"
+          ],
+          "expected_target_role": "To provide an environment."
+        },
+        {
+          "entity_id": "obj_01",
+          "name": "Utility pole",
+          "type": "prop",
+          "description": "A utility pole connected to visible wires",
+          "visual_features": [
+            "tall utility pole with cross beams, wiring"
+          ],
+          "expected_target_role": "To suggest infrastructure and urban setting."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA car approaches and stops near residential buildings and a utility pole.\n\nTarget panel description:\nSeveral individuals interact near a parked car, discussing or negotiating.\n\nPreserve the following recurring entities from the previous panel:\n1. Parked car: A classic-style parked automobile. Visual features: details such as headlights, curved design. Expected role in next panel: To indicate the presence and events linked to transportation.\n2. Residential building: A residential building with distinct outline. Visual features: tall structure, design indicating residential or commercial use. Expected role in next panel: To provide an environment.\n3. Utility pole: A utility pole connected to visible wires. Visual features: tall utility pole with cross beams, wiring. Expected role in next panel: To suggest infrastructure and urban setting.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: Several individuals interact near a parked car, discussing or negotiating. Keep these shared entities recognizable: Parked car, Residential building, Utility pole. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/003_shang_hai_tan_gu_shi/_vlm_refined_strict_clips/group_002/clip_009/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_000046",
+      "clip_id": "clip_010",
+      "original_clip_id": "group_002__clip_010",
+      "source_image": "split_clip_data/003_shang_hai_tan_gu_shi/_vlm_refined_strict_clips/group_002/clip_010/panel_001.png",
+      "target_reference_image": "split_clip_data/003_shang_hai_tan_gu_shi/_vlm_refined_strict_clips/group_002/clip_010/panel_002.png",
+      "source_caption_en": "A man in uniform speaks on the phone while another person stands nearby in an office with furnishings and equipment.",
+      "target_caption_en": "Multiple individuals are having a discussion in a room equipped with furniture, appearing to be a continuation of the previous setting.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Uniformed man",
+          "type": "main_character",
+          "description": "Man in uniform visible in both scenes, engaged in dialogue.",
+          "visual_features": [
+            "uniform",
+            "standing posture",
+            "facial expression visible"
+          ],
+          "expected_target_role": "main presence in discussion and office interactions."
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Office furnishings",
+          "type": "scene_landmark",
+          "description": "Office scenery recurring in both panels, includes furnishings and desks.",
+          "visual_features": [
+            "desk",
+            "office chair",
+            "room elements such as a lamp"
+          ],
+          "expected_target_role": "represents the ongoing environment for the interactions."
+        },
+        {
+          "entity_id": "supp_01",
+          "name": "Seated individual",
+          "type": "supporting_character",
+          "description": "Seated man closer to foreground, appears involved in ongoing events.",
+          "visual_features": [
+            "sitting posture",
+            "nearby phone",
+            "basic clothing detail"
+          ],
+          "expected_target_role": "secondary participant in scenario or discussion."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA man in uniform speaks on the phone while another person stands nearby in an office with furnishings and equipment.\n\nTarget panel description:\nMultiple individuals are having a discussion in a room equipped with furniture, appearing to be a continuation of the previous setting.\n\nPreserve the following recurring entities from the previous panel:\n1. Uniformed man: Man in uniform visible in both scenes, engaged in dialogue.. Visual features: uniform; standing posture; facial expression visible. Expected role in next panel: main presence in discussion and office interactions.\n2. Office furnishings: Office scenery recurring in both panels, includes furnishings and desks.. Visual features: desk; office chair; room elements such as a lamp. Expected role in next panel: represents the ongoing environment for the interactions.\n3. Seated individual: Seated man closer to foreground, appears involved in ongoing events.. Visual features: sitting posture; nearby phone; basic clothing detail. Expected role in next panel: secondary participant in scenario or discussion.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: Multiple individuals are having a discussion in a room equipped with furniture, appearing to be a continuation of the previous setting. Keep these shared entities recognizable: Uniformed man, Office furnishings, Seated individual. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/003_shang_hai_tan_gu_shi/_vlm_refined_strict_clips/group_002/clip_010/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_000047",
+      "clip_id": "clip_011",
+      "original_clip_id": "group_002__clip_011",
+      "source_image": "split_clip_data/003_shang_hai_tan_gu_shi/_vlm_refined_strict_clips/group_002/clip_011/panel_001.png",
+      "target_reference_image": "split_clip_data/003_shang_hai_tan_gu_shi/_vlm_refined_strict_clips/group_002/clip_011/panel_002.png",
+      "source_caption_en": "A man in a suit stands near a desk with papers and objects, gesturing thoughtfully.",
+      "target_caption_en": "Three individuals, including a man in uniform, gather near the desk to examine a document.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Man in suit",
+          "type": "main_character",
+          "description": "A man in a suit present in both panels near the desk.",
+          "visual_features": [
+            "wears a suit",
+            "gesturing or interacting"
+          ],
+          "expected_target_role": "main character in the examination scene"
+        },
+        {
+          "entity_id": "obj_01",
+          "name": "Desk",
+          "type": "prop",
+          "description": "The desk prominently seen in both panels, serving as a focal point.",
+          "visual_features": [
+            "prominent positioned table",
+            "contains objects like papers"
+          ],
+          "expected_target_role": "support object for interactions and paper examination"
+        },
+        {
+          "entity_id": "obj_02",
+          "name": "Documents",
+          "type": "prop",
+          "description": "A set of papers or documents visible on the desk in both panels.",
+          "visual_features": [
+            "stack or spread on table",
+            "papers"
+          ],
+          "expected_target_role": "center of focus for examination by characters"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA man in a suit stands near a desk with papers and objects, gesturing thoughtfully.\n\nTarget panel description:\nThree individuals, including a man in uniform, gather near the desk to examine a document.\n\nPreserve the following recurring entities from the previous panel:\n1. Man in suit: A man in a suit present in both panels near the desk.. Visual features: wears a suit; gesturing or interacting. Expected role in next panel: main character in the examination scene\n2. Desk: The desk prominently seen in both panels, serving as a focal point.. Visual features: prominent positioned table; contains objects like papers. Expected role in next panel: support object for interactions and paper examination\n3. Documents: A set of papers or documents visible on the desk in both panels.. Visual features: stack or spread on table; papers. Expected role in next panel: center of focus for examination by characters\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: Three individuals, including a man in uniform, gather near the desk to examine a document. Keep these shared entities recognizable: Man in suit, Desk, Documents. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/003_shang_hai_tan_gu_shi/_vlm_refined_strict_clips/group_002/clip_011/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_000048",
+      "clip_id": "clip_012",
+      "original_clip_id": "group_002__clip_012",
+      "source_image": "split_clip_data/003_shang_hai_tan_gu_shi/_vlm_refined_strict_clips/group_002/clip_012/panel_001.png",
+      "target_reference_image": "split_clip_data/003_shang_hai_tan_gu_shi/_vlm_refined_strict_clips/group_002/clip_012/panel_002.png",
+      "source_caption_en": "Two men sit near a table with food and converse as one gestures with his hand.",
+      "target_caption_en": "One man stands and speaks to the seated man, carrying a bag in his hand.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Seated man",
+          "type": "main_character",
+          "description": "The man seated near the table, visible in both panels, engaged in conversation.",
+          "visual_features": [
+            "seated posture",
+            "short hair",
+            "interacting with table items"
+          ],
+          "expected_target_role": "main_character"
+        },
+        {
+          "entity_id": "char_02",
+          "name": "Standing man",
+          "type": "main_character",
+          "description": "The man standing in the scene in panel two who was also seated in the first panel.",
+          "visual_features": [
+            "standing posture",
+            "carrying a bag",
+            "gesturing"
+          ],
+          "expected_target_role": "main_character"
+        },
+        {
+          "entity_id": "obj_01",
+          "name": "Table",
+          "type": "prop",
+          "description": "The table where the characters interact, present in both panels.",
+          "visual_features": [
+            "simple structure",
+            "used for conversation and food"
+          ],
+          "expected_target_role": "prop"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nTwo men sit near a table with food and converse as one gestures with his hand.\n\nTarget panel description:\nOne man stands and speaks to the seated man, carrying a bag in his hand.\n\nPreserve the following recurring entities from the previous panel:\n1. Seated man: The man seated near the table, visible in both panels, engaged in conversation.. Visual features: seated posture; short hair; interacting with table items. Expected role in next panel: main_character\n2. Standing man: The man standing in the scene in panel two who was also seated in the first panel.. Visual features: standing posture; carrying a bag; gesturing. Expected role in next panel: main_character\n3. Table: The table where the characters interact, present in both panels.. Visual features: simple structure; used for conversation and food. Expected role in next panel: prop\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: One man stands and speaks to the seated man, carrying a bag in his hand. Keep these shared entities recognizable: Seated man, Standing man, Table. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/003_shang_hai_tan_gu_shi/_vlm_refined_strict_clips/group_002/clip_012/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_000049",
+      "clip_id": "clip_013",
+      "original_clip_id": "group_002__clip_013",
+      "source_image": "split_clip_data/003_shang_hai_tan_gu_shi/_vlm_refined_strict_clips/group_002/clip_013/panel_001.png",
+      "target_reference_image": "split_clip_data/003_shang_hai_tan_gu_shi/_vlm_refined_strict_clips/group_002/clip_013/panel_002.png",
+      "source_caption_en": "A person in a striped robe oversees another seated individual writing on a document with a calligraphy brush.",
+      "target_caption_en": "The standing person in the striped robe interacts with multiple individuals in a setting involving a phone and an envelope.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "striped_robed_man",
+          "type": "main_character",
+          "description": "A standing figure wearing a striped robe visible in both panels.",
+          "visual_features": [
+            "striped robe",
+            "standing posture"
+          ],
+          "expected_target_role": "To oversee activities and interact with others."
+        },
+        {
+          "entity_id": "obj_01",
+          "name": "envelope",
+          "type": "prop",
+          "description": "An item of communication or documentation exchanged.",
+          "visual_features": [
+            "rectangular shape",
+            "handheld"
+          ],
+          "expected_target_role": "A prop held or discussed by characters in both panels."
+        }
+      ],
+      "entity_status": "usable_low_entity_count",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA person in a striped robe oversees another seated individual writing on a document with a calligraphy brush.\n\nTarget panel description:\nThe standing person in the striped robe interacts with multiple individuals in a setting involving a phone and an envelope.\n\nPreserve the following recurring entities from the previous panel:\n1. striped_robed_man: A standing figure wearing a striped robe visible in both panels.. Visual features: striped robe; standing posture. Expected role in next panel: To oversee activities and interact with others.\n2. envelope: An item of communication or documentation exchanged.. Visual features: rectangular shape; handheld. Expected role in next panel: A prop held or discussed by characters in both panels.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The standing person in the striped robe interacts with multiple individuals in a setting involving a phone and an envelope. Keep these shared entities recognizable: striped_robed_man, envelope. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/003_shang_hai_tan_gu_shi/_vlm_refined_strict_clips/group_002/clip_013/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": "Included entity metadata with status=usable_low_entity_count: From observation of the entities clearly present in both panels, the list of shared entities includes the standing man in the striped robe and the document envelope prop."
+    },
+    {
+      "sample_id": "sample_000050",
+      "clip_id": "clip_014",
+      "original_clip_id": "group_002__clip_014",
+      "source_image": "split_clip_data/003_shang_hai_tan_gu_shi/_vlm_refined_strict_clips/group_002/clip_014/panel_001.png",
+      "target_reference_image": "split_clip_data/003_shang_hai_tan_gu_shi/_vlm_refined_strict_clips/group_002/clip_014/panel_002.png",
+      "source_caption_en": "A man stands in the room with his hands on his hips while two other individuals sit and discuss.",
+      "target_caption_en": "The group gathers around a table examining documents as one individual points and explains.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "standing man",
+          "type": "main_character",
+          "description": "The man standing upright with a distinct coat and belt.",
+          "visual_features": [
+            "upright posture",
+            "coat worn open"
+          ],
+          "expected_target_role": "active participant in the discussion around the table."
+        },
+        {
+          "entity_id": "supp_01",
+          "name": "seated figure",
+          "type": "supporting_character",
+          "description": "An individual seated in the room near the table in both panels.",
+          "visual_features": [
+            "short hairstyle",
+            "visible arm gesture"
+          ],
+          "expected_target_role": "participant examining documents"
+        },
+        {
+          "entity_id": "obj_01",
+          "name": "patterned cloth",
+          "type": "prop",
+          "description": "The patterned cloth visible in the scene.",
+          "visual_features": [
+            "distinct circular patterns"
+          ],
+          "expected_target_role": "decorative or table cover during examination."
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "table",
+          "type": "scene_landmark",
+          "description": "The large rectangular table around which the characters gather.",
+          "visual_features": [
+            "rectangular, supporting structure"
+          ],
+          "expected_target_role": "central location for the discussion and documentation."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA man stands in the room with his hands on his hips while two other individuals sit and discuss.\n\nTarget panel description:\nThe group gathers around a table examining documents as one individual points and explains.\n\nPreserve the following recurring entities from the previous panel:\n1. standing man: The man standing upright with a distinct coat and belt.. Visual features: upright posture; coat worn open. Expected role in next panel: active participant in the discussion around the table.\n2. seated figure: An individual seated in the room near the table in both panels.. Visual features: short hairstyle; visible arm gesture. Expected role in next panel: participant examining documents\n3. patterned cloth: The patterned cloth visible in the scene.. Visual features: distinct circular patterns. Expected role in next panel: decorative or table cover during examination.\n4. table: The large rectangular table around which the characters gather.. Visual features: rectangular, supporting structure. Expected role in next panel: central location for the discussion and documentation.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The group gathers around a table examining documents as one individual points and explains. Keep these shared entities recognizable: standing man, seated figure, patterned cloth, table. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/003_shang_hai_tan_gu_shi/_vlm_refined_strict_clips/group_002/clip_014/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_000051",
+      "clip_id": "clip_015",
+      "original_clip_id": "group_002__clip_015",
+      "source_image": "split_clip_data/003_shang_hai_tan_gu_shi/_vlm_refined_strict_clips/group_002/clip_015/panel_001.png",
+      "target_reference_image": "split_clip_data/003_shang_hai_tan_gu_shi/_vlm_refined_strict_clips/group_002/clip_015/panel_002.png",
+      "source_caption_en": "A crowded marketplace with several people interacting among food stalls and vendors under a sunny day.",
+      "target_caption_en": "A car arrives and stops in front of a building, attracting the attention of the people in the marketplace.",
+      "persistent_entities": [
+        {
+          "entity_id": "bg_01",
+          "name": "Multi-roof building",
+          "type": "scene_landmark",
+          "description": "The distinctive building with multiple rooftops visible in the background.",
+          "visual_features": [
+            "multi-tiered roof",
+            "arched windows"
+          ],
+          "expected_target_role": "Scene landmark."
+        },
+        {
+          "entity_id": "grp_01",
+          "name": "Marketplace crowd",
+          "type": "crowd",
+          "description": "The marketplace crowd and their interactions.",
+          "visual_features": [
+            "group of people",
+            "bustling activities"
+          ],
+          "expected_target_role": "Background interaction."
+        },
+        {
+          "entity_id": "obj_01",
+          "name": "Market stall",
+          "type": "prop",
+          "description": "The stall with an umbrella offering shade.",
+          "visual_features": [
+            "large umbrella",
+            "vendors present"
+          ],
+          "expected_target_role": "Continuity of the marketplace setting."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA crowded marketplace with several people interacting among food stalls and vendors under a sunny day.\n\nTarget panel description:\nA car arrives and stops in front of a building, attracting the attention of the people in the marketplace.\n\nPreserve the following recurring entities from the previous panel:\n1. Multi-roof building: The distinctive building with multiple rooftops visible in the background.. Visual features: multi-tiered roof; arched windows. Expected role in next panel: Scene landmark.\n2. Marketplace crowd: The marketplace crowd and their interactions.. Visual features: group of people; bustling activities. Expected role in next panel: Background interaction.\n3. Market stall: The stall with an umbrella offering shade.. Visual features: large umbrella; vendors present. Expected role in next panel: Continuity of the marketplace setting.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: A car arrives and stops in front of a building, attracting the attention of the people in the marketplace. Keep these shared entities recognizable: Multi-roof building, Marketplace crowd, Market stall. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/003_shang_hai_tan_gu_shi/_vlm_refined_strict_clips/group_002/clip_015/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_000052",
+      "clip_id": "clip_016",
+      "original_clip_id": "group_002__clip_016",
+      "source_image": "split_clip_data/003_shang_hai_tan_gu_shi/_vlm_refined_strict_clips/group_002/clip_016/panel_001.png",
+      "target_reference_image": "split_clip_data/003_shang_hai_tan_gu_shi/_vlm_refined_strict_clips/group_002/clip_016/panel_002.png",
+      "source_caption_en": "A group of uniformed soldiers confront a crowd in a cobblestone street background.",
+      "target_caption_en": "The confrontation escalates as a man in a hat appears to be arguing with the group's leader while other individuals observe closely.",
+      "persistent_entities": [
+        {
+          "entity_id": "grp_01",
+          "name": "Soldiers",
+          "type": "crowd",
+          "description": "Group of individuals wearing uniforms and holding guns, positioned at the center scene of both panels.",
+          "visual_features": [
+            "Uniforms",
+            "Stance indicating readiness",
+            "Firearms"
+          ],
+          "expected_target_role": "crowd"
+        },
+        {
+          "entity_id": "supp_01",
+          "name": "Man in hat",
+          "type": "supporting_character",
+          "description": "Man in a hat engaging in conversation, depicted to be addressing the soldier leader.",
+          "visual_features": [
+            "Hatted figure",
+            "Gesticulating hands",
+            "Focused posture"
+          ],
+          "expected_target_role": "supporting_character"
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Cobblestone street",
+          "type": "scene_landmark",
+          "description": "Cobblestone street on which all the characters are positioned.",
+          "visual_features": [
+            "Cobblestone pattern",
+            "Street layout"
+          ],
+          "expected_target_role": "scene_landmark"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA group of uniformed soldiers confront a crowd in a cobblestone street background.\n\nTarget panel description:\nThe confrontation escalates as a man in a hat appears to be arguing with the group's leader while other individuals observe closely.\n\nPreserve the following recurring entities from the previous panel:\n1. Soldiers: Group of individuals wearing uniforms and holding guns, positioned at the center scene of both panels.. Visual features: Uniforms; Stance indicating readiness; Firearms. Expected role in next panel: crowd\n2. Man in hat: Man in a hat engaging in conversation, depicted to be addressing the soldier leader.. Visual features: Hatted figure; Gesticulating hands; Focused posture. Expected role in next panel: supporting_character\n3. Cobblestone street: Cobblestone street on which all the characters are positioned.. Visual features: Cobblestone pattern; Street layout. Expected role in next panel: scene_landmark\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The confrontation escalates as a man in a hat appears to be arguing with the group's leader while other individuals observe closely. Keep these shared entities recognizable: Soldiers, Man in hat, Cobblestone street. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/003_shang_hai_tan_gu_shi/_vlm_refined_strict_clips/group_002/clip_016/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_000053",
+      "clip_id": "clip_017",
+      "original_clip_id": "group_002__clip_017",
+      "source_image": "split_clip_data/003_shang_hai_tan_gu_shi/_vlm_refined_strict_clips/group_002/clip_017/panel_001.png",
+      "target_reference_image": "split_clip_data/003_shang_hai_tan_gu_shi/_vlm_refined_strict_clips/group_002/clip_017/panel_002.png",
+      "source_caption_en": "At the table, several characters converse and gesture towards objects, highlighting their focused dialogue.",
+      "target_caption_en": "The characters further engage in their discussion as another stands near with a beverage in hand, emphasizing collaborative exchange.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Seated Character with Gesturing Hand",
+          "type": "main_character",
+          "description": "A character seated at the table, actively interacting with others through gestures.",
+          "visual_features": [
+            "Sitting position",
+            "Hand gesturing",
+            "Focused expression"
+          ],
+          "expected_target_role": "main_character"
+        },
+        {
+          "entity_id": "obj_01",
+          "name": "Central Table",
+          "type": "prop",
+          "description": "A central table visible in both scenes, holding various objects around which the characters interact.",
+          "visual_features": [
+            "Circular structure",
+            "Surface objects visible"
+          ],
+          "expected_target_role": "prop"
+        },
+        {
+          "entity_id": "char_02",
+          "name": "Second Seated Character",
+          "type": "main_character",
+          "description": "Another seated character leaning slightly, contributing to the conversation.",
+          "visual_features": [
+            "Leaning posture",
+            "Proximity to the first character"
+          ],
+          "expected_target_role": "main_character"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nAt the table, several characters converse and gesture towards objects, highlighting their focused dialogue.\n\nTarget panel description:\nThe characters further engage in their discussion as another stands near with a beverage in hand, emphasizing collaborative exchange.\n\nPreserve the following recurring entities from the previous panel:\n1. Seated Character with Gesturing Hand: A character seated at the table, actively interacting with others through gestures.. Visual features: Sitting position; Hand gesturing; Focused expression. Expected role in next panel: main_character\n2. Central Table: A central table visible in both scenes, holding various objects around which the characters interact.. Visual features: Circular structure; Surface objects visible. Expected role in next panel: prop\n3. Second Seated Character: Another seated character leaning slightly, contributing to the conversation.. Visual features: Leaning posture; Proximity to the first character. Expected role in next panel: main_character\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The characters further engage in their discussion as another stands near with a beverage in hand, emphasizing collaborative exchange. Keep these shared entities recognizable: Seated Character with Gesturing Hand, Central Table, Second Seated Character. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/003_shang_hai_tan_gu_shi/_vlm_refined_strict_clips/group_002/clip_017/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_000054",
+      "clip_id": "clip_018",
+      "original_clip_id": "group_002__clip_018",
+      "source_image": "split_clip_data/003_shang_hai_tan_gu_shi/_vlm_refined_strict_clips/group_002/clip_018/panel_001.png",
+      "target_reference_image": "split_clip_data/003_shang_hai_tan_gu_shi/_vlm_refined_strict_clips/group_002/clip_018/panel_002.png",
+      "source_caption_en": "A man sits writing at a table while another man stands nearby observing.",
+      "target_caption_en": "Two men converse near a window under a rooftop beam; their discussion includes another bystander.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Standing man",
+          "type": "main_character",
+          "description": "A man wearing a long striped coat.",
+          "visual_features": [
+            "standing pose",
+            "striped coat"
+          ],
+          "expected_target_role": "Conversation participant"
+        },
+        {
+          "entity_id": "supp_01",
+          "name": "Sitting man",
+          "type": "supporting_character",
+          "description": "A man seated and involved in writing.",
+          "visual_features": [
+            "seated pose",
+            "writing action",
+            "simple coat"
+          ],
+          "expected_target_role": "Conversation participant"
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Paned window",
+          "type": "background_entity",
+          "description": "A window with segmented panes.",
+          "visual_features": [
+            "paned structure",
+            "visible support",
+            "area segmentation"
+          ],
+          "expected_target_role": "Background structure"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA man sits writing at a table while another man stands nearby observing.\n\nTarget panel description:\nTwo men converse near a window under a rooftop beam; their discussion includes another bystander.\n\nPreserve the following recurring entities from the previous panel:\n1. Standing man: A man wearing a long striped coat.. Visual features: standing pose; striped coat. Expected role in next panel: Conversation participant\n2. Sitting man: A man seated and involved in writing.. Visual features: seated pose; writing action; simple coat. Expected role in next panel: Conversation participant\n3. Paned window: A window with segmented panes.. Visual features: paned structure; visible support; area segmentation. Expected role in next panel: Background structure\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: Two men converse near a window under a rooftop beam; their discussion includes another bystander. Keep these shared entities recognizable: Standing man, Sitting man, Paned window. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/003_shang_hai_tan_gu_shi/_vlm_refined_strict_clips/group_002/clip_018/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_000055",
+      "clip_id": "clip_019",
+      "original_clip_id": "group_002__clip_019",
+      "source_image": "split_clip_data/003_shang_hai_tan_gu_shi/_vlm_refined_strict_clips/group_002/clip_019/panel_001.png",
+      "target_reference_image": "split_clip_data/003_shang_hai_tan_gu_shi/_vlm_refined_strict_clips/group_002/clip_019/panel_002.png",
+      "source_caption_en": "Two men are standing near a table talking while one holds a cigarette, accompanied by a seated individual looking towards them.",
+      "target_caption_en": "The discussion continues with the individuals near the table, one gesturing with his hand and the seated individual now preparing to leave.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Standing man 1",
+          "type": "main_character",
+          "description": "A man standing and gesturing with his hands, suggesting active participation in a discussion.",
+          "visual_features": [
+            "standing posture",
+            "gestures"
+          ],
+          "expected_target_role": "main_character"
+        },
+        {
+          "entity_id": "char_02",
+          "name": "Seated individual",
+          "type": "main_character",
+          "description": "A seated individual interacting with the standing men, indicating engagement in the ongoing discussion.",
+          "visual_features": [
+            "seated posture",
+            "looking upwards"
+          ],
+          "expected_target_role": "main_character"
+        },
+        {
+          "entity_id": "supp_01",
+          "name": "Standing man 2",
+          "type": "supporting_character",
+          "description": "Another man standing beside the first, involved in the dialogue with visible gestures and postures.",
+          "visual_features": [
+            "standing posture",
+            "hands placed"
+          ],
+          "expected_target_role": "supporting_character"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nTwo men are standing near a table talking while one holds a cigarette, accompanied by a seated individual looking towards them.\n\nTarget panel description:\nThe discussion continues with the individuals near the table, one gesturing with his hand and the seated individual now preparing to leave.\n\nPreserve the following recurring entities from the previous panel:\n1. Standing man 1: A man standing and gesturing with his hands, suggesting active participation in a discussion.. Visual features: standing posture; gestures. Expected role in next panel: main_character\n2. Seated individual: A seated individual interacting with the standing men, indicating engagement in the ongoing discussion.. Visual features: seated posture; looking upwards. Expected role in next panel: main_character\n3. Standing man 2: Another man standing beside the first, involved in the dialogue with visible gestures and postures.. Visual features: standing posture; hands placed. Expected role in next panel: supporting_character\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The discussion continues with the individuals near the table, one gesturing with his hand and the seated individual now preparing to leave. Keep these shared entities recognizable: Standing man 1, Seated individual, Standing man 2. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/003_shang_hai_tan_gu_shi/_vlm_refined_strict_clips/group_002/clip_019/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_000056",
+      "clip_id": "clip_020",
+      "original_clip_id": "group_002__clip_020",
+      "source_image": "split_clip_data/003_shang_hai_tan_gu_shi/_vlm_refined_strict_clips/group_002/clip_020/panel_001.png",
+      "target_reference_image": "split_clip_data/003_shang_hai_tan_gu_shi/_vlm_refined_strict_clips/group_002/clip_020/panel_002.png",
+      "source_caption_en": "Several individuals gather around a table engaged in conversation, one pointing assertively while others listen intently.",
+      "target_caption_en": "A new man joins the group at the table, standing nearby while discussions among those seated continue.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Seated man in striped clothes",
+          "type": "main_character",
+          "description": "Central figure seated and engaging actively in discussion.",
+          "visual_features": [
+            "seated posture",
+            "gesturing with hands",
+            "distinct attire"
+          ],
+          "expected_target_role": "Participates in the dialogue and is central to the scene."
+        },
+        {
+          "entity_id": "char_02",
+          "name": "Standing man with back facing viewer",
+          "type": "main_character",
+          "description": "Figure standing and gesturing assertively toward the group.",
+          "visual_features": [
+            "standing posture",
+            "actively pointing",
+            "back visible"
+          ],
+          "expected_target_role": "Leads conversation and directs focus."
+        },
+        {
+          "entity_id": "obj_01",
+          "name": "Table",
+          "type": "prop",
+          "description": "The central table around which the group gathers.",
+          "visual_features": [
+            "rectangular",
+            "tabletop",
+            "surrounded by people"
+          ],
+          "expected_target_role": "A focal point of the gathering used by characters."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nSeveral individuals gather around a table engaged in conversation, one pointing assertively while others listen intently.\n\nTarget panel description:\nA new man joins the group at the table, standing nearby while discussions among those seated continue.\n\nPreserve the following recurring entities from the previous panel:\n1. Seated man in striped clothes: Central figure seated and engaging actively in discussion.. Visual features: seated posture; gesturing with hands; distinct attire. Expected role in next panel: Participates in the dialogue and is central to the scene.\n2. Standing man with back facing viewer: Figure standing and gesturing assertively toward the group.. Visual features: standing posture; actively pointing; back visible. Expected role in next panel: Leads conversation and directs focus.\n3. Table: The central table around which the group gathers.. Visual features: rectangular; tabletop; surrounded by people. Expected role in next panel: A focal point of the gathering used by characters.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: A new man joins the group at the table, standing nearby while discussions among those seated continue. Keep these shared entities recognizable: Seated man in striped clothes, Standing man with back facing viewer, Table. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/003_shang_hai_tan_gu_shi/_vlm_refined_strict_clips/group_002/clip_020/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_000057",
+      "clip_id": "clip_021",
+      "original_clip_id": "group_002__clip_021",
+      "source_image": "split_clip_data/003_shang_hai_tan_gu_shi/_vlm_refined_strict_clips/group_002/clip_021/panel_001.png",
+      "target_reference_image": "split_clip_data/003_shang_hai_tan_gu_shi/_vlm_refined_strict_clips/group_002/clip_021/panel_002.png",
+      "source_caption_en": "Two individuals assist a passenger out of a car beneath tall trees near a grand building under a crescent moon.",
+      "target_caption_en": "A person converses with another near three vehicles, including a rickshaw, under the trees beside the same building.",
+      "persistent_entities": [
+        {
+          "entity_id": "bg_01",
+          "name": "Grand Building",
+          "type": "scene_landmark",
+          "description": "A grand building with dome architecture visible prominently in the background.",
+          "visual_features": [
+            "Dome architecture",
+            "Tall structure",
+            "Elegant design"
+          ],
+          "expected_target_role": "Primary background landmark"
+        },
+        {
+          "entity_id": "bg_02",
+          "name": "Tall Trees",
+          "type": "background_entity",
+          "description": "Tall trees with detailed branches appearing near the center of the panels.",
+          "visual_features": [
+            "Detailed branches",
+            "Natural shape"
+          ],
+          "expected_target_role": "Background scene elements"
+        },
+        {
+          "entity_id": "vehicle_01",
+          "name": "Car",
+          "type": "vehicle",
+          "description": "A vehicle with a distinct front grille seen in both panels.",
+          "visual_features": [
+            "Front grille",
+            "Rounded shape"
+          ],
+          "expected_target_role": "Foreground object"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nTwo individuals assist a passenger out of a car beneath tall trees near a grand building under a crescent moon.\n\nTarget panel description:\nA person converses with another near three vehicles, including a rickshaw, under the trees beside the same building.\n\nPreserve the following recurring entities from the previous panel:\n1. Grand Building: A grand building with dome architecture visible prominently in the background.. Visual features: Dome architecture; Tall structure; Elegant design. Expected role in next panel: Primary background landmark\n2. Tall Trees: Tall trees with detailed branches appearing near the center of the panels.. Visual features: Detailed branches; Natural shape. Expected role in next panel: Background scene elements\n3. Car: A vehicle with a distinct front grille seen in both panels.. Visual features: Front grille; Rounded shape. Expected role in next panel: Foreground object\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: A person converses with another near three vehicles, including a rickshaw, under the trees beside the same building. Keep these shared entities recognizable: Grand Building, Tall Trees, Car. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/003_shang_hai_tan_gu_shi/_vlm_refined_strict_clips/group_002/clip_021/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    }
+  ]
+}

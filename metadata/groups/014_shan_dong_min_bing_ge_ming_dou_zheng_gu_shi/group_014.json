@@ -1,0 +1,715 @@
+{
+  "book_name": "014_shan_dong_min_bing_ge_ming_dou_zheng_gu_shi",
+  "group_id": "group_014",
+  "source_group_dir": "split_clip_data/014_shan_dong_min_bing_ge_ming_dou_zheng_gu_shi/_vlm_refined_strict_clips/group_014",
+  "group_metadata_path": "metadata/groups/014_shan_dong_min_bing_ge_ming_dou_zheng_gu_shi/group_014.json",
+  "num_clips": 13,
+  "clips": [
+    {
+      "sample_id": "sample_001302",
+      "clip_id": "clip_001",
+      "original_clip_id": "group_014__clip_001",
+      "source_image": "split_clip_data/014_shan_dong_min_bing_ge_ming_dou_zheng_gu_shi/_vlm_refined_strict_clips/group_014/clip_001/panel_001.png",
+      "target_reference_image": "split_clip_data/014_shan_dong_min_bing_ge_ming_dou_zheng_gu_shi/_vlm_refined_strict_clips/group_014/clip_001/panel_002.png",
+      "source_caption_en": "A man holding a pole stands among vegetation, observing the scene by the riverside where another person fishes on a boat.",
+      "target_caption_en": "The man advances, holding the pole upright while moving past the bushes under a cloudy sky.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Man with pole",
+          "type": "main_character",
+          "description": "A man who appears prominently in both panels, holding a pole and moving through vegetation.",
+          "visual_features": [
+            "holding pole",
+            "wearing patterned shirt",
+            "standing among vegetation"
+          ],
+          "expected_target_role": "Central figure in the narrative, possibly advancing his journey or actions."
+        },
+        {
+          "entity_id": "obj_01",
+          "name": "Pole",
+          "type": "prop",
+          "description": "A pole held by the man in both panels, possibly used to aid movement or interaction.",
+          "visual_features": [
+            "long and slender",
+            "used as a tool"
+          ],
+          "expected_target_role": "Support item for the main character's activities."
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Surrounding vegetation",
+          "type": "scene_landmark",
+          "description": "Vegetation that forms part of the scene and maintains consistency as the backdrop.",
+          "visual_features": [
+            "visible plants and shrubs",
+            "natural riverside"
+          ],
+          "expected_target_role": "Background element providing environmental continuity."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA man holding a pole stands among vegetation, observing the scene by the riverside where another person fishes on a boat.\n\nTarget panel description:\nThe man advances, holding the pole upright while moving past the bushes under a cloudy sky.\n\nPreserve the following recurring entities from the previous panel:\n1. Man with pole: A man who appears prominently in both panels, holding a pole and moving through vegetation.. Visual features: holding pole; wearing patterned shirt; standing among vegetation. Expected role in next panel: Central figure in the narrative, possibly advancing his journey or actions.\n2. Pole: A pole held by the man in both panels, possibly used to aid movement or interaction.. Visual features: long and slender; used as a tool. Expected role in next panel: Support item for the main character's activities.\n3. Surrounding vegetation: Vegetation that forms part of the scene and maintains consistency as the backdrop.. Visual features: visible plants and shrubs; natural riverside. Expected role in next panel: Background element providing environmental continuity.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The man advances, holding the pole upright while moving past the bushes under a cloudy sky. Keep these shared entities recognizable: Man with pole, Pole, Surrounding vegetation. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/014_shan_dong_min_bing_ge_ming_dou_zheng_gu_shi/_vlm_refined_strict_clips/group_014/clip_001/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001303",
+      "clip_id": "clip_002",
+      "original_clip_id": "group_014__clip_002",
+      "source_image": "split_clip_data/014_shan_dong_min_bing_ge_ming_dou_zheng_gu_shi/_vlm_refined_strict_clips/group_014/clip_002/panel_001.png",
+      "target_reference_image": "split_clip_data/014_shan_dong_min_bing_ge_ming_dou_zheng_gu_shi/_vlm_refined_strict_clips/group_014/clip_002/panel_002.png",
+      "source_caption_en": "A man carrying a pole with a fishing basket meets a younger person holding one end of the pole, amidst a landscape with bushes and a pond.",
+      "target_caption_en": "The younger person gestures towards the basket on the pole while the man listens attentively, in the same natural setting.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Elder Man",
+          "type": "main_character",
+          "description": "An elder man carrying a pole with a fishing basket",
+          "visual_features": [
+            "hat",
+            "pole",
+            "gesture"
+          ],
+          "expected_target_role": "Listener"
+        },
+        {
+          "entity_id": "supp_01",
+          "name": "Younger Person",
+          "type": "supporting_character",
+          "description": "A younger person interacting with the elder man by holding the pole",
+          "visual_features": [
+            "short hair",
+            "holding pole",
+            "gesture"
+          ],
+          "expected_target_role": "Speaker"
+        },
+        {
+          "entity_id": "obj_01",
+          "name": "Basket",
+          "type": "prop",
+          "description": "A basket attached to the end of the pole",
+          "visual_features": [
+            "hanging object",
+            "pole",
+            "woven material"
+          ],
+          "expected_target_role": "Focus of conversation"
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Bushes",
+          "type": "background_entity",
+          "description": "Bushes stylized with leaves and branches",
+          "visual_features": [
+            "shrubs",
+            "branching form"
+          ],
+          "expected_target_role": "Environmental Context"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA man carrying a pole with a fishing basket meets a younger person holding one end of the pole, amidst a landscape with bushes and a pond.\n\nTarget panel description:\nThe younger person gestures towards the basket on the pole while the man listens attentively, in the same natural setting.\n\nPreserve the following recurring entities from the previous panel:\n1. Elder Man: An elder man carrying a pole with a fishing basket. Visual features: hat; pole; gesture. Expected role in next panel: Listener\n2. Younger Person: A younger person interacting with the elder man by holding the pole. Visual features: short hair; holding pole; gesture. Expected role in next panel: Speaker\n3. Basket: A basket attached to the end of the pole. Visual features: hanging object; pole; woven material. Expected role in next panel: Focus of conversation\n4. Bushes: Bushes stylized with leaves and branches. Visual features: shrubs; branching form. Expected role in next panel: Environmental Context\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The younger person gestures towards the basket on the pole while the man listens attentively, in the same natural setting. Keep these shared entities recognizable: Elder Man, Younger Person, Basket, Bushes. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/014_shan_dong_min_bing_ge_ming_dou_zheng_gu_shi/_vlm_refined_strict_clips/group_014/clip_002/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001304",
+      "clip_id": "clip_003",
+      "original_clip_id": "group_014__clip_003",
+      "source_image": "split_clip_data/014_shan_dong_min_bing_ge_ming_dou_zheng_gu_shi/_vlm_refined_strict_clips/group_014/clip_003/panel_001.png",
+      "target_reference_image": "split_clip_data/014_shan_dong_min_bing_ge_ming_dou_zheng_gu_shi/_vlm_refined_strict_clips/group_014/clip_003/panel_002.png",
+      "source_caption_en": "Two figures are on a boat near a wooden basket, with one standing and the other crouching near the edge.",
+      "target_caption_en": "The standing figure pushes the crouching figure into the basket, causing visible motion in the scene.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Standing Figure",
+          "type": "main_character",
+          "description": "A person standing on the boat, wearing a patterned top with clear posture indicating motion.",
+          "visual_features": [
+            "standing posture",
+            "patterned clothing",
+            "dynamic hand gesture"
+          ],
+          "expected_target_role": "maintain standing and interacts directly with other entities."
+        },
+        {
+          "entity_id": "char_02",
+          "name": "Crouching Figure",
+          "type": "main_character",
+          "description": "A crouching figure near the edge of the boat, actively interacting with nearby items.",
+          "visual_features": [
+            "crouching posture",
+            "proximity to wooden basket",
+            "visible interaction with basket"
+          ],
+          "expected_target_role": "individual getting pushed, key action in the scene."
+        },
+        {
+          "entity_id": "obj_01",
+          "name": "Wooden Basket",
+          "type": "prop",
+          "description": "A large wooden basket centrally located on the boat.",
+          "visual_features": [
+            "circular structure",
+            "woven texture",
+            "medium size"
+          ],
+          "expected_target_role": "central prop for storing and interaction in the scene."
+        },
+        {
+          "entity_id": "vehicle_01",
+          "name": "Rowboat",
+          "type": "vehicle",
+          "description": "The boat housing the characters and props.",
+          "visual_features": [
+            "elongated structure",
+            "wooden material",
+            "rowing implements visible"
+          ],
+          "expected_target_role": "scene setting and base for all characters and actions."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nTwo figures are on a boat near a wooden basket, with one standing and the other crouching near the edge.\n\nTarget panel description:\nThe standing figure pushes the crouching figure into the basket, causing visible motion in the scene.\n\nPreserve the following recurring entities from the previous panel:\n1. Standing Figure: A person standing on the boat, wearing a patterned top with clear posture indicating motion.. Visual features: standing posture; patterned clothing; dynamic hand gesture. Expected role in next panel: maintain standing and interacts directly with other entities.\n2. Crouching Figure: A crouching figure near the edge of the boat, actively interacting with nearby items.. Visual features: crouching posture; proximity to wooden basket; visible interaction with basket. Expected role in next panel: individual getting pushed, key action in the scene.\n3. Wooden Basket: A large wooden basket centrally located on the boat.. Visual features: circular structure; woven texture; medium size. Expected role in next panel: central prop for storing and interaction in the scene.\n4. Rowboat: The boat housing the characters and props.. Visual features: elongated structure; wooden material; rowing implements visible. Expected role in next panel: scene setting and base for all characters and actions.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The standing figure pushes the crouching figure into the basket, causing visible motion in the scene. Keep these shared entities recognizable: Standing Figure, Crouching Figure, Wooden Basket, Rowboat. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/014_shan_dong_min_bing_ge_ming_dou_zheng_gu_shi/_vlm_refined_strict_clips/group_014/clip_003/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001305",
+      "clip_id": "clip_004",
+      "original_clip_id": "group_014__clip_004",
+      "source_image": "split_clip_data/014_shan_dong_min_bing_ge_ming_dou_zheng_gu_shi/_vlm_refined_strict_clips/group_014/clip_004/panel_001.png",
+      "target_reference_image": "split_clip_data/014_shan_dong_min_bing_ge_ming_dou_zheng_gu_shi/_vlm_refined_strict_clips/group_014/clip_004/panel_002.png",
+      "source_caption_en": "A person in a boat extends a pole toward a struggling figure in the water.",
+      "target_caption_en": "A person in a boat observes a group of waterfowl while navigating through a calm river.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Boat person",
+          "type": "main_character",
+          "description": "A person maneuvering a small boat in a river.",
+          "visual_features": [
+            "Person in motion",
+            "Rope in hands",
+            "Boat setting"
+          ],
+          "expected_target_role": "Main subject performing actions in the scene."
+        },
+        {
+          "entity_id": "vehicle_01",
+          "name": "Wooden boat",
+          "type": "vehicle",
+          "description": "A basic small wooden boat floating on the river.",
+          "visual_features": [
+            "Small personal craft",
+            "Distinct simple paddle design"
+          ],
+          "expected_target_role": "Feature enhancing scene interpretation."
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "River waters",
+          "type": "background_entity",
+          "description": "The continuous body of water traversed by the boat.",
+          "visual_features": [
+            "Rippling water surface",
+            "Extending flow"
+          ],
+          "expected_target_role": "Persistent environmental feature."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA person in a boat extends a pole toward a struggling figure in the water.\n\nTarget panel description:\nA person in a boat observes a group of waterfowl while navigating through a calm river.\n\nPreserve the following recurring entities from the previous panel:\n1. Boat person: A person maneuvering a small boat in a river.. Visual features: Person in motion; Rope in hands; Boat setting. Expected role in next panel: Main subject performing actions in the scene.\n2. Wooden boat: A basic small wooden boat floating on the river.. Visual features: Small personal craft; Distinct simple paddle design. Expected role in next panel: Feature enhancing scene interpretation.\n3. River waters: The continuous body of water traversed by the boat.. Visual features: Rippling water surface; Extending flow. Expected role in next panel: Persistent environmental feature.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: A person in a boat observes a group of waterfowl while navigating through a calm river. Keep these shared entities recognizable: Boat person, Wooden boat, River waters. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/014_shan_dong_min_bing_ge_ming_dou_zheng_gu_shi/_vlm_refined_strict_clips/group_014/clip_004/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001306",
+      "clip_id": "clip_005",
+      "original_clip_id": "group_014__clip_005",
+      "source_image": "split_clip_data/014_shan_dong_min_bing_ge_ming_dou_zheng_gu_shi/_vlm_refined_strict_clips/group_014/clip_005/panel_001.png",
+      "target_reference_image": "split_clip_data/014_shan_dong_min_bing_ge_ming_dou_zheng_gu_shi/_vlm_refined_strict_clips/group_014/clip_005/panel_002.png",
+      "source_caption_en": "An individual is seen hurriedly running uphill towards a riverbank through a wooded area.",
+      "target_caption_en": "The individual has reached the riverbank and is engaging in conversation with another person while a boat awaits.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Rushing Individual",
+          "type": "main_character",
+          "description": "This is the character rushing uphill in Panel 1 who arrives at the riverbank in Panel 2.",
+          "visual_features": [
+            "Human figure",
+            "Expedited movement",
+            "Carrying a bag"
+          ],
+          "expected_target_role": "Participant in conversation upon reaching the riverbank."
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Riverbank",
+          "type": "scene_landmark",
+          "description": "The slope leading to the riverbank visible in both panels.",
+          "visual_features": [
+            "Slope",
+            "Earth and vegetation"
+          ],
+          "expected_target_role": "Provides context and setting for the scenes."
+        },
+        {
+          "entity_id": "bg_02",
+          "name": "Vegetation",
+          "type": "background_entity",
+          "description": "Plant life along the riverbank and wooded path that is visible in both scenes.",
+          "visual_features": [
+            "Diverse plants along the path"
+          ],
+          "expected_target_role": "Creates environmental context for the setting."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nAn individual is seen hurriedly running uphill towards a riverbank through a wooded area.\n\nTarget panel description:\nThe individual has reached the riverbank and is engaging in conversation with another person while a boat awaits.\n\nPreserve the following recurring entities from the previous panel:\n1. Rushing Individual: This is the character rushing uphill in Panel 1 who arrives at the riverbank in Panel 2.. Visual features: Human figure; Expedited movement; Carrying a bag. Expected role in next panel: Participant in conversation upon reaching the riverbank.\n2. Riverbank: The slope leading to the riverbank visible in both panels.. Visual features: Slope; Earth and vegetation. Expected role in next panel: Provides context and setting for the scenes.\n3. Vegetation: Plant life along the riverbank and wooded path that is visible in both scenes.. Visual features: Diverse plants along the path. Expected role in next panel: Creates environmental context for the setting.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The individual has reached the riverbank and is engaging in conversation with another person while a boat awaits. Keep these shared entities recognizable: Rushing Individual, Riverbank, Vegetation. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/014_shan_dong_min_bing_ge_ming_dou_zheng_gu_shi/_vlm_refined_strict_clips/group_014/clip_005/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001307",
+      "clip_id": "clip_006",
+      "original_clip_id": "group_014__clip_006",
+      "source_image": "split_clip_data/014_shan_dong_min_bing_ge_ming_dou_zheng_gu_shi/_vlm_refined_strict_clips/group_014/clip_006/panel_001.png",
+      "target_reference_image": "split_clip_data/014_shan_dong_min_bing_ge_ming_dou_zheng_gu_shi/_vlm_refined_strict_clips/group_014/clip_006/panel_002.png",
+      "source_caption_en": "Two figures stand by the water's edge, one gesturing urgently while speaking to the other.",
+      "target_caption_en": "The two figures are kneeling beside a wounded figure on the ground near a docked rowboat, with care being provided.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Figure 1",
+          "type": "main_character",
+          "description": "A figure with visible clothing details who gestures urgently by the water's edge in Panel 1 and provides care in Panel 2.",
+          "visual_features": [
+            "standing",
+            "gesturing"
+          ],
+          "expected_target_role": "providing first aid to the wounded"
+        },
+        {
+          "entity_id": "char_02",
+          "name": "Figure 2",
+          "type": "main_character",
+          "description": "A figure being addressed in Panel 1 by Figure 1 and assisting in providing care in Panel 2.",
+          "visual_features": [
+            "standing",
+            "receiving gestures"
+          ],
+          "expected_target_role": "assisting with medical care"
+        },
+        {
+          "entity_id": "vehicle_01",
+          "name": "Rowboat",
+          "type": "vehicle",
+          "description": "A docked rowboat near the figures at the water's edge in Panel 1 and in use around the caring incident in Panel 2.",
+          "visual_features": [
+            "wooden structure",
+            "oars"
+          ],
+          "expected_target_role": "remains a docked vehicle"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nTwo figures stand by the water's edge, one gesturing urgently while speaking to the other.\n\nTarget panel description:\nThe two figures are kneeling beside a wounded figure on the ground near a docked rowboat, with care being provided.\n\nPreserve the following recurring entities from the previous panel:\n1. Figure 1: A figure with visible clothing details who gestures urgently by the water's edge in Panel 1 and provides care in Panel 2.. Visual features: standing; gesturing. Expected role in next panel: providing first aid to the wounded\n2. Figure 2: A figure being addressed in Panel 1 by Figure 1 and assisting in providing care in Panel 2.. Visual features: standing; receiving gestures. Expected role in next panel: assisting with medical care\n3. Rowboat: A docked rowboat near the figures at the water's edge in Panel 1 and in use around the caring incident in Panel 2.. Visual features: wooden structure; oars. Expected role in next panel: remains a docked vehicle\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The two figures are kneeling beside a wounded figure on the ground near a docked rowboat, with care being provided. Keep these shared entities recognizable: Figure 1, Figure 2, Rowboat. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/014_shan_dong_min_bing_ge_ming_dou_zheng_gu_shi/_vlm_refined_strict_clips/group_014/clip_006/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001308",
+      "clip_id": "clip_007",
+      "original_clip_id": "group_014__clip_007",
+      "source_image": "split_clip_data/014_shan_dong_min_bing_ge_ming_dou_zheng_gu_shi/_vlm_refined_strict_clips/group_014/clip_007/panel_001.png",
+      "target_reference_image": "split_clip_data/014_shan_dong_min_bing_ge_ming_dou_zheng_gu_shi/_vlm_refined_strict_clips/group_014/clip_007/panel_002.png",
+      "source_caption_en": "Two soldiers board a small wooden boat at the riverbank, where a civilian with a pole stands prepared.",
+      "target_caption_en": "The soldiers search the boat thoroughly while the civilian sits as they converse.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Soldier A",
+          "type": "main_character",
+          "description": "A soldier in the scene actively engaging in the action.",
+          "visual_features": [
+            "standing posture",
+            "holding a rifle",
+            "wearing a military uniform and cap"
+          ],
+          "expected_target_role": "main participant in the boat search."
+        },
+        {
+          "entity_id": "supp_01",
+          "name": "Civilian",
+          "type": "supporting_character",
+          "description": "A civilian in the boat, collaborating reluctantly.",
+          "visual_features": [
+            "sitting posture",
+            "dressed in patterned clothing",
+            "holding a pole"
+          ],
+          "expected_target_role": "Passive observer but critical to the scene."
+        },
+        {
+          "entity_id": "vehicle_01",
+          "name": "Boat",
+          "type": "vehicle",
+          "description": "A small wooden boat used for river navigation.",
+          "visual_features": [
+            "wooden small boat",
+            "simple design",
+            "oars present"
+          ],
+          "expected_target_role": "Setting of the action."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nTwo soldiers board a small wooden boat at the riverbank, where a civilian with a pole stands prepared.\n\nTarget panel description:\nThe soldiers search the boat thoroughly while the civilian sits as they converse.\n\nPreserve the following recurring entities from the previous panel:\n1. Soldier A: A soldier in the scene actively engaging in the action.. Visual features: standing posture; holding a rifle; wearing a military uniform and cap. Expected role in next panel: main participant in the boat search.\n2. Civilian: A civilian in the boat, collaborating reluctantly.. Visual features: sitting posture; dressed in patterned clothing; holding a pole. Expected role in next panel: Passive observer but critical to the scene.\n3. Boat: A small wooden boat used for river navigation.. Visual features: wooden small boat; simple design; oars present. Expected role in next panel: Setting of the action.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The soldiers search the boat thoroughly while the civilian sits as they converse. Keep these shared entities recognizable: Soldier A, Civilian, Boat. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/014_shan_dong_min_bing_ge_ming_dou_zheng_gu_shi/_vlm_refined_strict_clips/group_014/clip_007/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001309",
+      "clip_id": "clip_008",
+      "original_clip_id": "group_014__clip_008",
+      "source_image": "split_clip_data/014_shan_dong_min_bing_ge_ming_dou_zheng_gu_shi/_vlm_refined_strict_clips/group_014/clip_008/panel_001.png",
+      "target_reference_image": "split_clip_data/014_shan_dong_min_bing_ge_ming_dou_zheng_gu_shi/_vlm_refined_strict_clips/group_014/clip_008/panel_002.png",
+      "source_caption_en": "Three soldiers in a boat, with one soldier holding a rifle and another pointing forward, confront a seated civilian amidst a watery setting.",
+      "target_caption_en": "The soldiers and civilian have reached the riverbank, where one soldier points ahead while others inspect the surroundings.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Main soldier",
+          "type": "main_character",
+          "description": "A soldier holding a rifle, facing forward.",
+          "visual_features": [
+            "Uniform",
+            "Rifle",
+            "Facing forward"
+          ],
+          "expected_target_role": "Remain consistent and visible in the scene."
+        },
+        {
+          "entity_id": "supp_01",
+          "name": "Seated civilian",
+          "type": "supporting_character",
+          "description": "A civilian with distinct clothing, in a seated position.",
+          "visual_features": [
+            "Detailed clothing",
+            "Seated posture"
+          ],
+          "expected_target_role": "Maintain interaction with soldiers throughout the event."
+        },
+        {
+          "entity_id": "vehicle_01",
+          "name": "Wooden boat",
+          "type": "vehicle",
+          "description": "A wooden boat used by the characters.",
+          "visual_features": [
+            "Wooden structure",
+            "Fits all characters"
+          ],
+          "expected_target_role": "Serves as the primary vehicle for transport in the panels."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nThree soldiers in a boat, with one soldier holding a rifle and another pointing forward, confront a seated civilian amidst a watery setting.\n\nTarget panel description:\nThe soldiers and civilian have reached the riverbank, where one soldier points ahead while others inspect the surroundings.\n\nPreserve the following recurring entities from the previous panel:\n1. Main soldier: A soldier holding a rifle, facing forward.. Visual features: Uniform; Rifle; Facing forward. Expected role in next panel: Remain consistent and visible in the scene.\n2. Seated civilian: A civilian with distinct clothing, in a seated position.. Visual features: Detailed clothing; Seated posture. Expected role in next panel: Maintain interaction with soldiers throughout the event.\n3. Wooden boat: A wooden boat used by the characters.. Visual features: Wooden structure; Fits all characters. Expected role in next panel: Serves as the primary vehicle for transport in the panels.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The soldiers and civilian have reached the riverbank, where one soldier points ahead while others inspect the surroundings. Keep these shared entities recognizable: Main soldier, Seated civilian, Wooden boat. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/014_shan_dong_min_bing_ge_ming_dou_zheng_gu_shi/_vlm_refined_strict_clips/group_014/clip_008/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001310",
+      "clip_id": "clip_009",
+      "original_clip_id": "group_014__clip_009",
+      "source_image": "split_clip_data/014_shan_dong_min_bing_ge_ming_dou_zheng_gu_shi/_vlm_refined_strict_clips/group_014/clip_009/panel_001.png",
+      "target_reference_image": "split_clip_data/014_shan_dong_min_bing_ge_ming_dou_zheng_gu_shi/_vlm_refined_strict_clips/group_014/clip_009/panel_002.png",
+      "source_caption_en": "Three figures confer within a dense forest near a body of water.",
+      "target_caption_en": "Two individuals inspect a document amidst the foliage.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Male figure in military attire",
+          "type": "main_character",
+          "description": "A male figure wearing a belted jacket typical of military clothing.",
+          "visual_features": [
+            "short hair",
+            "military-style attire"
+          ],
+          "expected_target_role": "main_character_in_discussion"
+        },
+        {
+          "entity_id": "supp_01",
+          "name": "Female figure with braids",
+          "type": "supporting_character",
+          "description": "A female figure with long braids and wearing a blouse.",
+          "visual_features": [
+            "long braided hair",
+            "patterned blouse"
+          ],
+          "expected_target_role": "supporting_character"
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Forest background",
+          "type": "background_entity",
+          "description": "The forest background remains consistent.",
+          "visual_features": [
+            "dense foliage",
+            "tall grass"
+          ],
+          "expected_target_role": "scene_cohesion"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nThree figures confer within a dense forest near a body of water.\n\nTarget panel description:\nTwo individuals inspect a document amidst the foliage.\n\nPreserve the following recurring entities from the previous panel:\n1. Male figure in military attire: A male figure wearing a belted jacket typical of military clothing.. Visual features: short hair; military-style attire. Expected role in next panel: main_character_in_discussion\n2. Female figure with braids: A female figure with long braids and wearing a blouse.. Visual features: long braided hair; patterned blouse. Expected role in next panel: supporting_character\n3. Forest background: The forest background remains consistent.. Visual features: dense foliage; tall grass. Expected role in next panel: scene_cohesion\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: Two individuals inspect a document amidst the foliage. Keep these shared entities recognizable: Male figure in military attire, Female figure with braids, Forest background. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/014_shan_dong_min_bing_ge_ming_dou_zheng_gu_shi/_vlm_refined_strict_clips/group_014/clip_009/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001311",
+      "clip_id": "clip_010",
+      "original_clip_id": "group_014__clip_010",
+      "source_image": "split_clip_data/014_shan_dong_min_bing_ge_ming_dou_zheng_gu_shi/_vlm_refined_strict_clips/group_014/clip_010/panel_001.png",
+      "target_reference_image": "split_clip_data/014_shan_dong_min_bing_ge_ming_dou_zheng_gu_shi/_vlm_refined_strict_clips/group_014/clip_010/panel_002.png",
+      "source_caption_en": "Several uniformed figures converse by a rocky shoreline, with barbed wire fencing and buildings in the background.",
+      "target_caption_en": "The group advances through reeds near the water while approaching individuals aboard a vessel and amidst the wetland vegetation.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Uniformed figure 1",
+          "type": "main_character",
+          "description": "A soldier dressed in uniform prominently posed.",
+          "visual_features": [
+            "wearing uniform",
+            "gesturing with hand"
+          ],
+          "expected_target_role": "Present in the advancing group."
+        },
+        {
+          "entity_id": "char_02",
+          "name": "Uniformed figure 2",
+          "type": "main_character",
+          "description": "A team member with visible tools or weapons.",
+          "visual_features": [
+            "wearing uniform",
+            "carrying equipment"
+          ],
+          "expected_target_role": "Supporting the advancing effort."
+        },
+        {
+          "entity_id": "vehicle_01",
+          "name": "Visible watercraft",
+          "type": "vehicle",
+          "description": "A vessel stationed offshore or in a wetland.",
+          "visual_features": [
+            "sizable",
+            "has visible load",
+            "on water"
+          ],
+          "expected_target_role": "Approached by the advancing team."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nSeveral uniformed figures converse by a rocky shoreline, with barbed wire fencing and buildings in the background.\n\nTarget panel description:\nThe group advances through reeds near the water while approaching individuals aboard a vessel and amidst the wetland vegetation.\n\nPreserve the following recurring entities from the previous panel:\n1. Uniformed figure 1: A soldier dressed in uniform prominently posed.. Visual features: wearing uniform; gesturing with hand. Expected role in next panel: Present in the advancing group.\n2. Uniformed figure 2: A team member with visible tools or weapons.. Visual features: wearing uniform; carrying equipment. Expected role in next panel: Supporting the advancing effort.\n3. Visible watercraft: A vessel stationed offshore or in a wetland.. Visual features: sizable; has visible load; on water. Expected role in next panel: Approached by the advancing team.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The group advances through reeds near the water while approaching individuals aboard a vessel and amidst the wetland vegetation. Keep these shared entities recognizable: Uniformed figure 1, Uniformed figure 2, Visible watercraft. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/014_shan_dong_min_bing_ge_ming_dou_zheng_gu_shi/_vlm_refined_strict_clips/group_014/clip_010/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001312",
+      "clip_id": "clip_011",
+      "original_clip_id": "group_014__clip_011",
+      "source_image": "split_clip_data/014_shan_dong_min_bing_ge_ming_dou_zheng_gu_shi/_vlm_refined_strict_clips/group_014/clip_011/panel_001.png",
+      "target_reference_image": "split_clip_data/014_shan_dong_min_bing_ge_ming_dou_zheng_gu_shi/_vlm_refined_strict_clips/group_014/clip_011/panel_002.png",
+      "source_caption_en": "A boat under attack is surrounded by people falling into the water while chaos ensues among the crew.",
+      "target_caption_en": "Individuals on floating debris and small boats are engaging with retreating enemies in the water.",
+      "persistent_entities": [
+        {
+          "entity_id": "vehicle_01",
+          "name": "Motorboat",
+          "type": "vehicle",
+          "description": "A small motorized boat with a cabin",
+          "visual_features": [
+            "boat shape",
+            "cabin"
+          ],
+          "expected_target_role": "Appears as a central element of the conflict"
+        },
+        {
+          "entity_id": "grp_01",
+          "name": "Combatants in water",
+          "type": "crowd",
+          "description": "Individuals engaged in combat with or fleeing from each other in the water",
+          "visual_features": [
+            "multiple figures",
+            "in water"
+          ],
+          "expected_target_role": "To show the chaos and conflict in the scene"
+        }
+      ],
+      "entity_status": "usable_low_entity_count",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA boat under attack is surrounded by people falling into the water while chaos ensues among the crew.\n\nTarget panel description:\nIndividuals on floating debris and small boats are engaging with retreating enemies in the water.\n\nPreserve the following recurring entities from the previous panel:\n1. Motorboat: A small motorized boat with a cabin. Visual features: boat shape; cabin. Expected role in next panel: Appears as a central element of the conflict\n2. Combatants in water: Individuals engaged in combat with or fleeing from each other in the water. Visual features: multiple figures; in water. Expected role in next panel: To show the chaos and conflict in the scene\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: Individuals on floating debris and small boats are engaging with retreating enemies in the water. Keep these shared entities recognizable: Motorboat, Combatants in water. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/014_shan_dong_min_bing_ge_ming_dou_zheng_gu_shi/_vlm_refined_strict_clips/group_014/clip_011/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": "Included entity metadata with status=usable_low_entity_count: Entities that appear in both panels, such as the boat and individuals engaging in combat or retreat, are identified and described."
+    },
+    {
+      "sample_id": "sample_001313",
+      "clip_id": "clip_012",
+      "original_clip_id": "group_014__clip_012",
+      "source_image": "split_clip_data/014_shan_dong_min_bing_ge_ming_dou_zheng_gu_shi/_vlm_refined_strict_clips/group_014/clip_012/panel_001.png",
+      "target_reference_image": "split_clip_data/014_shan_dong_min_bing_ge_ming_dou_zheng_gu_shi/_vlm_refined_strict_clips/group_014/clip_012/panel_002.png",
+      "source_caption_en": "A man moves through a marsh while boats navigate nearby in the background.",
+      "target_caption_en": "A man in a marsh struggles as a figure on a boat aims at him with a pole.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Man in marsh",
+          "type": "main_character",
+          "description": "Man moving through marsh in struggle.",
+          "visual_features": [
+            "human figure",
+            "struggling pose",
+            "in water marsh"
+          ],
+          "expected_target_role": "central participant in action sequence"
+        },
+        {
+          "entity_id": "vehicle_01",
+          "name": "Boat",
+          "type": "vehicle",
+          "description": "A small boat used for navigation in the marsh environment.",
+          "visual_features": [
+            "boat-shaped structure",
+            "wood texture",
+            "marsh environment"
+          ],
+          "expected_target_role": "setting or object enhancing scene context"
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Marsh vegetation",
+          "type": "scene_landmark",
+          "description": "Vegetation commonly found near or in marsh areas.",
+          "visual_features": [
+            "tall, grass-like vegetation",
+            "present in marsh environment"
+          ],
+          "expected_target_role": "scene context and environment consistency"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA man moves through a marsh while boats navigate nearby in the background.\n\nTarget panel description:\nA man in a marsh struggles as a figure on a boat aims at him with a pole.\n\nPreserve the following recurring entities from the previous panel:\n1. Man in marsh: Man moving through marsh in struggle.. Visual features: human figure; struggling pose; in water marsh. Expected role in next panel: central participant in action sequence\n2. Boat: A small boat used for navigation in the marsh environment.. Visual features: boat-shaped structure; wood texture; marsh environment. Expected role in next panel: setting or object enhancing scene context\n3. Marsh vegetation: Vegetation commonly found near or in marsh areas.. Visual features: tall, grass-like vegetation; present in marsh environment. Expected role in next panel: scene context and environment consistency\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: A man in a marsh struggles as a figure on a boat aims at him with a pole. Keep these shared entities recognizable: Man in marsh, Boat, Marsh vegetation. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/014_shan_dong_min_bing_ge_ming_dou_zheng_gu_shi/_vlm_refined_strict_clips/group_014/clip_012/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001314",
+      "clip_id": "clip_013",
+      "original_clip_id": "group_014__clip_013",
+      "source_image": "split_clip_data/014_shan_dong_min_bing_ge_ming_dou_zheng_gu_shi/_vlm_refined_strict_clips/group_014/clip_013/panel_001.png",
+      "target_reference_image": "split_clip_data/014_shan_dong_min_bing_ge_ming_dou_zheng_gu_shi/_vlm_refined_strict_clips/group_014/clip_013/panel_002.png",
+      "source_caption_en": "A person is rowing a boat while another individual sits in the vessel near the riverbank among dense reeds.",
+      "target_caption_en": "Several individuals stand on boats and hold weapons as one person in the vessel appears subdued and guarded by others.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Rear Boat Sitter",
+          "type": "main_character",
+          "description": "A figure sitting at the rear of the boat, wearing a dark garment in panel 1 and remains guarded in panel 2.",
+          "visual_features": [
+            "dark garment",
+            "seated position",
+            "distinctive silhouette"
+          ],
+          "expected_target_role": "guarded individual"
+        },
+        {
+          "entity_id": "vehicle_01",
+          "name": "Main Boat",
+          "type": "vehicle",
+          "description": "The boat that serves as the platform for characters and remains visually consistent in both panels.",
+          "visual_features": [
+            "long shape",
+            "wooden structure",
+            "river setting"
+          ],
+          "expected_target_role": "main character's setting"
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Dense Reeds",
+          "type": "background_entity",
+          "description": "Reeds growing densely near the water, visible in the background of both panels.",
+          "visual_features": [
+            "long thin leaves",
+            "clustered arrangement",
+            "near riverbank"
+          ],
+          "expected_target_role": "background setting"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA person is rowing a boat while another individual sits in the vessel near the riverbank among dense reeds.\n\nTarget panel description:\nSeveral individuals stand on boats and hold weapons as one person in the vessel appears subdued and guarded by others.\n\nPreserve the following recurring entities from the previous panel:\n1. Rear Boat Sitter: A figure sitting at the rear of the boat, wearing a dark garment in panel 1 and remains guarded in panel 2.. Visual features: dark garment; seated position; distinctive silhouette. Expected role in next panel: guarded individual\n2. Main Boat: The boat that serves as the platform for characters and remains visually consistent in both panels.. Visual features: long shape; wooden structure; river setting. Expected role in next panel: main character's setting\n3. Dense Reeds: Reeds growing densely near the water, visible in the background of both panels.. Visual features: long thin leaves; clustered arrangement; near riverbank. Expected role in next panel: background setting\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: Several individuals stand on boats and hold weapons as one person in the vessel appears subdued and guarded by others. Keep these shared entities recognizable: Rear Boat Sitter, Main Boat, Dense Reeds. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/014_shan_dong_min_bing_ge_ming_dou_zheng_gu_shi/_vlm_refined_strict_clips/group_014/clip_013/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    }
+  ]
+}

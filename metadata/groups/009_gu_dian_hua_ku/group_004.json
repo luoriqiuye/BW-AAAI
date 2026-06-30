@@ -1,0 +1,147 @@
+{
+  "book_name": "009_gu_dian_hua_ku",
+  "group_id": "group_004",
+  "source_group_dir": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_004",
+  "group_metadata_path": "metadata/groups/009_gu_dian_hua_ku/group_004.json",
+  "num_clips": 3,
+  "clips": [
+    {
+      "sample_id": "sample_000595",
+      "clip_id": "clip_001",
+      "original_clip_id": "group_004__clip_001",
+      "source_image": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_004/clip_001/panel_001.png",
+      "target_reference_image": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_004/clip_001/panel_002.png",
+      "source_caption_en": "A person stands amidst a radiant swirl of energy with ocean waves and flowers surrounding them.",
+      "target_caption_en": "A figure seated on a flower-shaped vessel glides across the ocean, observing the scenery.",
+      "persistent_entities": [
+        {
+          "entity_id": "bg_01",
+          "name": "Ocean Waves",
+          "type": "scene_landmark",
+          "description": "Representation of the ocean's surface, drawn with dynamic patterns.",
+          "visual_features": [
+            "Roaring waves detailed with motion lines, covering the lower section of both panels"
+          ],
+          "expected_target_role": "scene_landmark"
+        },
+        {
+          "entity_id": "obj_01",
+          "name": "Large Flower",
+          "type": "prop",
+          "description": "A flower, prominently featured as part of focal contextual elements.",
+          "visual_features": [
+            "Blooming floral structure, detailed with layered petals, used in both contexts as standing or sitting place"
+          ],
+          "expected_target_role": "prop"
+        }
+      ],
+      "entity_status": "usable_low_entity_count",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA person stands amidst a radiant swirl of energy with ocean waves and flowers surrounding them.\n\nTarget panel description:\nA figure seated on a flower-shaped vessel glides across the ocean, observing the scenery.\n\nPreserve the following recurring entities from the previous panel:\n1. Ocean Waves: Representation of the ocean's surface, drawn with dynamic patterns.. Visual features: Roaring waves detailed with motion lines, covering the lower section of both panels. Expected role in next panel: scene_landmark\n2. Large Flower: A flower, prominently featured as part of focal contextual elements.. Visual features: Blooming floral structure, detailed with layered petals, used in both contexts as standing or sitting place. Expected role in next panel: prop\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: A figure seated on a flower-shaped vessel glides across the ocean, observing the scenery. Keep these shared entities recognizable: Ocean Waves, Large Flower. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_004/clip_001/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": "Included entity metadata with status=usable_low_entity_count: Extracted persistent entities that match the guideline criteria."
+    },
+    {
+      "sample_id": "sample_000596",
+      "clip_id": "clip_002",
+      "original_clip_id": "group_004__clip_002",
+      "source_image": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_004/clip_002/panel_001.png",
+      "target_reference_image": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_004/clip_002/panel_002.png",
+      "source_caption_en": "In a dynamic scene, one individual airborne wields a blade as others on the ground engage in combat with spears and swords.",
+      "target_caption_en": "An armored figure prepares to draw a sword against an advancing opponent in a lush aquatic environment.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Airborne combatant",
+          "type": "main_character",
+          "description": "An airborne individual wearing flowing garments.",
+          "visual_features": [
+            "flowing garments",
+            "dynamic pose",
+            "weapon wielding"
+          ],
+          "expected_target_role": "main_combatant"
+        },
+        {
+          "entity_id": "char_02",
+          "name": "Armored fighter",
+          "type": "main_character",
+          "description": "A figure equipped with large headgear engaged in combat.",
+          "visual_features": [
+            "elaborate armor",
+            "headgear",
+            "combat posture"
+          ],
+          "expected_target_role": "supporting_combatant"
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Coral and aquatic landscape",
+          "type": "scene_landmark",
+          "description": "Background features consisting of a visible coral reef and aquatic elements.",
+          "visual_features": [
+            "coral structures",
+            "aquatic theme",
+            "open water details"
+          ],
+          "expected_target_role": "setting consistency marker"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nIn a dynamic scene, one individual airborne wields a blade as others on the ground engage in combat with spears and swords.\n\nTarget panel description:\nAn armored figure prepares to draw a sword against an advancing opponent in a lush aquatic environment.\n\nPreserve the following recurring entities from the previous panel:\n1. Airborne combatant: An airborne individual wearing flowing garments.. Visual features: flowing garments; dynamic pose; weapon wielding. Expected role in next panel: main_combatant\n2. Armored fighter: A figure equipped with large headgear engaged in combat.. Visual features: elaborate armor; headgear; combat posture. Expected role in next panel: supporting_combatant\n3. Coral and aquatic landscape: Background features consisting of a visible coral reef and aquatic elements.. Visual features: coral structures; aquatic theme; open water details. Expected role in next panel: setting consistency marker\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: An armored figure prepares to draw a sword against an advancing opponent in a lush aquatic environment. Keep these shared entities recognizable: Airborne combatant, Armored fighter, Coral and aquatic landscape. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_004/clip_002/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_000597",
+      "clip_id": "clip_003",
+      "original_clip_id": "group_004__clip_003",
+      "source_image": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_004/clip_003/panel_001.png",
+      "target_reference_image": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_004/clip_003/panel_002.png",
+      "source_caption_en": "A group of warriors engage in combat amidst the clouds, wielding weapons including spears and sword-like instruments.",
+      "target_caption_en": "The scene shifts to a focused conversation as a few armored characters stand together, appearing engaged in dialogue near the turtle-backed warrior.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Elder warrior in armor",
+          "type": "main_character",
+          "description": "An elderly warrior with a beard, dressed in an ornate armor, present in both panels.",
+          "visual_features": [
+            "armored clothing",
+            "facial beard",
+            "decorated helmet",
+            "hands on a weapon"
+          ],
+          "expected_target_role": "main participant in the scene"
+        },
+        {
+          "entity_id": "char_02",
+          "name": "Turtle-armored warrior",
+          "type": "main_character",
+          "description": "A figure with turtle-shell on its body featured prominently in both panels.",
+          "visual_features": [
+            "turtle-shell armor",
+            "underwater features",
+            "distinctive shell patterns"
+          ],
+          "expected_target_role": "main participant in the scene"
+        }
+      ],
+      "entity_status": "usable_low_entity_count",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA group of warriors engage in combat amidst the clouds, wielding weapons including spears and sword-like instruments.\n\nTarget panel description:\nThe scene shifts to a focused conversation as a few armored characters stand together, appearing engaged in dialogue near the turtle-backed warrior.\n\nPreserve the following recurring entities from the previous panel:\n1. Elder warrior in armor: An elderly warrior with a beard, dressed in an ornate armor, present in both panels.. Visual features: armored clothing; facial beard; decorated helmet; hands on a weapon. Expected role in next panel: main participant in the scene\n2. Turtle-armored warrior: A figure with turtle-shell on its body featured prominently in both panels.. Visual features: turtle-shell armor; underwater features; distinctive shell patterns. Expected role in next panel: main participant in the scene\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The scene shifts to a focused conversation as a few armored characters stand together, appearing engaged in dialogue near the turtle-backed warrior. Keep these shared entities recognizable: Elder warrior in armor, Turtle-armored warrior. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_004/clip_003/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": "Included entity metadata with status=usable_low_entity_count: Both panels have been analyzed for shared entities as requested, and descriptions have been provided."
+    }
+  ]
+}

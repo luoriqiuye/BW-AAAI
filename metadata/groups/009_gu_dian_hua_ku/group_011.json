@@ -1,0 +1,505 @@
+{
+  "book_name": "009_gu_dian_hua_ku",
+  "group_id": "group_011",
+  "source_group_dir": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_011",
+  "group_metadata_path": "metadata/groups/009_gu_dian_hua_ku/group_011.json",
+  "num_clips": 9,
+  "clips": [
+    {
+      "sample_id": "sample_000672",
+      "clip_id": "clip_001",
+      "original_clip_id": "group_011__clip_001",
+      "source_image": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_011/clip_001/panel_001.png",
+      "target_reference_image": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_011/clip_001/panel_002.png",
+      "source_caption_en": "A group of armored soldiers stands attentively in a hall, facing a figure seated on a grand chair accompanied by attendants.",
+      "target_caption_en": "An elderly warrior rises and speaks passionately while grabbing a large blade, observed by soldiers and attendants in a decorated hall.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Chairperson",
+          "type": "main_character",
+          "description": "An elderly figure in ceremonial attire seated on an elevated platform, likely a leader or presiding figure.",
+          "visual_features": [
+            "elevated seating",
+            "robes",
+            "headgear"
+          ],
+          "expected_target_role": "acts as the speaker and becomes more active in the second panel."
+        },
+        {
+          "entity_id": "grp_01",
+          "name": "Group of Soldiers",
+          "type": "crowd",
+          "description": "A group of armored soldiers positioned attentively, remaining in formation between the two panels.",
+          "visual_features": [
+            "armor",
+            "helmets",
+            "formation"
+          ],
+          "expected_target_role": "continuously observe and react to the events happening in the scene."
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Decorative Hall",
+          "type": "scene_landmark",
+          "description": "An ornate structure with columns and a domed ceiling.",
+          "visual_features": [
+            "columns",
+            "decorative architecture",
+            "spacious interior"
+          ],
+          "expected_target_role": "serves as the physical setting for all events in the panels."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA group of armored soldiers stands attentively in a hall, facing a figure seated on a grand chair accompanied by attendants.\n\nTarget panel description:\nAn elderly warrior rises and speaks passionately while grabbing a large blade, observed by soldiers and attendants in a decorated hall.\n\nPreserve the following recurring entities from the previous panel:\n1. Chairperson: An elderly figure in ceremonial attire seated on an elevated platform, likely a leader or presiding figure.. Visual features: elevated seating; robes; headgear. Expected role in next panel: acts as the speaker and becomes more active in the second panel.\n2. Group of Soldiers: A group of armored soldiers positioned attentively, remaining in formation between the two panels.. Visual features: armor; helmets; formation. Expected role in next panel: continuously observe and react to the events happening in the scene.\n3. Decorative Hall: An ornate structure with columns and a domed ceiling.. Visual features: columns; decorative architecture; spacious interior. Expected role in next panel: serves as the physical setting for all events in the panels.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: An elderly warrior rises and speaks passionately while grabbing a large blade, observed by soldiers and attendants in a decorated hall. Keep these shared entities recognizable: Chairperson, Group of Soldiers, Decorative Hall. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_011/clip_001/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_000673",
+      "clip_id": "clip_002",
+      "original_clip_id": "group_011__clip_002",
+      "source_image": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_011/clip_002/panel_001.png",
+      "target_reference_image": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_011/clip_002/panel_002.png",
+      "source_caption_en": "Several armored figures kneel before a seated nobleman in a court adorned with architectural details.",
+      "target_caption_en": "A group of mounted soldiers rides through an arched gate accompanied by banners and watching attendants.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Armored Military Leader",
+          "type": "main_character",
+          "description": "A military leader wearing ornate armor, visible interacting with the seated nobleman and later leading soldiers.",
+          "visual_features": [
+            "ornate armor",
+            "distinct facial features",
+            "leading posture"
+          ],
+          "expected_target_role": "Featured character present in both panels, transitioning between events."
+        },
+        {
+          "entity_id": "obj_01",
+          "name": "Soldiers' Banners",
+          "type": "prop",
+          "description": "The banners carried by the soldiers symbolizing their allegiance, visible behind the figures in both panels.",
+          "visual_features": [
+            "decorative patterns",
+            "tall poles",
+            "waving in motion"
+          ],
+          "expected_target_role": "Important visual element representing loyalty and unity."
+        },
+        {
+          "entity_id": "grp_01",
+          "name": "Group of Soldiers",
+          "type": "crowd",
+          "description": "A group of soldiers in armor accompanying the leader, kneeling in the court and riding out to the gate.",
+          "visual_features": [
+            "uniform armor",
+            "grouped formation",
+            "weaponry"
+          ],
+          "expected_target_role": "Supporting group providing context and proximity."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nSeveral armored figures kneel before a seated nobleman in a court adorned with architectural details.\n\nTarget panel description:\nA group of mounted soldiers rides through an arched gate accompanied by banners and watching attendants.\n\nPreserve the following recurring entities from the previous panel:\n1. Armored Military Leader: A military leader wearing ornate armor, visible interacting with the seated nobleman and later leading soldiers.. Visual features: ornate armor; distinct facial features; leading posture. Expected role in next panel: Featured character present in both panels, transitioning between events.\n2. Soldiers' Banners: The banners carried by the soldiers symbolizing their allegiance, visible behind the figures in both panels.. Visual features: decorative patterns; tall poles; waving in motion. Expected role in next panel: Important visual element representing loyalty and unity.\n3. Group of Soldiers: A group of soldiers in armor accompanying the leader, kneeling in the court and riding out to the gate.. Visual features: uniform armor; grouped formation; weaponry. Expected role in next panel: Supporting group providing context and proximity.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: A group of mounted soldiers rides through an arched gate accompanied by banners and watching attendants. Keep these shared entities recognizable: Armored Military Leader, Soldiers' Banners, Group of Soldiers. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_011/clip_002/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_000674",
+      "clip_id": "clip_003",
+      "original_clip_id": "group_011__clip_003",
+      "source_image": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_011/clip_003/panel_001.png",
+      "target_reference_image": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_011/clip_003/panel_002.png",
+      "source_caption_en": "A commander issues orders to two kneeling soldiers in a tent, with other officials observing nearby.",
+      "target_caption_en": "Two soldiers stand before the commander speaking to him, while other officials present watch attentively.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Commander",
+          "type": "main_character",
+          "description": "The central commander seated at the table giving orders.",
+          "visual_features": [
+            "Traditional robe with patterns",
+            "Seated at a tent-bound table",
+            "Gesturing while speaking"
+          ],
+          "expected_target_role": "Continuing as the leader addressing the group."
+        },
+        {
+          "entity_id": "supp_01",
+          "name": "Kneeling Soldiers",
+          "type": "supporting_character",
+          "description": "Two kneeling soldiers adorned with distinctive armor.",
+          "visual_features": [
+            "Wearing armor with helmets",
+            "Kneeling posture before the commander in the first panel"
+          ],
+          "expected_target_role": "Standing and engaging directly with the commander."
+        },
+        {
+          "entity_id": "obj_01",
+          "name": "Commander's Table",
+          "type": "prop",
+          "description": "The ornate table used by the commander.",
+          "visual_features": [
+            "Ornate carvings on the panel",
+            "Located centrally before the commander"
+          ],
+          "expected_target_role": "Remains central to the ongoing dialogue and interaction."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA commander issues orders to two kneeling soldiers in a tent, with other officials observing nearby.\n\nTarget panel description:\nTwo soldiers stand before the commander speaking to him, while other officials present watch attentively.\n\nPreserve the following recurring entities from the previous panel:\n1. Commander: The central commander seated at the table giving orders.. Visual features: Traditional robe with patterns; Seated at a tent-bound table; Gesturing while speaking. Expected role in next panel: Continuing as the leader addressing the group.\n2. Kneeling Soldiers: Two kneeling soldiers adorned with distinctive armor.. Visual features: Wearing armor with helmets; Kneeling posture before the commander in the first panel. Expected role in next panel: Standing and engaging directly with the commander.\n3. Commander's Table: The ornate table used by the commander.. Visual features: Ornate carvings on the panel; Located centrally before the commander. Expected role in next panel: Remains central to the ongoing dialogue and interaction.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: Two soldiers stand before the commander speaking to him, while other officials present watch attentively. Keep these shared entities recognizable: Commander, Kneeling Soldiers, Commander's Table. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_011/clip_003/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_000675",
+      "clip_id": "clip_004",
+      "original_clip_id": "group_011__clip_004",
+      "source_image": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_011/clip_004/panel_001.png",
+      "target_reference_image": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_011/clip_004/panel_002.png",
+      "source_caption_en": "The commander on horseback addresses his troops moving along a mountain pass.",
+      "target_caption_en": "A group of soldiers advances on a mountain trail led by a mounted officer.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Mounted Officer",
+          "type": "main_character",
+          "description": "An officer riding a horse, leading the soldiers. The officer is wearing armor and holding a weapon.",
+          "visual_features": [
+            "Horseback position",
+            "Distinctive armor and helmet",
+            "Weapon possession"
+          ],
+          "expected_target_role": "Continuity as the leader guiding the soldiers along the trail."
+        },
+        {
+          "entity_id": "grp_01",
+          "name": "Soldier Collective",
+          "type": "crowd",
+          "description": "A group of soldiers traveling with weapons. They are dressed uniformly in armor sets, forming the main troop.",
+          "visual_features": [
+            "Uniform armor",
+            "Spears carried",
+            "Marching position"
+          ],
+          "expected_target_role": "Continuity as the advancing troop following the leader."
+        },
+        {
+          "entity_id": "obj_01",
+          "name": "Troop Flags",
+          "type": "prop",
+          "description": "Flags held, possibly bearing identifiers for the troop or region.",
+          "visual_features": [
+            "Long poles",
+            "Banner-like structure",
+            "Presence in both panels"
+          ],
+          "expected_target_role": "Continuity as identifying banners in the marching scene."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nThe commander on horseback addresses his troops moving along a mountain pass.\n\nTarget panel description:\nA group of soldiers advances on a mountain trail led by a mounted officer.\n\nPreserve the following recurring entities from the previous panel:\n1. Mounted Officer: An officer riding a horse, leading the soldiers. The officer is wearing armor and holding a weapon.. Visual features: Horseback position; Distinctive armor and helmet; Weapon possession. Expected role in next panel: Continuity as the leader guiding the soldiers along the trail.\n2. Soldier Collective: A group of soldiers traveling with weapons. They are dressed uniformly in armor sets, forming the main troop.. Visual features: Uniform armor; Spears carried; Marching position. Expected role in next panel: Continuity as the advancing troop following the leader.\n3. Troop Flags: Flags held, possibly bearing identifiers for the troop or region.. Visual features: Long poles; Banner-like structure; Presence in both panels. Expected role in next panel: Continuity as identifying banners in the marching scene.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: A group of soldiers advances on a mountain trail led by a mounted officer. Keep these shared entities recognizable: Mounted Officer, Soldier Collective, Troop Flags. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_011/clip_004/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_000676",
+      "clip_id": "clip_005",
+      "original_clip_id": "group_011__clip_005",
+      "source_image": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_011/clip_005/panel_001.png",
+      "target_reference_image": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_011/clip_005/panel_002.png",
+      "source_caption_en": "A soldier in armor rests against his horse under the sun, while a group of troops gathers near distant banners.",
+      "target_caption_en": "Mounted warriors clash with spears among chaos, as soldiers engage fiercely in battle at the base of the hill.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Main Warrior",
+          "type": "main_character",
+          "description": "A soldier in traditional armor engaged in battle.",
+          "visual_features": [
+            "armor",
+            "traditional design",
+            "weapon held"
+          ],
+          "expected_target_role": "A prominent warrior figure depicted through both panels."
+        },
+        {
+          "entity_id": "animal_01",
+          "name": "Mounted Horse",
+          "type": "animal",
+          "description": "A war horse depicted carrying a human character, present in both panels.",
+          "visual_features": [
+            "sturdy build",
+            "equipped for riding"
+          ],
+          "expected_target_role": "A consistent companion to the prominent character."
+        },
+        {
+          "entity_id": "obj_01",
+          "name": "Waving Banner",
+          "type": "prop",
+          "description": "Distant banners marking the background of the scene.",
+          "visual_features": [
+            "long material",
+            "attached emblem"
+          ],
+          "expected_target_role": "Scene decoration and set context."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA soldier in armor rests against his horse under the sun, while a group of troops gathers near distant banners.\n\nTarget panel description:\nMounted warriors clash with spears among chaos, as soldiers engage fiercely in battle at the base of the hill.\n\nPreserve the following recurring entities from the previous panel:\n1. Main Warrior: A soldier in traditional armor engaged in battle.. Visual features: armor; traditional design; weapon held. Expected role in next panel: A prominent warrior figure depicted through both panels.\n2. Mounted Horse: A war horse depicted carrying a human character, present in both panels.. Visual features: sturdy build; equipped for riding. Expected role in next panel: A consistent companion to the prominent character.\n3. Waving Banner: Distant banners marking the background of the scene.. Visual features: long material; attached emblem. Expected role in next panel: Scene decoration and set context.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: Mounted warriors clash with spears among chaos, as soldiers engage fiercely in battle at the base of the hill. Keep these shared entities recognizable: Main Warrior, Mounted Horse, Waving Banner. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_011/clip_005/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_000677",
+      "clip_id": "clip_006",
+      "original_clip_id": "group_011__clip_006",
+      "source_image": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_011/clip_006/panel_001.png",
+      "target_reference_image": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_011/clip_006/panel_002.png",
+      "source_caption_en": "An advisor presents suggestions to an assembled group including seated individuals and standing soldiers in a hall.",
+      "target_caption_en": "A soldier expresses strong emotions while the group continues their discussion in the hall.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Advisor seated at center",
+          "type": "main_character",
+          "description": "A central figure sitting down, dressed elaborately.",
+          "visual_features": [
+            "seated posture",
+            "detailed clothing",
+            "decorative background"
+          ],
+          "expected_target_role": "Continues to preside and discuss with the advisors and soldiers."
+        },
+        {
+          "entity_id": "supp_01",
+          "name": "Standing soldier",
+          "type": "supporting_character",
+          "description": "A soldier standing and actively engaging in discussion.",
+          "visual_features": [
+            "standing posture",
+            "decorative military armor"
+          ],
+          "expected_target_role": "Participates in conversations and expresses emotions strongly."
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Hall interior",
+          "type": "scene_landmark",
+          "description": "Interior of the discussion hall with patterned walls and furniture.",
+          "visual_features": [
+            "decorative patterns",
+            "rectangular panels"
+          ],
+          "expected_target_role": "Provides the consistent setting for the group interaction."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nAn advisor presents suggestions to an assembled group including seated individuals and standing soldiers in a hall.\n\nTarget panel description:\nA soldier expresses strong emotions while the group continues their discussion in the hall.\n\nPreserve the following recurring entities from the previous panel:\n1. Advisor seated at center: A central figure sitting down, dressed elaborately.. Visual features: seated posture; detailed clothing; decorative background. Expected role in next panel: Continues to preside and discuss with the advisors and soldiers.\n2. Standing soldier: A soldier standing and actively engaging in discussion.. Visual features: standing posture; decorative military armor. Expected role in next panel: Participates in conversations and expresses emotions strongly.\n3. Hall interior: Interior of the discussion hall with patterned walls and furniture.. Visual features: decorative patterns; rectangular panels. Expected role in next panel: Provides the consistent setting for the group interaction.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: A soldier expresses strong emotions while the group continues their discussion in the hall. Keep these shared entities recognizable: Advisor seated at center, Standing soldier, Hall interior. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_011/clip_006/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_000678",
+      "clip_id": "clip_007",
+      "original_clip_id": "group_011__clip_007",
+      "source_image": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_011/clip_007/panel_001.png",
+      "target_reference_image": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_011/clip_007/panel_002.png",
+      "source_caption_en": "A group of horse-mounted soldiers pursues another leader on horseback while carrying banners and weapons through a mountainous area.",
+      "target_caption_en": "The pursuing soldiers advance into the mountain pass and prepare an ambush, causing disorder among the defending troops.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Leader on horseback",
+          "type": "main_character",
+          "description": "A leader-like figure on horseback, positioned prominently in both panels.",
+          "visual_features": [
+            "horse-mounted",
+            "dynamic pose",
+            "detail in appearance"
+          ],
+          "expected_target_role": "main_character"
+        },
+        {
+          "entity_id": "obj_01",
+          "name": "Military banner",
+          "type": "prop",
+          "description": "A notable banner carried alongside the soldiers, bearing a distinct design.",
+          "visual_features": [
+            "ornamental design",
+            "flapping motion"
+          ],
+          "expected_target_role": "prop"
+        },
+        {
+          "entity_id": "grp_01",
+          "name": "Pursuing soldiers",
+          "type": "crowd",
+          "description": "A crowd of soldiers presenting a dense, orderly group in pursuit.",
+          "visual_features": [
+            "uniformed movement",
+            "carrying weapons or flags"
+          ],
+          "expected_target_role": "crowd"
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Mountainous terrain",
+          "type": "scene_landmark",
+          "description": "The rocky mountains serve as a background element.",
+          "visual_features": [
+            "rocky edges",
+            "elevated background"
+          ],
+          "expected_target_role": "scene_landmark"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA group of horse-mounted soldiers pursues another leader on horseback while carrying banners and weapons through a mountainous area.\n\nTarget panel description:\nThe pursuing soldiers advance into the mountain pass and prepare an ambush, causing disorder among the defending troops.\n\nPreserve the following recurring entities from the previous panel:\n1. Leader on horseback: A leader-like figure on horseback, positioned prominently in both panels.. Visual features: horse-mounted; dynamic pose; detail in appearance. Expected role in next panel: main_character\n2. Military banner: A notable banner carried alongside the soldiers, bearing a distinct design.. Visual features: ornamental design; flapping motion. Expected role in next panel: prop\n3. Pursuing soldiers: A crowd of soldiers presenting a dense, orderly group in pursuit.. Visual features: uniformed movement; carrying weapons or flags. Expected role in next panel: crowd\n4. Mountainous terrain: The rocky mountains serve as a background element.. Visual features: rocky edges; elevated background. Expected role in next panel: scene_landmark\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The pursuing soldiers advance into the mountain pass and prepare an ambush, causing disorder among the defending troops. Keep these shared entities recognizable: Leader on horseback, Military banner, Pursuing soldiers, Mountainous terrain. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_011/clip_007/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_000679",
+      "clip_id": "clip_008",
+      "original_clip_id": "group_011__clip_008",
+      "source_image": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_011/clip_008/panel_001.png",
+      "target_reference_image": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_011/clip_008/panel_002.png",
+      "source_caption_en": "A rider gallops through a forested terrain, pursued by soldiers visible in the background.",
+      "target_caption_en": "The rider is thrown off the horse due to the difficult terrain, as the pursuing soldiers close in with weapons ready.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Rider",
+          "type": "main_character",
+          "description": "A man riding a galloping horse in the forest in panel 1, later seen falling off in panel 2.",
+          "visual_features": [
+            "Human figure",
+            "Wearing armor or similar garment",
+            "Mounted on a horse in both panels"
+          ],
+          "expected_target_role": "The primary figure depicted fleeing and then in a difficult situation."
+        },
+        {
+          "entity_id": "grp_01",
+          "name": "Pursuing Soldiers",
+          "type": "crowd",
+          "description": "A group of armed individuals in pursuit, visible in the background in both panels.",
+          "visual_features": [
+            "Humans",
+            "Partially armored",
+            "Holding weapons indicative of the chase"
+          ],
+          "expected_target_role": "Supporting figures as antagonists."
+        },
+        {
+          "entity_id": "animal_01",
+          "name": "Horse",
+          "type": "animal",
+          "description": "A horse galloping with a rider in panel 1 and later seen apart from the rider in panel 2.",
+          "visual_features": [
+            "Horse shape",
+            "Dynamic posture related to movement"
+          ],
+          "expected_target_role": "Animal used for travel by the main character."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA rider gallops through a forested terrain, pursued by soldiers visible in the background.\n\nTarget panel description:\nThe rider is thrown off the horse due to the difficult terrain, as the pursuing soldiers close in with weapons ready.\n\nPreserve the following recurring entities from the previous panel:\n1. Rider: A man riding a galloping horse in the forest in panel 1, later seen falling off in panel 2.. Visual features: Human figure; Wearing armor or similar garment; Mounted on a horse in both panels. Expected role in next panel: The primary figure depicted fleeing and then in a difficult situation.\n2. Pursuing Soldiers: A group of armed individuals in pursuit, visible in the background in both panels.. Visual features: Humans; Partially armored; Holding weapons indicative of the chase. Expected role in next panel: Supporting figures as antagonists.\n3. Horse: A horse galloping with a rider in panel 1 and later seen apart from the rider in panel 2.. Visual features: Horse shape; Dynamic posture related to movement. Expected role in next panel: Animal used for travel by the main character.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The rider is thrown off the horse due to the difficult terrain, as the pursuing soldiers close in with weapons ready. Keep these shared entities recognizable: Rider, Pursuing Soldiers, Horse. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_011/clip_008/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_000680",
+      "clip_id": "clip_009",
+      "original_clip_id": "group_011__clip_009",
+      "source_image": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_011/clip_009/panel_001.png",
+      "target_reference_image": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_011/clip_009/panel_002.png",
+      "source_caption_en": "A mounted archer draws their bow, aiming towards a group of riders among trees in a hilly forest area.",
+      "target_caption_en": "A group of soldiers led by a mounted figure advances energetically over rocky terrain, pursuing retreating foes.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Mounted Archer",
+          "type": "main_character",
+          "description": "A mounted warrior with a bow drawn, prominently depicted.",
+          "visual_features": [
+            "mounted",
+            "holding bow",
+            "wearing armor"
+          ],
+          "expected_target_role": "Leader of group, engaging in combat"
+        },
+        {
+          "entity_id": "grp_01",
+          "name": "Group of Soldiers",
+          "type": "crowd",
+          "description": "A group of riders depicted as advancing in a forest and a rocky terrain.",
+          "visual_features": [
+            "wearing varied uniforms",
+            "grouped formation"
+          ],
+          "expected_target_role": "Supporting soldiers or associates of the leader"
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Hilly Forest Terrain",
+          "type": "scene_landmark",
+          "description": "The surrounding hilly and forest terrain visible in the scene.",
+          "visual_features": [
+            "rocky",
+            "tree-covered",
+            "hills"
+          ],
+          "expected_target_role": "Setting and environmental backdrop"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA mounted archer draws their bow, aiming towards a group of riders among trees in a hilly forest area.\n\nTarget panel description:\nA group of soldiers led by a mounted figure advances energetically over rocky terrain, pursuing retreating foes.\n\nPreserve the following recurring entities from the previous panel:\n1. Mounted Archer: A mounted warrior with a bow drawn, prominently depicted.. Visual features: mounted; holding bow; wearing armor. Expected role in next panel: Leader of group, engaging in combat\n2. Group of Soldiers: A group of riders depicted as advancing in a forest and a rocky terrain.. Visual features: wearing varied uniforms; grouped formation. Expected role in next panel: Supporting soldiers or associates of the leader\n3. Hilly Forest Terrain: The surrounding hilly and forest terrain visible in the scene.. Visual features: rocky; tree-covered; hills. Expected role in next panel: Setting and environmental backdrop\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: A group of soldiers led by a mounted figure advances energetically over rocky terrain, pursuing retreating foes. Keep these shared entities recognizable: Mounted Archer, Group of Soldiers, Hilly Forest Terrain. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_011/clip_009/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    }
+  ]
+}

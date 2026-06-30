@@ -1,0 +1,676 @@
+{
+  "book_name": "006_fo_jiao_chuan_qi",
+  "group_id": "group_002",
+  "source_group_dir": "split_clip_data/006_fo_jiao_chuan_qi/group_002",
+  "group_metadata_path": "metadata/groups/006_fo_jiao_chuan_qi/group_002.json",
+  "num_clips": 12,
+  "clips": [
+    {
+      "sample_id": "sample_000416",
+      "clip_id": "001_clip",
+      "original_clip_id": "group_002__001_clip",
+      "source_image": "split_clip_data/006_fo_jiao_chuan_qi/group_002/001_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/006_fo_jiao_chuan_qi/group_002/001_clip/panel_002.png",
+      "source_caption_en": "Inside a building, two individuals tend to a seated young figure while three others, including a soldier, observe from outside.",
+      "target_caption_en": "In a courtyard, a figure sits on a railing as two individuals kneel and consult each other, one appearing to offer assistance.",
+      "persistent_entities": [
+        {
+          "entity_id": "obj_01",
+          "name": "Wooden Ladder",
+          "type": "prop",
+          "description": "A wooden ladder leaning into the structure.",
+          "visual_features": [
+            "wooden",
+            "ladder",
+            "multiple steps"
+          ],
+          "expected_target_role": "element in the environment"
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Paneled Wall",
+          "type": "background_entity",
+          "description": "Paneled walls with ornate designs behind the main scene.",
+          "visual_features": [
+            "decorative",
+            "carved panels"
+          ],
+          "expected_target_role": "background decoration"
+        },
+        {
+          "entity_id": "char_01",
+          "name": "Soldier-like Figure",
+          "type": "main_character",
+          "description": "A soldier-like figure visible interacting in both panels.",
+          "visual_features": [
+            "armor",
+            "headdress"
+          ],
+          "expected_target_role": "important figure"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nInside a building, two individuals tend to a seated young figure while three others, including a soldier, observe from outside.\n\nTarget panel description:\nIn a courtyard, a figure sits on a railing as two individuals kneel and consult each other, one appearing to offer assistance.\n\nPreserve the following recurring entities from the previous panel:\n1. Wooden Ladder: A wooden ladder leaning into the structure.. Visual features: wooden; ladder; multiple steps. Expected role in next panel: element in the environment\n2. Paneled Wall: Paneled walls with ornate designs behind the main scene.. Visual features: decorative; carved panels. Expected role in next panel: background decoration\n3. Soldier-like Figure: A soldier-like figure visible interacting in both panels.. Visual features: armor; headdress. Expected role in next panel: important figure\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: In a courtyard, a figure sits on a railing as two individuals kneel and consult each other, one appearing to offer assistance. Keep these shared entities recognizable: Wooden Ladder, Paneled Wall, Soldier-like Figure. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/006_fo_jiao_chuan_qi/group_002/001_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_000417",
+      "clip_id": "002_clip",
+      "original_clip_id": "group_002__002_clip",
+      "source_image": "split_clip_data/006_fo_jiao_chuan_qi/group_002/002_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/006_fo_jiao_chuan_qi/group_002/002_clip/panel_002.png",
+      "source_caption_en": "A figure sits in meditation inside a cart next to a man digging with a spade, with a horse tethered to the cart in a pastoral setting.",
+      "target_caption_en": "The figure transforms into a deity in radiant armor as the man with the spade looks up in astonishment near the cart.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Man with Spade",
+          "type": "main_character",
+          "description": "A man in work clothing holding a spade, seen near the cart.",
+          "visual_features": [
+            "work clothing",
+            "spade",
+            "standing posture"
+          ],
+          "expected_target_role": "supporting_character"
+        },
+        {
+          "entity_id": "animal_01",
+          "name": "Horse",
+          "type": "animal",
+          "description": "A horse tethered to the cart, essential for the scenes.",
+          "visual_features": [
+            "tethered to cart",
+            "four-legged",
+            "mane"
+          ],
+          "expected_target_role": "animal"
+        },
+        {
+          "entity_id": "vehicle_01",
+          "name": "Cart",
+          "type": "vehicle",
+          "description": "A wheeled wooden cart with a roof.",
+          "visual_features": [
+            "wheels",
+            "roof",
+            "stationary"
+          ],
+          "expected_target_role": "vehicle"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA figure sits in meditation inside a cart next to a man digging with a spade, with a horse tethered to the cart in a pastoral setting.\n\nTarget panel description:\nThe figure transforms into a deity in radiant armor as the man with the spade looks up in astonishment near the cart.\n\nPreserve the following recurring entities from the previous panel:\n1. Man with Spade: A man in work clothing holding a spade, seen near the cart.. Visual features: work clothing; spade; standing posture. Expected role in next panel: supporting_character\n2. Horse: A horse tethered to the cart, essential for the scenes.. Visual features: tethered to cart; four-legged; mane. Expected role in next panel: animal\n3. Cart: A wheeled wooden cart with a roof.. Visual features: wheels; roof; stationary. Expected role in next panel: vehicle\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The figure transforms into a deity in radiant armor as the man with the spade looks up in astonishment near the cart. Keep these shared entities recognizable: Man with Spade, Horse, Cart. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/006_fo_jiao_chuan_qi/group_002/002_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_000418",
+      "clip_id": "003_clip",
+      "original_clip_id": "group_002__003_clip",
+      "source_image": "split_clip_data/006_fo_jiao_chuan_qi/group_002/003_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/006_fo_jiao_chuan_qi/group_002/003_clip/panel_002.png",
+      "source_caption_en": "A figure rides an elaborately decorated elephant in a tropical garden while a man stands beside them holding a tool.",
+      "target_caption_en": "The same figure returns to the garden on the elephant accompanied by people walking by their side, observing the surroundings.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Rider",
+          "type": "main_character",
+          "description": "The figure sitting on the elaborately adorned elephant.",
+          "visual_features": [
+            "dressed in ornate clothing and sitting on an elephant"
+          ],
+          "expected_target_role": "Main presence of the character signaling leadership or centrality."
+        },
+        {
+          "entity_id": "animal_01",
+          "name": "Elephant",
+          "type": "animal",
+          "description": "The elephant being ridden by the main character.",
+          "visual_features": [
+            "large mammal with decorated features, belonging to the rider"
+          ],
+          "expected_target_role": "Presence suggesting importance or association with the main character."
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Papaya trees",
+          "type": "scene_landmark",
+          "description": "Papaya trees surrounding the depicted garden.",
+          "visual_features": [
+            "sturdy trees bearing fruit with characteristic palm-like leaves"
+          ],
+          "expected_target_role": "Adding to the scenery and atmosphere."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA figure rides an elaborately decorated elephant in a tropical garden while a man stands beside them holding a tool.\n\nTarget panel description:\nThe same figure returns to the garden on the elephant accompanied by people walking by their side, observing the surroundings.\n\nPreserve the following recurring entities from the previous panel:\n1. Rider: The figure sitting on the elaborately adorned elephant.. Visual features: dressed in ornate clothing and sitting on an elephant. Expected role in next panel: Main presence of the character signaling leadership or centrality.\n2. Elephant: The elephant being ridden by the main character.. Visual features: large mammal with decorated features, belonging to the rider. Expected role in next panel: Presence suggesting importance or association with the main character.\n3. Papaya trees: Papaya trees surrounding the depicted garden.. Visual features: sturdy trees bearing fruit with characteristic palm-like leaves. Expected role in next panel: Adding to the scenery and atmosphere.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The same figure returns to the garden on the elephant accompanied by people walking by their side, observing the surroundings. Keep these shared entities recognizable: Rider, Elephant, Papaya trees. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/006_fo_jiao_chuan_qi/group_002/003_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_000419",
+      "clip_id": "004_clip",
+      "original_clip_id": "group_002__004_clip",
+      "source_image": "split_clip_data/006_fo_jiao_chuan_qi/group_002/004_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/006_fo_jiao_chuan_qi/group_002/004_clip/panel_002.png",
+      "source_caption_en": "A hunter aims a crossbow at two fleeing deer amidst a forest scene.",
+      "target_caption_en": "The hunter walks into a clearing where people and various animals are gathered, some sitting peacefully.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Hunter",
+          "type": "main_character",
+          "description": "A hunter with specific appearance, wearing animal-skin apparel and carrying a crossbow.",
+          "visual_features": [
+            "Animal-skin clothing",
+            "Crossbow",
+            "Quiver"
+          ],
+          "expected_target_role": "Main character involved in hunting and movement scenarios."
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Forest trees",
+          "type": "background_entity",
+          "description": "The forest trees visible in the background of both scenes.",
+          "visual_features": [
+            "Branchy structure",
+            "Dense foliage"
+          ],
+          "expected_target_role": "Background element providing environment context."
+        },
+        {
+          "entity_id": "animal_01",
+          "name": "Deer",
+          "type": "animal",
+          "description": "One of the running deer in the forest scene fleeing from the hunter.",
+          "visual_features": [
+            "Four-legged anatomy",
+            "Topped with antlers"
+          ],
+          "expected_target_role": "Animal escaping and later situated in the gathering."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA hunter aims a crossbow at two fleeing deer amidst a forest scene.\n\nTarget panel description:\nThe hunter walks into a clearing where people and various animals are gathered, some sitting peacefully.\n\nPreserve the following recurring entities from the previous panel:\n1. Hunter: A hunter with specific appearance, wearing animal-skin apparel and carrying a crossbow.. Visual features: Animal-skin clothing; Crossbow; Quiver. Expected role in next panel: Main character involved in hunting and movement scenarios.\n2. Forest trees: The forest trees visible in the background of both scenes.. Visual features: Branchy structure; Dense foliage. Expected role in next panel: Background element providing environment context.\n3. Deer: One of the running deer in the forest scene fleeing from the hunter.. Visual features: Four-legged anatomy; Topped with antlers. Expected role in next panel: Animal escaping and later situated in the gathering.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The hunter walks into a clearing where people and various animals are gathered, some sitting peacefully. Keep these shared entities recognizable: Hunter, Forest trees, Deer. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/006_fo_jiao_chuan_qi/group_002/004_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_000420",
+      "clip_id": "005_clip",
+      "original_clip_id": "group_002__005_clip",
+      "source_image": "split_clip_data/006_fo_jiao_chuan_qi/group_002/005_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/006_fo_jiao_chuan_qi/group_002/005_clip/panel_002.png",
+      "source_caption_en": "A deity seated on clouds gestures towards two humans reaching out to him, surrounded by animals emerging from a forested hillside.",
+      "target_caption_en": "The deity raises his arms triumphantly as the humans embrace, with the animals watching the scene from the hillside.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Deity",
+          "type": "main_character",
+          "description": "A deity seated on clouds with raised arms and distinct headgear.",
+          "visual_features": [
+            "clouds",
+            "headgear",
+            "gesture"
+          ],
+          "expected_target_role": "main_visual_focus"
+        },
+        {
+          "entity_id": "char_02",
+          "name": "Humans",
+          "type": "main_character",
+          "description": "A pair of humans interacting closely, transitioning from reaching out to embracing.",
+          "visual_features": [
+            "close interaction",
+            "distinctive outfits",
+            "shared action"
+          ],
+          "expected_target_role": "primary_interactors"
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Animals",
+          "type": "background_entity",
+          "description": "Animals observing from a forested hillside, including a tiger and deer.",
+          "visual_features": [
+            "collection of different animals",
+            "hillside setting"
+          ],
+          "expected_target_role": "observers"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA deity seated on clouds gestures towards two humans reaching out to him, surrounded by animals emerging from a forested hillside.\n\nTarget panel description:\nThe deity raises his arms triumphantly as the humans embrace, with the animals watching the scene from the hillside.\n\nPreserve the following recurring entities from the previous panel:\n1. Deity: A deity seated on clouds with raised arms and distinct headgear.. Visual features: clouds; headgear; gesture. Expected role in next panel: main_visual_focus\n2. Humans: A pair of humans interacting closely, transitioning from reaching out to embracing.. Visual features: close interaction; distinctive outfits; shared action. Expected role in next panel: primary_interactors\n3. Animals: Animals observing from a forested hillside, including a tiger and deer.. Visual features: collection of different animals; hillside setting. Expected role in next panel: observers\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The deity raises his arms triumphantly as the humans embrace, with the animals watching the scene from the hillside. Keep these shared entities recognizable: Deity, Humans, Animals. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/006_fo_jiao_chuan_qi/group_002/005_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_000421",
+      "clip_id": "006_clip",
+      "original_clip_id": "group_002__006_clip",
+      "source_image": "split_clip_data/006_fo_jiao_chuan_qi/group_002/006_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/006_fo_jiao_chuan_qi/group_002/006_clip/panel_002.png",
+      "source_caption_en": "An astral figure riding an elephant emerges on a cloud while a man kneels and prays from a balcony.",
+      "target_caption_en": "The astral figure speaks to the kneeling man, conveying guidance and wisdom.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Astral figure",
+          "type": "main_character",
+          "description": "A celestial character hovering on a cloud.",
+          "visual_features": [
+            "figure with halo",
+            "adornments"
+          ],
+          "expected_target_role": "main character providing guidance"
+        },
+        {
+          "entity_id": "char_02",
+          "name": "Kneeling man",
+          "type": "main_character",
+          "description": "A man in ceremonial attire praying.",
+          "visual_features": [
+            "kneeling posture",
+            "decorated attire"
+          ],
+          "expected_target_role": "main character seeking guidance"
+        },
+        {
+          "entity_id": "animal_01",
+          "name": "Elephant",
+          "type": "animal",
+          "description": "An elephant forming a significant part of the narrative scene.",
+          "visual_features": [
+            "large animal",
+            "decorative elements"
+          ],
+          "expected_target_role": "iconic transport for the astral character"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nAn astral figure riding an elephant emerges on a cloud while a man kneels and prays from a balcony.\n\nTarget panel description:\nThe astral figure speaks to the kneeling man, conveying guidance and wisdom.\n\nPreserve the following recurring entities from the previous panel:\n1. Astral figure: A celestial character hovering on a cloud.. Visual features: figure with halo; adornments. Expected role in next panel: main character providing guidance\n2. Kneeling man: A man in ceremonial attire praying.. Visual features: kneeling posture; decorated attire. Expected role in next panel: main character seeking guidance\n3. Elephant: An elephant forming a significant part of the narrative scene.. Visual features: large animal; decorative elements. Expected role in next panel: iconic transport for the astral character\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The astral figure speaks to the kneeling man, conveying guidance and wisdom. Keep these shared entities recognizable: Astral figure, Kneeling man, Elephant. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/006_fo_jiao_chuan_qi/group_002/006_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_000422",
+      "clip_id": "007_clip",
+      "original_clip_id": "group_002__007_clip",
+      "source_image": "split_clip_data/006_fo_jiao_chuan_qi/group_002/007_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/006_fo_jiao_chuan_qi/group_002/007_clip/panel_002.png",
+      "source_caption_en": "A monk triumphantly lifts another character using strength, leaving the background group to watch.",
+      "target_caption_en": "An armored character invokes a cloud-like dragon shape, placing others below in awe.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Main Monk",
+          "type": "main_character",
+          "description": "The monk character who interacts prominently with an armored character and others.",
+          "visual_features": [
+            "monk robe",
+            "dynamic pose",
+            "central presence"
+          ],
+          "expected_target_role": "Primary actor initiating interaction"
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Mystical Dragon",
+          "type": "background_entity",
+          "description": "The dragon-like creature, a central mystical element across panels.",
+          "visual_features": [
+            "serpentine body",
+            "dragon head",
+            "scaled texture"
+          ],
+          "expected_target_role": "Symbolic backdrop, central addition to the scene context"
+        },
+        {
+          "entity_id": "grp_01",
+          "name": "Witnessing Crowd",
+          "type": "crowd",
+          "description": "A crowd of people in the background witnessing the events.",
+          "visual_features": [
+            "group arrangement",
+            "varied poses",
+            "behind main characters"
+          ],
+          "expected_target_role": "Spectators adding context and impact"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA monk triumphantly lifts another character using strength, leaving the background group to watch.\n\nTarget panel description:\nAn armored character invokes a cloud-like dragon shape, placing others below in awe.\n\nPreserve the following recurring entities from the previous panel:\n1. Main Monk: The monk character who interacts prominently with an armored character and others.. Visual features: monk robe; dynamic pose; central presence. Expected role in next panel: Primary actor initiating interaction\n2. Mystical Dragon: The dragon-like creature, a central mystical element across panels.. Visual features: serpentine body; dragon head; scaled texture. Expected role in next panel: Symbolic backdrop, central addition to the scene context\n3. Witnessing Crowd: A crowd of people in the background witnessing the events.. Visual features: group arrangement; varied poses; behind main characters. Expected role in next panel: Spectators adding context and impact\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: An armored character invokes a cloud-like dragon shape, placing others below in awe. Keep these shared entities recognizable: Main Monk, Mystical Dragon, Witnessing Crowd. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/006_fo_jiao_chuan_qi/group_002/007_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_000423",
+      "clip_id": "008_clip",
+      "original_clip_id": "group_002__008_clip",
+      "source_image": "split_clip_data/006_fo_jiao_chuan_qi/group_002/008_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/006_fo_jiao_chuan_qi/group_002/008_clip/panel_002.png",
+      "source_caption_en": "A celestial figure accompanied by an elephant appears in a radiant light as people bow in reverence in a decorative setting.",
+      "target_caption_en": "The celestial figure raises their hand, addressing the individuals bowing respectfully in their presence.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Celestial figure",
+          "type": "main_character",
+          "description": "A celestial figure with a radiating aura, holding a staff, adorned in an ornamental robe.",
+          "visual_features": [
+            "radiant aura",
+            "halo",
+            "staff",
+            "decorative robe"
+          ],
+          "expected_target_role": "The central figure interacting with the surroundings."
+        },
+        {
+          "entity_id": "animal_01",
+          "name": "Adorned elephant",
+          "type": "animal",
+          "description": "A large elephant figure adorned with ornaments, standing beside the celestial figure.",
+          "visual_features": [
+            "large size",
+            "decorative items",
+            "holding a bracelet"
+          ],
+          "expected_target_role": "The celestial figure's companion, signifying grandeur."
+        },
+        {
+          "entity_id": "supp_01",
+          "name": "Bowing individual",
+          "type": "supporting_character",
+          "description": "An individual bowing towards the celestial figure, dressed in robes.",
+          "visual_features": [
+            "postured humbly",
+            "decorative attire"
+          ],
+          "expected_target_role": "Part of the group venerating the celestial figure."
+        },
+        {
+          "entity_id": "grp_01",
+          "name": "Reverent crowd",
+          "type": "crowd",
+          "description": "A group of people in the background, exhibiting postures of respect.",
+          "visual_features": [
+            "group in the background",
+            "gestures of reverence"
+          ],
+          "expected_target_role": "Enhances the atmosphere of reverence."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA celestial figure accompanied by an elephant appears in a radiant light as people bow in reverence in a decorative setting.\n\nTarget panel description:\nThe celestial figure raises their hand, addressing the individuals bowing respectfully in their presence.\n\nPreserve the following recurring entities from the previous panel:\n1. Celestial figure: A celestial figure with a radiating aura, holding a staff, adorned in an ornamental robe.. Visual features: radiant aura; halo; staff; decorative robe. Expected role in next panel: The central figure interacting with the surroundings.\n2. Adorned elephant: A large elephant figure adorned with ornaments, standing beside the celestial figure.. Visual features: large size; decorative items; holding a bracelet. Expected role in next panel: The celestial figure's companion, signifying grandeur.\n3. Bowing individual: An individual bowing towards the celestial figure, dressed in robes.. Visual features: postured humbly; decorative attire. Expected role in next panel: Part of the group venerating the celestial figure.\n4. Reverent crowd: A group of people in the background, exhibiting postures of respect.. Visual features: group in the background; gestures of reverence. Expected role in next panel: Enhances the atmosphere of reverence.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The celestial figure raises their hand, addressing the individuals bowing respectfully in their presence. Keep these shared entities recognizable: Celestial figure, Adorned elephant, Bowing individual, Reverent crowd. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/006_fo_jiao_chuan_qi/group_002/008_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_000424",
+      "clip_id": "009_clip",
+      "original_clip_id": "group_002__009_clip",
+      "source_image": "split_clip_data/006_fo_jiao_chuan_qi/group_002/009_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/006_fo_jiao_chuan_qi/group_002/009_clip/panel_002.png",
+      "source_caption_en": "A divine figure points at a kneeling character while holding a staff, accompanied by an elephant.",
+      "target_caption_en": "A divine figure mounted on an elephant ascends into the sky, surrounded by a gathering of onlookers.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Divine figure",
+          "type": "main_character",
+          "description": "A divine figure with a halo, holding a staff and seated on clouds.",
+          "visual_features": [
+            "halo",
+            "staff",
+            "cloud seat"
+          ],
+          "expected_target_role": "main element in the scene"
+        },
+        {
+          "entity_id": "animal_01",
+          "name": "Elephant",
+          "type": "animal",
+          "description": "An elephant with decorative harnesses accompanying the divine figure.",
+          "visual_features": [
+            "decorative harness",
+            "large ears",
+            "elongated trunk"
+          ],
+          "expected_target_role": "companion to the divine character"
+        },
+        {
+          "entity_id": "grp_01",
+          "name": "Crowd of onlookers",
+          "type": "crowd",
+          "description": "A group of onlookers shown kneeling and standing in the background.",
+          "visual_features": [
+            "densely positioned characters",
+            "varied postures",
+            "observant"
+          ],
+          "expected_target_role": "creates a sense of scale and observation in the scenes"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA divine figure points at a kneeling character while holding a staff, accompanied by an elephant.\n\nTarget panel description:\nA divine figure mounted on an elephant ascends into the sky, surrounded by a gathering of onlookers.\n\nPreserve the following recurring entities from the previous panel:\n1. Divine figure: A divine figure with a halo, holding a staff and seated on clouds.. Visual features: halo; staff; cloud seat. Expected role in next panel: main element in the scene\n2. Elephant: An elephant with decorative harnesses accompanying the divine figure.. Visual features: decorative harness; large ears; elongated trunk. Expected role in next panel: companion to the divine character\n3. Crowd of onlookers: A group of onlookers shown kneeling and standing in the background.. Visual features: densely positioned characters; varied postures; observant. Expected role in next panel: creates a sense of scale and observation in the scenes\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: A divine figure mounted on an elephant ascends into the sky, surrounded by a gathering of onlookers. Keep these shared entities recognizable: Divine figure, Elephant, Crowd of onlookers. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/006_fo_jiao_chuan_qi/group_002/009_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_000425",
+      "clip_id": "010_clip",
+      "original_clip_id": "group_002__010_clip",
+      "source_image": "split_clip_data/006_fo_jiao_chuan_qi/group_002/010_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/006_fo_jiao_chuan_qi/group_002/010_clip/panel_002.png",
+      "source_caption_en": "A bird stands on a rock facing a dragon while two armored individuals observe from a cloud and a platform.",
+      "target_caption_en": "The bird moves closer to the dragon, appearing more alert, while the observers maintain their positions.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Dragon",
+          "type": "main_character",
+          "description": "A dragon standing across the bird on the rock.",
+          "visual_features": [
+            "long neck",
+            "shiny scales",
+            "dragon-like head"
+          ],
+          "expected_target_role": "maintain position"
+        },
+        {
+          "entity_id": "char_02",
+          "name": "Bird",
+          "type": "main_character",
+          "description": "A bird that faces the dragon.",
+          "visual_features": [
+            "feathered body",
+            "long wings",
+            "standing on rock"
+          ],
+          "expected_target_role": "move closer and react to dragon"
+        },
+        {
+          "entity_id": "supp_01",
+          "name": "Armored Observer",
+          "type": "supporting_character",
+          "description": "An armored observer seated on a platform near the scene.",
+          "visual_features": [
+            "human-like figure",
+            "armored suit",
+            "sitting posture"
+          ],
+          "expected_target_role": "maintain presence and observe"
+        },
+        {
+          "entity_id": "supp_02",
+          "name": "Cloud Observer",
+          "type": "supporting_character",
+          "description": "An observer floating on a cloud present above the main action.",
+          "visual_features": [
+            "cloud-like base",
+            "human figure",
+            "ornate outfit"
+          ],
+          "expected_target_role": "continue observing the scene"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA bird stands on a rock facing a dragon while two armored individuals observe from a cloud and a platform.\n\nTarget panel description:\nThe bird moves closer to the dragon, appearing more alert, while the observers maintain their positions.\n\nPreserve the following recurring entities from the previous panel:\n1. Dragon: A dragon standing across the bird on the rock.. Visual features: long neck; shiny scales; dragon-like head. Expected role in next panel: maintain position\n2. Bird: A bird that faces the dragon.. Visual features: feathered body; long wings; standing on rock. Expected role in next panel: move closer and react to dragon\n3. Armored Observer: An armored observer seated on a platform near the scene.. Visual features: human-like figure; armored suit; sitting posture. Expected role in next panel: maintain presence and observe\n4. Cloud Observer: An observer floating on a cloud present above the main action.. Visual features: cloud-like base; human figure; ornate outfit. Expected role in next panel: continue observing the scene\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The bird moves closer to the dragon, appearing more alert, while the observers maintain their positions. Keep these shared entities recognizable: Dragon, Bird, Armored Observer, Cloud Observer. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/006_fo_jiao_chuan_qi/group_002/010_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_000426",
+      "clip_id": "011_clip",
+      "original_clip_id": "group_002__011_clip",
+      "source_image": "split_clip_data/006_fo_jiao_chuan_qi/group_002/011_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/006_fo_jiao_chuan_qi/group_002/011_clip/panel_002.png",
+      "source_caption_en": "Two armored figures converse as a bird flies and a dragon observes nearby in a lush environment.",
+      "target_caption_en": "Four characters, including the previous two figures and a sage, engage in discussion near a dragon in an outdoor setting.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Armored figure 1",
+          "type": "main_character",
+          "description": "A character wearing an armored outfit with a distinct patterned design.",
+          "visual_features": [
+            "armored outfit",
+            "decorative patterns",
+            "distinct helmet"
+          ],
+          "expected_target_role": "main_character with ongoing significance."
+        },
+        {
+          "entity_id": "animal_01",
+          "name": "Dragon",
+          "type": "animal",
+          "description": "A mythological dragon with elaborate features visible in the scenes.",
+          "visual_features": [
+            "serpentine form",
+            "ornate features",
+            "mythological style"
+          ],
+          "expected_target_role": "recurrent animal entity providing mythical context."
+        },
+        {
+          "entity_id": "animal_02",
+          "name": "Bird",
+          "type": "animal",
+          "description": "A bird flying over the scene, interacting with the environment.",
+          "visual_features": [
+            "extended wings",
+            "flying posture",
+            "feather details"
+          ],
+          "expected_target_role": "animal contributing to scenery continuity."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nTwo armored figures converse as a bird flies and a dragon observes nearby in a lush environment.\n\nTarget panel description:\nFour characters, including the previous two figures and a sage, engage in discussion near a dragon in an outdoor setting.\n\nPreserve the following recurring entities from the previous panel:\n1. Armored figure 1: A character wearing an armored outfit with a distinct patterned design.. Visual features: armored outfit; decorative patterns; distinct helmet. Expected role in next panel: main_character with ongoing significance.\n2. Dragon: A mythological dragon with elaborate features visible in the scenes.. Visual features: serpentine form; ornate features; mythological style. Expected role in next panel: recurrent animal entity providing mythical context.\n3. Bird: A bird flying over the scene, interacting with the environment.. Visual features: extended wings; flying posture; feather details. Expected role in next panel: animal contributing to scenery continuity.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: Four characters, including the previous two figures and a sage, engage in discussion near a dragon in an outdoor setting. Keep these shared entities recognizable: Armored figure 1, Dragon, Bird. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/006_fo_jiao_chuan_qi/group_002/011_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_000427",
+      "clip_id": "012_clip",
+      "original_clip_id": "group_002__012_clip",
+      "source_image": "split_clip_data/006_fo_jiao_chuan_qi/group_002/012_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/006_fo_jiao_chuan_qi/group_002/012_clip/panel_002.png",
+      "source_caption_en": "A dignitary riding an ornate elephant distributes offerings to villagers in a rural community.",
+      "target_caption_en": "The leader instructs the elephant trainers and locals as the elephant stands among the group.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Leader",
+          "type": "main_character",
+          "description": "An individual in leadership attire in distinctive raised arm gesture location.",
+          "visual_features": [
+            "Formal traditional attire",
+            "Raised hand gesture"
+          ],
+          "expected_target_role": "To address the crowd and oversee events."
+        },
+        {
+          "entity_id": "animal_01",
+          "name": "Decorated Elephant",
+          "type": "animal",
+          "description": "A large elephant draped with decorative elements.",
+          "visual_features": [
+            "Large build",
+            "Decorative adornments",
+            "Trunk raised slightly"
+          ],
+          "expected_target_role": "To represent an object of significance and to physically participate in the ceremony."
+        },
+        {
+          "entity_id": "grp_01",
+          "name": "Villagers",
+          "type": "crowd",
+          "description": "A group of individuals observing or participating in the ceremonial scene.",
+          "visual_features": [
+            "Several individuals in traditional clothing",
+            "Seated and standing postures"
+          ],
+          "expected_target_role": "To populate the setting by represent a part of the rural community."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA dignitary riding an ornate elephant distributes offerings to villagers in a rural community.\n\nTarget panel description:\nThe leader instructs the elephant trainers and locals as the elephant stands among the group.\n\nPreserve the following recurring entities from the previous panel:\n1. Leader: An individual in leadership attire in distinctive raised arm gesture location.. Visual features: Formal traditional attire; Raised hand gesture. Expected role in next panel: To address the crowd and oversee events.\n2. Decorated Elephant: A large elephant draped with decorative elements.. Visual features: Large build; Decorative adornments; Trunk raised slightly. Expected role in next panel: To represent an object of significance and to physically participate in the ceremony.\n3. Villagers: A group of individuals observing or participating in the ceremonial scene.. Visual features: Several individuals in traditional clothing; Seated and standing postures. Expected role in next panel: To populate the setting by represent a part of the rural community.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The leader instructs the elephant trainers and locals as the elephant stands among the group. Keep these shared entities recognizable: Leader, Decorated Elephant, Villagers. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/006_fo_jiao_chuan_qi/group_002/012_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    }
+  ]
+}

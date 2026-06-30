@@ -1,0 +1,62 @@
+{
+  "book_name": "024_lu_ban_de_chuan_shuo",
+  "group_id": "group_004",
+  "source_group_dir": "split_clip_data/024_lu_ban_de_chuan_shuo/_vlm_refined_strict_clips/group_004",
+  "group_metadata_path": "metadata/groups/024_lu_ban_de_chuan_shuo/group_004.json",
+  "num_clips": 1,
+  "clips": [
+    {
+      "sample_id": "sample_002235",
+      "clip_id": "clip_001",
+      "original_clip_id": "group_004__clip_001",
+      "source_image": "split_clip_data/024_lu_ban_de_chuan_shuo/_vlm_refined_strict_clips/group_004/clip_001/panel_001.png",
+      "target_reference_image": "split_clip_data/024_lu_ban_de_chuan_shuo/_vlm_refined_strict_clips/group_004/clip_001/panel_002.png",
+      "source_caption_en": "A person sits beside a work table covered with tools, lost in thought while resting their head on one hand.",
+      "target_caption_en": "A group of people gather around as one of them works diligently on carving a piece of wood with tools on the ground nearby.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Person",
+          "type": "main_character",
+          "description": "A person seated near tools and wooden items.",
+          "visual_features": [
+            "Seated figure",
+            "Traditional attire",
+            "Resting posture"
+          ],
+          "expected_target_role": "main_focus"
+        },
+        {
+          "entity_id": "obj_01",
+          "name": "Work tools",
+          "type": "prop",
+          "description": "Tools used for woodworking or carving.",
+          "visual_features": [
+            "Assorted tools",
+            "Near wooden planks"
+          ],
+          "expected_target_role": "scene_detail"
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Wooden planks",
+          "type": "background_entity",
+          "description": "Several wooden planks forming part of the setting.",
+          "visual_features": [
+            "Horizontally stacked",
+            "Natural wood texture"
+          ],
+          "expected_target_role": "scene_background"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA person sits beside a work table covered with tools, lost in thought while resting their head on one hand.\n\nTarget panel description:\nA group of people gather around as one of them works diligently on carving a piece of wood with tools on the ground nearby.\n\nPreserve the following recurring entities from the previous panel:\n1. Person: A person seated near tools and wooden items.. Visual features: Seated figure; Traditional attire; Resting posture. Expected role in next panel: main_focus\n2. Work tools: Tools used for woodworking or carving.. Visual features: Assorted tools; Near wooden planks. Expected role in next panel: scene_detail\n3. Wooden planks: Several wooden planks forming part of the setting.. Visual features: Horizontally stacked; Natural wood texture. Expected role in next panel: scene_background\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: A group of people gather around as one of them works diligently on carving a piece of wood with tools on the ground nearby. Keep these shared entities recognizable: Person, Work tools, Wooden planks. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/024_lu_ban_de_chuan_shuo/_vlm_refined_strict_clips/group_004/clip_001/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    }
+  ]
+}

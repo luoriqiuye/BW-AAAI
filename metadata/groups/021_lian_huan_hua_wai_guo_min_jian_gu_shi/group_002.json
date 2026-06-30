@@ -1,0 +1,527 @@
+{
+  "book_name": "021_lian_huan_hua_wai_guo_min_jian_gu_shi",
+  "group_id": "group_002",
+  "source_group_dir": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_002",
+  "group_metadata_path": "metadata/groups/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_002.json",
+  "num_clips": 10,
+  "clips": [
+    {
+      "sample_id": "sample_001743",
+      "clip_id": "001_clip",
+      "original_clip_id": "group_002__001_clip",
+      "source_image": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_002/001_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_002/001_clip/panel_002.png",
+      "source_caption_en": "A man and a child interact inside a cozy room with furniture and shelves, while a broom rests against the wall.",
+      "target_caption_en": "The man holds the child close near a table as a light source illuminates the room.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Adult male character",
+          "type": "main_character",
+          "description": "An adult character interacting with others in both panels.",
+          "visual_features": [
+            "long hair",
+            "shirt"
+          ],
+          "expected_target_role": "Engages with another character visibly in a warm interaction."
+        },
+        {
+          "entity_id": "supp_01",
+          "name": "Child character",
+          "type": "supporting_character",
+          "description": "A young character in close proximity to an adult in both panels.",
+          "visual_features": [
+            "small stature",
+            "hair covering"
+          ],
+          "expected_target_role": "Maintains connection with the main character visually."
+        },
+        {
+          "entity_id": "obj_01",
+          "name": "Table",
+          "type": "prop",
+          "description": "A piece of furniture that provides a central part of the room setup.",
+          "visual_features": [
+            "wooden structure",
+            "rectangular"
+          ],
+          "expected_target_role": "Visible room element providing spatial context in both panels."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA man and a child interact inside a cozy room with furniture and shelves, while a broom rests against the wall.\n\nTarget panel description:\nThe man holds the child close near a table as a light source illuminates the room.\n\nPreserve the following recurring entities from the previous panel:\n1. Adult male character: An adult character interacting with others in both panels.. Visual features: long hair; shirt. Expected role in next panel: Engages with another character visibly in a warm interaction.\n2. Child character: A young character in close proximity to an adult in both panels.. Visual features: small stature; hair covering. Expected role in next panel: Maintains connection with the main character visually.\n3. Table: A piece of furniture that provides a central part of the room setup.. Visual features: wooden structure; rectangular. Expected role in next panel: Visible room element providing spatial context in both panels.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The man holds the child close near a table as a light source illuminates the room. Keep these shared entities recognizable: Adult male character, Child character, Table. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_002/001_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001744",
+      "clip_id": "002_clip",
+      "original_clip_id": "group_002__002_clip",
+      "source_image": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_002/002_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_002/002_clip/panel_002.png",
+      "source_caption_en": "A group of individuals walks along a forest path, with one person pulling a cart containing a seated figure and another person handing an item to the seated figure.",
+      "target_caption_en": "Inside a cavern, a group of individuals examines a piece of rock while others in the background approach the scene.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Young seated individual",
+          "type": "main_character",
+          "description": "The young person seated in the cart in panel 1, now investigating an object in panel 2.",
+          "visual_features": [
+            "Seated posture in panel 1, distinct clothing style, and active examination posture in panel 2."
+          ],
+          "expected_target_role": "main participant in the examination of the rock."
+        },
+        {
+          "entity_id": "supp_01",
+          "name": "Cart puller",
+          "type": "supporting_character",
+          "description": "The individual pulling the cart in panel 1 is seen participating in the group in panel 2.",
+          "visual_features": [
+            "Pulling cart in panel 1 and standing in group in panel 2."
+          ],
+          "expected_target_role": "Supporting character among the group in the cave."
+        },
+        {
+          "entity_id": "grp_01",
+          "name": "Group of people",
+          "type": "crowd",
+          "description": "The group members accompanying the cart and actively present in both locations.",
+          "visual_features": [
+            "Seen around the cart in panel 1 and among the group in the cave scene in panel 2."
+          ],
+          "expected_target_role": "Continuing group presence and observers of the event."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA group of individuals walks along a forest path, with one person pulling a cart containing a seated figure and another person handing an item to the seated figure.\n\nTarget panel description:\nInside a cavern, a group of individuals examines a piece of rock while others in the background approach the scene.\n\nPreserve the following recurring entities from the previous panel:\n1. Young seated individual: The young person seated in the cart in panel 1, now investigating an object in panel 2.. Visual features: Seated posture in panel 1, distinct clothing style, and active examination posture in panel 2.. Expected role in next panel: main participant in the examination of the rock.\n2. Cart puller: The individual pulling the cart in panel 1 is seen participating in the group in panel 2.. Visual features: Pulling cart in panel 1 and standing in group in panel 2.. Expected role in next panel: Supporting character among the group in the cave.\n3. Group of people: The group members accompanying the cart and actively present in both locations.. Visual features: Seen around the cart in panel 1 and among the group in the cave scene in panel 2.. Expected role in next panel: Continuing group presence and observers of the event.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: Inside a cavern, a group of individuals examines a piece of rock while others in the background approach the scene. Keep these shared entities recognizable: Young seated individual, Cart puller, Group of people. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_002/002_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001745",
+      "clip_id": "003_clip",
+      "original_clip_id": "group_002__003_clip",
+      "source_image": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_002/003_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_002/003_clip/panel_002.png",
+      "source_caption_en": "Three figures walk through a tunnel with one of them holding a staff and a pickaxe hanging behind, as they converse under a glowing lantern hanging from the wall.",
+      "target_caption_en": "The group stops as an elderly man interacts with a young boy while another person kneels nearby, surrounded by tools and debris in the tunnel.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Character holding staff",
+          "type": "main_character",
+          "description": "Figurative person holding a staff and wearing a head garment",
+          "visual_features": [
+            "staff",
+            "head garment",
+            "standing posture"
+          ],
+          "expected_target_role": "main_character"
+        },
+        {
+          "entity_id": "supp_01",
+          "name": "Child",
+          "type": "supporting_character",
+          "description": "Child figure accompanying the group, wearing slightly undersized garment",
+          "visual_features": [
+            "child size",
+            "garment",
+            "near adult figures"
+          ],
+          "expected_target_role": "supporting_character"
+        },
+        {
+          "entity_id": "obj_01",
+          "name": "Pickaxe",
+          "type": "prop",
+          "description": "Pickaxe tool associated visually with the scene throughout",
+          "visual_features": [
+            "metallic pick structure",
+            "associated to mining setting"
+          ],
+          "expected_target_role": "prop"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nThree figures walk through a tunnel with one of them holding a staff and a pickaxe hanging behind, as they converse under a glowing lantern hanging from the wall.\n\nTarget panel description:\nThe group stops as an elderly man interacts with a young boy while another person kneels nearby, surrounded by tools and debris in the tunnel.\n\nPreserve the following recurring entities from the previous panel:\n1. Character holding staff: Figurative person holding a staff and wearing a head garment. Visual features: staff; head garment; standing posture. Expected role in next panel: main_character\n2. Child: Child figure accompanying the group, wearing slightly undersized garment. Visual features: child size; garment; near adult figures. Expected role in next panel: supporting_character\n3. Pickaxe: Pickaxe tool associated visually with the scene throughout. Visual features: metallic pick structure; associated to mining setting. Expected role in next panel: prop\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The group stops as an elderly man interacts with a young boy while another person kneels nearby, surrounded by tools and debris in the tunnel. Keep these shared entities recognizable: Character holding staff, Child, Pickaxe. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_002/003_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001746",
+      "clip_id": "004_clip",
+      "original_clip_id": "group_002__004_clip",
+      "source_image": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_002/004_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_002/004_clip/panel_002.png",
+      "source_caption_en": "A person examines a circular indentation in a tree trunk while others observe nearby.",
+      "target_caption_en": "The person reaches into the tree trunk indentation to feel its surface and begins excavating.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Person examining the indentation",
+          "type": "main_character",
+          "description": "A character interacting with the tree trunk. In panel 1, the character is studying the indentation, and in panel 2, they are reaching inside the indentation.",
+          "visual_features": [
+            "Headwear",
+            "Clothing details",
+            "Posture interacting with the tree trunk"
+          ],
+          "expected_target_role": "Primary focus in the scene interactions."
+        },
+        {
+          "entity_id": "obj_01",
+          "name": "Tree trunk indentation",
+          "type": "prop",
+          "description": "A circular indentation within the tree trunk. In panel 1, observed by the character, and in panel 2, interacted with in a tactile manner.",
+          "visual_features": [
+            "Circular shape",
+            "Indented texture",
+            "Position within the tree trunk"
+          ],
+          "expected_target_role": "Central object facilitating the interaction."
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Tree trunk",
+          "type": "scene_landmark",
+          "description": "A large tree trunk with a notable indentation.",
+          "visual_features": [
+            "Tree trunk texture",
+            "Size and shape encompassing the indentation"
+          ],
+          "expected_target_role": "Provides background and context for the interaction."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA person examines a circular indentation in a tree trunk while others observe nearby.\n\nTarget panel description:\nThe person reaches into the tree trunk indentation to feel its surface and begins excavating.\n\nPreserve the following recurring entities from the previous panel:\n1. Person examining the indentation: A character interacting with the tree trunk. In panel 1, the character is studying the indentation, and in panel 2, they are reaching inside the indentation.. Visual features: Headwear; Clothing details; Posture interacting with the tree trunk. Expected role in next panel: Primary focus in the scene interactions.\n2. Tree trunk indentation: A circular indentation within the tree trunk. In panel 1, observed by the character, and in panel 2, interacted with in a tactile manner.. Visual features: Circular shape; Indented texture; Position within the tree trunk. Expected role in next panel: Central object facilitating the interaction.\n3. Tree trunk: A large tree trunk with a notable indentation.. Visual features: Tree trunk texture; Size and shape encompassing the indentation. Expected role in next panel: Provides background and context for the interaction.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The person reaches into the tree trunk indentation to feel its surface and begins excavating. Keep these shared entities recognizable: Person examining the indentation, Tree trunk indentation, Tree trunk. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_002/004_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001747",
+      "clip_id": "005_clip",
+      "original_clip_id": "group_002__005_clip",
+      "source_image": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_002/005_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_002/005_clip/panel_002.png",
+      "source_caption_en": "A child peeks through the opening of a hole in the ground, appearing worried.",
+      "target_caption_en": "Two adults join the child near the hole, speaking and investigating the scene.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Child",
+          "type": "main_character",
+          "description": "The child is near the hole, visibly concerned in one panel and interacting with adults in the next.",
+          "visual_features": [
+            "small stature",
+            "wearing a cap",
+            "seated near the opening"
+          ],
+          "expected_target_role": "Engage in investigation near the hole"
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Hole in the ground",
+          "type": "scene_landmark",
+          "description": "The hole is central to both panels, forming a significant part of the setting.",
+          "visual_features": [
+            "irregular outline",
+            "visible inner wall textures"
+          ],
+          "expected_target_role": "Serve as the focal site for investigation"
+        },
+        {
+          "entity_id": "bg_02",
+          "name": "Rocky ground near the hole",
+          "type": "background_entity",
+          "description": "The rocky ground surrounds the hole and appears prominent in both panels.",
+          "visual_features": [
+            "rocky texture",
+            "broken edges"
+          ],
+          "expected_target_role": "Provide physical context to the scene"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA child peeks through the opening of a hole in the ground, appearing worried.\n\nTarget panel description:\nTwo adults join the child near the hole, speaking and investigating the scene.\n\nPreserve the following recurring entities from the previous panel:\n1. Child: The child is near the hole, visibly concerned in one panel and interacting with adults in the next.. Visual features: small stature; wearing a cap; seated near the opening. Expected role in next panel: Engage in investigation near the hole\n2. Hole in the ground: The hole is central to both panels, forming a significant part of the setting.. Visual features: irregular outline; visible inner wall textures. Expected role in next panel: Serve as the focal site for investigation\n3. Rocky ground near the hole: The rocky ground surrounds the hole and appears prominent in both panels.. Visual features: rocky texture; broken edges. Expected role in next panel: Provide physical context to the scene\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: Two adults join the child near the hole, speaking and investigating the scene. Keep these shared entities recognizable: Child, Hole in the ground, Rocky ground near the hole. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_002/005_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001748",
+      "clip_id": "006_clip",
+      "original_clip_id": "group_002__006_clip",
+      "source_image": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_002/006_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_002/006_clip/panel_002.png",
+      "source_caption_en": "A man rushes into the mining tunnel while another holds a tool and observes him near a pile of debris.",
+      "target_caption_en": "The man lifts another person and carries them out of the tunnel while another figure watches in the distance.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Man rushing into the tunnel",
+          "type": "main_character",
+          "description": "A man seen engaging in actions in both panels.",
+          "visual_features": [
+            "male",
+            "short hair",
+            "wearing tunic and boots"
+          ],
+          "expected_target_role": "Protagonist involved in rescue activity."
+        },
+        {
+          "entity_id": "supp_01",
+          "name": "Observer near tunnel",
+          "type": "supporting_character",
+          "description": "A person observing the main character near the mining tunnel.",
+          "visual_features": [
+            "holding a tool",
+            "wearing similar miner's attire"
+          ],
+          "expected_target_role": "Supporting role offering non-verbal reactions."
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Mining tunnel",
+          "type": "scene_landmark",
+          "description": "The mining tunnel entrance.",
+          "visual_features": [
+            "rugged rock face",
+            "mining shaft entrance visible"
+          ],
+          "expected_target_role": "Set the scene and provide narrative continuity."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA man rushes into the mining tunnel while another holds a tool and observes him near a pile of debris.\n\nTarget panel description:\nThe man lifts another person and carries them out of the tunnel while another figure watches in the distance.\n\nPreserve the following recurring entities from the previous panel:\n1. Man rushing into the tunnel: A man seen engaging in actions in both panels.. Visual features: male; short hair; wearing tunic and boots. Expected role in next panel: Protagonist involved in rescue activity.\n2. Observer near tunnel: A person observing the main character near the mining tunnel.. Visual features: holding a tool; wearing similar miner's attire. Expected role in next panel: Supporting role offering non-verbal reactions.\n3. Mining tunnel: The mining tunnel entrance.. Visual features: rugged rock face; mining shaft entrance visible. Expected role in next panel: Set the scene and provide narrative continuity.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The man lifts another person and carries them out of the tunnel while another figure watches in the distance. Keep these shared entities recognizable: Man rushing into the tunnel, Observer near tunnel, Mining tunnel. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_002/006_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001749",
+      "clip_id": "007_clip",
+      "original_clip_id": "group_002__007_clip",
+      "source_image": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_002/007_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_002/007_clip/panel_002.png",
+      "source_caption_en": "Two characters are digging inside a cave, one lifting a pickaxe and the other watching.",
+      "target_caption_en": "An additional man enters the scene through a passage while the other two characters take a break near a circular opening inside the cave.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Character with the pickaxe",
+          "type": "main_character",
+          "description": "A prominent individual using a pickaxe for digging activity",
+          "visual_features": [
+            "wearing long top and trousers",
+            "holding a pickaxe in action in Panel 1",
+            "seated in relaxation in Panel 2"
+          ],
+          "expected_target_role": "maintain continuity as a key figure"
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Cave circular opening",
+          "type": "scene_landmark",
+          "description": "A notable circular feature of the cave visible in both panels.",
+          "visual_features": [
+            "circular",
+            "inner rocky boundary",
+            "visible debris below"
+          ],
+          "expected_target_role": "enhance consistency as a scene landmark"
+        }
+      ],
+      "entity_status": "usable_low_entity_count",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nTwo characters are digging inside a cave, one lifting a pickaxe and the other watching.\n\nTarget panel description:\nAn additional man enters the scene through a passage while the other two characters take a break near a circular opening inside the cave.\n\nPreserve the following recurring entities from the previous panel:\n1. Character with the pickaxe: A prominent individual using a pickaxe for digging activity. Visual features: wearing long top and trousers; holding a pickaxe in action in Panel 1; seated in relaxation in Panel 2. Expected role in next panel: maintain continuity as a key figure\n2. Cave circular opening: A notable circular feature of the cave visible in both panels.. Visual features: circular; inner rocky boundary; visible debris below. Expected role in next panel: enhance consistency as a scene landmark\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: An additional man enters the scene through a passage while the other two characters take a break near a circular opening inside the cave. Keep these shared entities recognizable: Character with the pickaxe, Cave circular opening. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_002/007_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": "Included entity metadata with status=usable_low_entity_count: Both panels illustrate the same cave setting, with continuity in details across several entities."
+    },
+    {
+      "sample_id": "sample_001750",
+      "clip_id": "008_clip",
+      "original_clip_id": "group_002__008_clip",
+      "source_image": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_002/008_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_002/008_clip/panel_002.png",
+      "source_caption_en": "A group of people walks through a forested path led by a man carrying a lantern.",
+      "target_caption_en": "The group gathers around a reflective mirror or surface embedded in the cave wall.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "lantern holder",
+          "type": "main_character",
+          "description": "A man leading the group and holding a lantern.",
+          "visual_features": [
+            "bearded man",
+            "lantern holder"
+          ],
+          "expected_target_role": "main subject involved in the transition."
+        },
+        {
+          "entity_id": "grp_01",
+          "name": "group of followers",
+          "type": "crowd",
+          "description": "A group of people walking together.",
+          "visual_features": [
+            "group",
+            "persons together"
+          ],
+          "expected_target_role": "contextual crowd providing scale and progression."
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "forested path",
+          "type": "background_entity",
+          "description": "A forest-like natural setting where the characters traverse.",
+          "visual_features": [
+            "tree-lined path",
+            "natural environment"
+          ],
+          "expected_target_role": "adds continuity to the environment backdrop."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA group of people walks through a forested path led by a man carrying a lantern.\n\nTarget panel description:\nThe group gathers around a reflective mirror or surface embedded in the cave wall.\n\nPreserve the following recurring entities from the previous panel:\n1. lantern holder: A man leading the group and holding a lantern.. Visual features: bearded man; lantern holder. Expected role in next panel: main subject involved in the transition.\n2. group of followers: A group of people walking together.. Visual features: group; persons together. Expected role in next panel: contextual crowd providing scale and progression.\n3. forested path: A forest-like natural setting where the characters traverse.. Visual features: tree-lined path; natural environment. Expected role in next panel: adds continuity to the environment backdrop.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The group gathers around a reflective mirror or surface embedded in the cave wall. Keep these shared entities recognizable: lantern holder, group of followers, forested path. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_002/008_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001751",
+      "clip_id": "009_clip",
+      "original_clip_id": "group_002__009_clip",
+      "source_image": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_002/009_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_002/009_clip/panel_002.png",
+      "source_caption_en": "A group of people is led into a cave by a man holding two lanterns, with the cave's dark walls surrounding them.",
+      "target_caption_en": "The group stops in front of an area with mirrors in the cave as the man expresses concern while the others discuss what to do next.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "The leading man with lanterns",
+          "type": "main_character",
+          "description": "A man acting as a guide, holding two lanterns and leading the group through the cave",
+          "visual_features": [
+            "Lantern in left hand",
+            "Lantern in upraised right hand",
+            "Hat and distinct clothing featuring a vest and pants",
+            "Leading gesture"
+          ],
+          "expected_target_role": "Guide the others through the mysterious cave environment"
+        },
+        {
+          "entity_id": "supp_01",
+          "name": "Pair of leading women",
+          "type": "supporting_character",
+          "description": "A pair of prominent female characters following the leading man",
+          "visual_features": [
+            "Two women in flowing dresses",
+            "Distinct hairstyles and ornaments",
+            "They are located near the front of the group"
+          ],
+          "expected_target_role": "Participating in decision-making and conversing between themselves regarding the cave exploration"
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Cave walls and tunnels",
+          "type": "scene_landmark",
+          "description": "The rocky and tunnel-like structure of the cave encompassing the action",
+          "visual_features": [
+            "The surrounding rocky surfaces of the cave",
+            "Dim ambient environment with the illumination provided by held lanterns",
+            "Visible tunnel-like structural details"
+          ],
+          "expected_target_role": "Provide the scene's setting and environmental background"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA group of people is led into a cave by a man holding two lanterns, with the cave's dark walls surrounding them.\n\nTarget panel description:\nThe group stops in front of an area with mirrors in the cave as the man expresses concern while the others discuss what to do next.\n\nPreserve the following recurring entities from the previous panel:\n1. The leading man with lanterns: A man acting as a guide, holding two lanterns and leading the group through the cave. Visual features: Lantern in left hand; Lantern in upraised right hand; Hat and distinct clothing featuring a vest and pants; Leading gesture. Expected role in next panel: Guide the others through the mysterious cave environment\n2. Pair of leading women: A pair of prominent female characters following the leading man. Visual features: Two women in flowing dresses; Distinct hairstyles and ornaments; They are located near the front of the group. Expected role in next panel: Participating in decision-making and conversing between themselves regarding the cave exploration\n3. Cave walls and tunnels: The rocky and tunnel-like structure of the cave encompassing the action. Visual features: The surrounding rocky surfaces of the cave; Dim ambient environment with the illumination provided by held lanterns; Visible tunnel-like structural details. Expected role in next panel: Provide the scene's setting and environmental background\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The group stops in front of an area with mirrors in the cave as the man expresses concern while the others discuss what to do next. Keep these shared entities recognizable: The leading man with lanterns, Pair of leading women, Cave walls and tunnels. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_002/009_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001752",
+      "clip_id": "010_clip",
+      "original_clip_id": "group_002__010_clip",
+      "source_image": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_002/010_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_002/010_clip/panel_002.png",
+      "source_caption_en": "Two women assist a sick man lying on a bed while others observe in the room.",
+      "target_caption_en": "One of the women uses a glowing object to heal the sick man on the bed as the group watches closely.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Assisting Woman",
+          "type": "main_character",
+          "description": "A woman assisting the sick man, seen holding a glowing object in Panel 2",
+          "visual_features": [
+            "Head covering",
+            "Long tunic"
+          ],
+          "expected_target_role": "Healer"
+        },
+        {
+          "entity_id": "char_02",
+          "name": "Sick Man",
+          "type": "main_character",
+          "description": "The sick man lying on the bed receiving attention",
+          "visual_features": [
+            "Lying pose",
+            "Bed as background"
+          ],
+          "expected_target_role": "Patient"
+        },
+        {
+          "entity_id": "supp_01",
+          "name": "Onlooker Woman",
+          "type": "supporting_character",
+          "description": "An observer standing near the bed watching the situation unfold",
+          "visual_features": [
+            "Headscarf",
+            "Standing posture"
+          ],
+          "expected_target_role": "Observer"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nTwo women assist a sick man lying on a bed while others observe in the room.\n\nTarget panel description:\nOne of the women uses a glowing object to heal the sick man on the bed as the group watches closely.\n\nPreserve the following recurring entities from the previous panel:\n1. Assisting Woman: A woman assisting the sick man, seen holding a glowing object in Panel 2. Visual features: Head covering; Long tunic. Expected role in next panel: Healer\n2. Sick Man: The sick man lying on the bed receiving attention. Visual features: Lying pose; Bed as background. Expected role in next panel: Patient\n3. Onlooker Woman: An observer standing near the bed watching the situation unfold. Visual features: Headscarf; Standing posture. Expected role in next panel: Observer\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: One of the women uses a glowing object to heal the sick man on the bed as the group watches closely. Keep these shared entities recognizable: Assisting Woman, Sick Man, Onlooker Woman. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_002/010_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    }
+  ]
+}

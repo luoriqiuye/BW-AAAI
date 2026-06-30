@@ -1,0 +1,105 @@
+{
+  "book_name": "014_shan_dong_min_bing_ge_ming_dou_zheng_gu_shi",
+  "group_id": "group_006",
+  "source_group_dir": "split_clip_data/014_shan_dong_min_bing_ge_ming_dou_zheng_gu_shi/_vlm_refined_strict_clips/group_006",
+  "group_metadata_path": "metadata/groups/014_shan_dong_min_bing_ge_ming_dou_zheng_gu_shi/group_006.json",
+  "num_clips": 2,
+  "clips": [
+    {
+      "sample_id": "sample_001230",
+      "clip_id": "clip_001",
+      "original_clip_id": "group_006__clip_001",
+      "source_image": "split_clip_data/014_shan_dong_min_bing_ge_ming_dou_zheng_gu_shi/_vlm_refined_strict_clips/group_006/clip_001/panel_001.png",
+      "target_reference_image": "split_clip_data/014_shan_dong_min_bing_ge_ming_dou_zheng_gu_shi/_vlm_refined_strict_clips/group_006/clip_001/panel_002.png",
+      "source_caption_en": "Several individuals converse amidst a lively marketplace while one man carries a broomstick at his side.",
+      "target_caption_en": "A group of soldiers inspects a cart filled with baskets of produce as other people observe.",
+      "persistent_entities": [
+        {
+          "entity_id": "bg_01",
+          "name": "market_stalls",
+          "type": "background_entity",
+          "description": "Various market stalls visible with roofed coverings and people accessing goods.",
+          "visual_features": [
+            "roofed structures",
+            "stalls",
+            "busy area"
+          ],
+          "expected_target_role": "background"
+        },
+        {
+          "entity_id": "char_01",
+          "name": "man_with_broom",
+          "type": "main_character",
+          "description": "A man holding a broomstick in a busy marketplace observed by others.",
+          "visual_features": [
+            "wearing traditional clothing",
+            "carrying broomstick"
+          ],
+          "expected_target_role": "main_character"
+        },
+        {
+          "entity_id": "obj_01",
+          "name": "produce_cart",
+          "type": "prop",
+          "description": "A wooden cart filled with baskets of produce is noticed during an inspection.",
+          "visual_features": [
+            "cart",
+            "filled with baskets",
+            "vegetables"
+          ],
+          "expected_target_role": "foreground"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nSeveral individuals converse amidst a lively marketplace while one man carries a broomstick at his side.\n\nTarget panel description:\nA group of soldiers inspects a cart filled with baskets of produce as other people observe.\n\nPreserve the following recurring entities from the previous panel:\n1. market_stalls: Various market stalls visible with roofed coverings and people accessing goods.. Visual features: roofed structures; stalls; busy area. Expected role in next panel: background\n2. man_with_broom: A man holding a broomstick in a busy marketplace observed by others.. Visual features: wearing traditional clothing; carrying broomstick. Expected role in next panel: main_character\n3. produce_cart: A wooden cart filled with baskets of produce is noticed during an inspection.. Visual features: cart; filled with baskets; vegetables. Expected role in next panel: foreground\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: A group of soldiers inspects a cart filled with baskets of produce as other people observe. Keep these shared entities recognizable: market_stalls, man_with_broom, produce_cart. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/014_shan_dong_min_bing_ge_ming_dou_zheng_gu_shi/_vlm_refined_strict_clips/group_006/clip_001/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001231",
+      "clip_id": "clip_002",
+      "original_clip_id": "group_006__clip_002",
+      "source_image": "split_clip_data/014_shan_dong_min_bing_ge_ming_dou_zheng_gu_shi/_vlm_refined_strict_clips/group_006/clip_002/panel_001.png",
+      "target_reference_image": "split_clip_data/014_shan_dong_min_bing_ge_ming_dou_zheng_gu_shi/_vlm_refined_strict_clips/group_006/clip_002/panel_002.png",
+      "source_caption_en": "Two men, holding revolvers, burst into a room through the front door.",
+      "target_caption_en": "The woman looks concernedly toward the approaching armed man.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Man with a revolver",
+          "type": "main_character",
+          "description": "One of the armed men entering the room, visible in both panels.",
+          "visual_features": [
+            "holding a revolver",
+            "short hair",
+            "wearing traditional attire"
+          ],
+          "expected_target_role": "Approaching armed individual"
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Brick wall",
+          "type": "background_entity",
+          "description": "Brick wall construction in the environment.",
+          "visual_features": [
+            "brick wall texture",
+            "vertical structure"
+          ],
+          "expected_target_role": "Background wall in the room."
+        }
+      ],
+      "entity_status": "usable_low_entity_count",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nTwo men, holding revolvers, burst into a room through the front door.\n\nTarget panel description:\nThe woman looks concernedly toward the approaching armed man.\n\nPreserve the following recurring entities from the previous panel:\n1. Man with a revolver: One of the armed men entering the room, visible in both panels.. Visual features: holding a revolver; short hair; wearing traditional attire. Expected role in next panel: Approaching armed individual\n2. Brick wall: Brick wall construction in the environment.. Visual features: brick wall texture; vertical structure. Expected role in next panel: Background wall in the room.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The woman looks concernedly toward the approaching armed man. Keep these shared entities recognizable: Man with a revolver, Brick wall. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/014_shan_dong_min_bing_ge_ming_dou_zheng_gu_shi/_vlm_refined_strict_clips/group_006/clip_002/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": "Included entity metadata with status=usable_low_entity_count: Identified shared persistent entities visible in both panels for consistency evaluation."
+    }
+  ]
+}

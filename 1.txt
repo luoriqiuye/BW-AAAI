@@ -1,0 +1,657 @@
+You are a Python engineer building a lightweight image generation pipeline for a black-and-white comic entity-consistency experiment.
+
+I already have two metadata files:
+
+1. metadata/input_pairs.jsonl
+2. metadata/entity_metadata.jsonl
+
+Now I need a script to merge these two files, build generation prompts, save prompts according to the original book/group/clip hierarchy, and generate a new panel_002 image for each sample.
+
+Do not do evaluation in this script.
+Do not extract entities in this script.
+Do not call any VLM in this script.
+Only merge metadata, build prompts, save prompts, and generate images.
+
+========================
+Experiment Goal
+========================
+
+The experiment task is:
+
+Given:
+1. source panel image = panel_001.png
+2. source panel English caption
+3. target panel English caption
+4. persistent entities extracted from panel_001
+
+Generate:
+5. a new target panel image = generated panel_002
+
+The generated image should:
+1. follow the target caption;
+2. preserve the recurring entities from panel_001;
+3. keep the black-and-white Chinese lianhuanhua comic style;
+4. show event progression;
+5. not simply copy the source panel.
+
+========================
+Input File 1: input_pairs.jsonl
+========================
+
+Each line has this format:
+
+{
+  "sample_id": "sample_000001",
+  "book_name": "003_shang_hai_tan_gu_shi",
+  "clip_id": "group_001_clip_001",
+  "source_panel": {
+    "panel_id": "panel_001",
+    "image_path": "selected_clips/003_shang_hai_tan_gu_shi/group_001_clip_001/panel_001.png",
+    "caption_en": "A man sits at a desk while another man stands beside him in an office."
+  },
+  "target_panel": {
+    "panel_id": "panel_002",
+    "reference_image_path": "selected_clips/003_shang_hai_tan_gu_shi/group_001_clip_001/panel_002.png",
+    "caption_en": "The standing man moves closer to the desk as the seated man continues the conversation."
+  },
+  "status": "ready",
+  "notes": ""
+}
+
+========================
+Input File 2: entity_metadata.jsonl
+========================
+
+Each line has this format:
+
+{
+  "sample_id": "sample_000001",
+  "book_name": "003_shang_hai_tan_gu_shi",
+  "clip_id": "group_001_clip_001",
+  "source_image": "selected_clips/003_shang_hai_tan_gu_shi/group_001_clip_001/panel_001.png",
+  "source_caption_en": "A man sits at a desk while another man stands beside him in an office.",
+  "target_caption_en": "The standing man moves closer to the desk as the seated man continues the conversation.",
+  "persistent_entities": [
+    {
+      "entity_id": "char_01",
+      "name": "seated man",
+      "type": "main_character",
+      "description": "A man seated at the desk in formal clothing.",
+      "visual_features": [
+        "seated posture",
+        "formal clothing",
+        "near the desk"
+      ],
+      "expected_target_role": "He should remain one of the main characters in the next panel."
+    }
+  ],
+  "status": "ready",
+  "notes": ""
+}
+
+========================
+Project Structure
+========================
+
+Please create a complete lightweight project:
+
+comic_generation_pipeline/
+  build_generation_ready.py
+  generate_images.py
+  README.md
+  requirements.txt
+
+The project should do two things:
+
+Stage 1:
+Merge input_pairs.jsonl and entity_metadata.jsonl by sample_id, build generation prompts, and output:
+
+metadata/generation_ready.jsonl
+metadata/generation_ready.csv
+
+Also save each prompt according to the hierarchy:
+
+metadata/generation_prompts/{book_name}/{group_id}/{clip_id}/prompt.txt
+metadata/generation_prompts/{book_name}/{group_id}/{clip_id}/generation_ready.json
+
+Stage 2:
+Read generation_ready.jsonl, call a text-to-image model, and generate new panel_002 images.
+
+Output generated images according to the hierarchy:
+
+outputs/generated_images/{model_name_safe}/{book_name}/{group_id}/{clip_id}/generated_panel_002_seed{seed}.png
+
+Also output unified records:
+
+outputs/generation_records.jsonl
+outputs/generation_records.csv
+
+========================
+Important Hierarchy Rule
+========================
+
+The output should follow this structure:
+
+book_name -> group_id -> clip_id
+
+Example:
+
+metadata/generation_prompts/
+  003_shang_hai_tan_gu_shi/
+    group_001/
+      clip_001/
+        prompt.txt
+        generation_ready.json
+
+outputs/generated_images/
+  black-forest-labs_FLUX.1-schnell/
+    003_shang_hai_tan_gu_shi/
+      group_001/
+        clip_001/
+          generated_panel_002_seed42.png
+
+========================
+Parsing group_id and clip_id
+========================
+
+Some input clip_id values may look like:
+
+"group_001_clip_001"
+
+Please parse this into:
+
+group_id = "group_001"
+clip_id = "clip_001"
+
+If clip_id is already just "clip_001", then:
+group_id = "group_001"
+clip_id = "clip_001"
+
+If group_id cannot be parsed from the original clip_id or source path, use:
+
+group_id = "group_001"
+
+The output generation_ready.jsonl should contain both:
+- original_clip_id
+- group_id
+- clip_id
+
+Example:
+
+{
+  "sample_id": "sample_000001",
+  "book_name": "003_shang_hai_tan_gu_shi",
+  "original_clip_id": "group_001_clip_001",
+  "group_id": "group_001",
+  "clip_id": "clip_001"
+}
+
+========================
+Stage 1: build_generation_ready.py
+========================
+
+This script should:
+
+1. Read metadata/input_pairs.jsonl.
+2. Read metadata/entity_metadata.jsonl.
+3. Merge by sample_id.
+4. Keep only samples where both input pair status and entity status are ready.
+5. Parse group_id and clean clip_id.
+6. Build one generation prompt for each sample.
+7. Output metadata/generation_ready.jsonl.
+8. Output metadata/generation_ready.csv.
+9. Save each prompt as:
+   metadata/generation_prompts/{book_name}/{group_id}/{clip_id}/prompt.txt
+10. Save each full sample metadata as:
+   metadata/generation_prompts/{book_name}/{group_id}/{clip_id}/generation_ready.json
+
+Command example:
+
+python build_generation_ready.py \
+  --input_pairs metadata/input_pairs.jsonl \
+  --entity_metadata metadata/entity_metadata.jsonl \
+  --output_jsonl metadata/generation_ready.jsonl \
+  --output_csv metadata/generation_ready.csv \
+  --prompt_dir metadata/generation_prompts \
+  --overwrite
+
+========================
+generation_ready.jsonl Format
+========================
+
+Each line should be:
+
+{
+  "sample_id": "sample_000001",
+  "book_name": "003_shang_hai_tan_gu_shi",
+  "original_clip_id": "group_001_clip_001",
+  "group_id": "group_001",
+  "clip_id": "clip_001",
+  "source_image": "selected_clips/003_shang_hai_tan_gu_shi/group_001_clip_001/panel_001.png",
+  "target_reference_image": "selected_clips/003_shang_hai_tan_gu_shi/group_001_clip_001/panel_002.png",
+  "source_caption_en": "A man sits at a desk while another man stands beside him in an office.",
+  "target_caption_en": "The standing man moves closer to the desk as the seated man continues the conversation.",
+  "persistent_entities": [
+    {
+      "entity_id": "char_01",
+      "name": "seated man",
+      "type": "main_character",
+      "description": "A man seated at the desk in formal clothing.",
+      "visual_features": [
+        "seated posture",
+        "formal clothing",
+        "near the desk"
+      ],
+      "expected_target_role": "He should remain one of the main characters in the next panel."
+    }
+  ],
+  "generation_prompt": "...",
+  "prompt_path": "metadata/generation_prompts/003_shang_hai_tan_gu_shi/group_001/clip_001/prompt.txt",
+  "sample_metadata_path": "metadata/generation_prompts/003_shang_hai_tan_gu_shi/group_001/clip_001/generation_ready.json",
+  "status": "ready",
+  "notes": ""
+}
+
+========================
+generation_ready.csv Columns
+========================
+
+Use UTF-8-SIG encoding.
+
+Columns:
+
+sample_id
+book_name
+original_clip_id
+group_id
+clip_id
+source_image
+target_reference_image
+source_caption_en
+target_caption_en
+num_entities
+generation_prompt
+prompt_path
+sample_metadata_path
+status
+notes
+
+========================
+Generation Prompt Template
+========================
+
+Build an English generation prompt using this structure:
+
+Create the next panel of a black-and-white Chinese lianhuanhua comic.
+
+Style requirements:
+Traditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.
+
+Previous panel description:
+{source_caption_en}
+
+Target panel description:
+{target_caption_en}
+
+Preserve the following recurring entities from the previous panel:
+1. {entity_name}: {description}. Visual features: {visual_features}. Expected role in next panel: {expected_target_role}
+2. ...
+
+The new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.
+Do not simply copy the previous panel. Show clear event progression.
+
+Important:
+- Do not include speech bubbles.
+- Do not include printed captions.
+- Do not include page borders.
+- Use a clean black-and-white comic panel style.
+- Keep the composition readable.
+
+========================
+Prompt Saving Requirements
+========================
+
+For each sample, save:
+
+1. prompt.txt
+Only the final generation prompt.
+
+2. generation_ready.json
+Full metadata for that sample, including:
+sample_id
+book_name
+original_clip_id
+group_id
+clip_id
+source_image
+target_reference_image
+source_caption_en
+target_caption_en
+persistent_entities
+generation_prompt
+prompt_path
+status
+notes
+
+The folder path should be:
+
+metadata/generation_prompts/{book_name}/{group_id}/{clip_id}/
+
+Sanitize book_name, group_id, and clip_id for folder names:
+1. Replace path separators with underscores.
+2. Remove or replace characters that are unsafe on Windows.
+3. Keep the names readable.
+
+========================
+Stage 2: generate_images.py
+========================
+
+This script should:
+
+1. Read metadata/generation_ready.jsonl.
+2. Generate one image per sample using generation_prompt.
+3. Save generated images under:
+
+outputs/generated_images/{model_name_safe}/{book_name}/{group_id}/{clip_id}/generated_panel_002_seed{seed}.png
+
+4. Output:
+
+outputs/generation_records.jsonl
+outputs/generation_records.csv
+
+Command example:
+
+python generate_images.py \
+  --input_jsonl metadata/generation_ready.jsonl \
+  --output_dir outputs \
+  --model_type diffusers \
+  --model_name black-forest-labs/FLUX.1-schnell \
+  --seed 42 \
+  --num_inference_steps 4 \
+  --height 768 \
+  --width 768 \
+  --device cuda \
+  --dtype bf16 \
+  --limit 20 \
+  --overwrite
+
+Also support prompts-only mode:
+
+python generate_images.py \
+  --input_jsonl metadata/generation_ready.jsonl \
+  --output_dir outputs \
+  --prompts_only \
+  --limit 20 \
+  --overwrite
+
+========================
+Generated Image Path Rule
+========================
+
+Generated images must be saved as:
+
+outputs/generated_images/{model_name_safe}/{book_name}/{group_id}/{clip_id}/generated_panel_002_seed{seed}.png
+
+Example:
+
+outputs/generated_images/black-forest-labs_FLUX.1-schnell/003_shang_hai_tan_gu_shi/group_001/clip_001/generated_panel_002_seed42.png
+
+========================
+Generation Record Format
+========================
+
+Each record in outputs/generation_records.jsonl should be:
+
+{
+  "sample_id": "sample_000001",
+  "book_name": "003_shang_hai_tan_gu_shi",
+  "original_clip_id": "group_001_clip_001",
+  "group_id": "group_001",
+  "clip_id": "clip_001",
+  "source_image": "selected_clips/003_shang_hai_tan_gu_shi/group_001_clip_001/panel_001.png",
+  "target_reference_image": "selected_clips/003_shang_hai_tan_gu_shi/group_001_clip_001/panel_002.png",
+  "generated_image": "outputs/generated_images/black-forest-labs_FLUX.1-schnell/003_shang_hai_tan_gu_shi/group_001/clip_001/generated_panel_002_seed42.png",
+  "prompt_path": "metadata/generation_prompts/003_shang_hai_tan_gu_shi/group_001/clip_001/prompt.txt",
+  "source_caption_en": "...",
+  "target_caption_en": "...",
+  "generation_prompt": "...",
+  "persistent_entities": [...],
+  "generation_model": "black-forest-labs/FLUX.1-schnell",
+  "model_type": "diffusers",
+  "seed": 42,
+  "height": 768,
+  "width": 768,
+  "num_inference_steps": 4,
+  "guidance_scale": 0.0,
+  "status": "success",
+  "error": ""
+}
+
+CSV columns:
+
+sample_id
+book_name
+original_clip_id
+group_id
+clip_id
+source_image
+target_reference_image
+generated_image
+prompt_path
+source_caption_en
+target_caption_en
+generation_prompt
+generation_model
+model_type
+seed
+height
+width
+num_inference_steps
+guidance_scale
+status
+error
+
+Use UTF-8-SIG encoding for CSV.
+
+========================
+Model Requirements
+========================
+
+Use Hugging Face Diffusers.
+
+Default model:
+black-forest-labs/FLUX.1-schnell
+
+The code should support:
+
+1. FLUX.1-schnell using FluxPipeline.
+2. FLUX.1-dev if the user provides access.
+3. SDXL models using StableDiffusionXLPipeline if model_type is "sdxl".
+
+CLI arguments:
+
+--model_type diffusers | sdxl
+--model_name black-forest-labs/FLUX.1-schnell
+--device cuda | cpu
+--dtype bf16 | fp16 | fp32
+--seed 42
+--num_inference_steps 4
+--guidance_scale 0.0
+--height 768
+--width 768
+--limit 20
+--overwrite
+--resume
+--prompts_only
+
+Important:
+1. If --prompts_only is set, do not load any model.
+2. If CUDA is unavailable and device=cuda, print a clear error.
+3. If model loading fails, print a clear error.
+4. If image generation fails for one sample, write a failed generation record and continue.
+5. Support resume: skip samples whose generated image already exists.
+6. Save one generated image per sample for now.
+7. Keep the code simple and easy to modify.
+
+========================
+prompts-only Mode
+========================
+
+When --prompts_only is enabled:
+
+1. Do not load any image generation model.
+2. Do not generate images.
+3. Still write outputs/generation_records.jsonl and outputs/generation_records.csv.
+4. generated_image should be the expected future path.
+5. status should be "prompt_only".
+6. error should be "".
+
+This mode is used to verify paths and prompts before actual generation.
+
+========================
+Path and Output Rules
+========================
+
+1. Use pathlib.Path.
+2. Support Unicode paths.
+3. Save paths as relative paths when possible.
+4. Automatically create output directories.
+5. If output files already exist and neither --overwrite nor --resume is set, raise an error.
+6. Use safe model names for folder names.
+
+Example safe model name:
+black-forest-labs/FLUX.1-schnell -> black-forest-labs_FLUX.1-schnell
+
+7. Sanitize book_name, group_id, and clip_id when using them as folder names.
+8. Keep readable folder names whenever possible.
+
+========================
+requirements.txt
+========================
+
+requirements.txt should include:
+
+torch
+diffusers
+transformers
+accelerate
+safetensors
+Pillow
+pandas
+tqdm
+
+========================
+README Requirements
+========================
+
+README.md should explain:
+
+1. What this project does.
+2. Required input files.
+3. How to build generation_ready.jsonl.
+4. How prompts are saved by book_name/group_id/clip_id.
+5. How to run prompts-only mode.
+6. How to generate images with FLUX.
+7. How to generate images with SDXL.
+8. Output file meanings.
+9. How generation_records.jsonl will be used later for VLM evaluation.
+10. Notes:
+   - This stage does not evaluate images.
+   - This stage does not extract entities.
+   - This stage does not call VLM.
+   - This stage only builds prompts and generates images.
+   - The target_reference_image is not used for generation. It is kept for later comparison and manual inspection.
+
+========================
+README Example Commands
+========================
+
+Include these commands in README.
+
+Build generation-ready metadata:
+
+python build_generation_ready.py \
+  --input_pairs metadata/input_pairs.jsonl \
+  --entity_metadata metadata/entity_metadata.jsonl \
+  --output_jsonl metadata/generation_ready.jsonl \
+  --output_csv metadata/generation_ready.csv \
+  --prompt_dir metadata/generation_prompts \
+  --overwrite
+
+Prompts-only check:
+
+python generate_images.py \
+  --input_jsonl metadata/generation_ready.jsonl \
+  --output_dir outputs \
+  --prompts_only \
+  --limit 20 \
+  --overwrite
+
+Generate with FLUX.1-schnell:
+
+python generate_images.py \
+  --input_jsonl metadata/generation_ready.jsonl \
+  --output_dir outputs \
+  --model_type diffusers \
+  --model_name black-forest-labs/FLUX.1-schnell \
+  --seed 42 \
+  --num_inference_steps 4 \
+  --height 768 \
+  --width 768 \
+  --device cuda \
+  --dtype bf16 \
+  --limit 20 \
+  --overwrite
+
+Generate with SDXL:
+
+python generate_images.py \
+  --input_jsonl metadata/generation_ready.jsonl \
+  --output_dir outputs \
+  --model_type sdxl \
+  --model_name stabilityai/stable-diffusion-xl-base-1.0 \
+  --seed 42 \
+  --num_inference_steps 30 \
+  --guidance_scale 7.5 \
+  --height 1024 \
+  --width 1024 \
+  --device cuda \
+  --dtype fp16 \
+  --limit 20 \
+  --overwrite
+
+========================
+Code Quality Requirements
+========================
+
+1. Python >= 3.10.
+2. Use type hints.
+3. Use argparse.
+4. Use pathlib.Path.
+5. Use tqdm for progress display.
+6. Use pandas for CSV output.
+7. Use JSONL for machine-readable records.
+8. Keep the code lightweight.
+9. Do not implement evaluation.
+10. Do not call VLM.
+11. Do not modify input_pairs.jsonl or entity_metadata.jsonl.
+12. The code should be complete and runnable.
+13. Handle missing files gracefully.
+14. Raise clear errors for bad inputs.
+15. Ensure Windows and Linux compatibility.
+
+========================
+Final Delivery
+========================
+
+Please output the complete code for:
+
+1. build_generation_ready.py
+2. generate_images.py
+3. README.md
+4. requirements.txt
+
+Do not only explain.
+Do not add unnecessary complex features.
+The current goal is only:
+merge metadata, build prompts, save prompts in book/group/clip structure, and generate new panel_002 images in the same hierarchy.

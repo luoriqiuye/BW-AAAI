@@ -1,0 +1,62 @@
+{
+  "book_name": "009_gu_dian_hua_ku",
+  "group_id": "group_002",
+  "source_group_dir": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_002",
+  "group_metadata_path": "metadata/groups/009_gu_dian_hua_ku/group_002.json",
+  "num_clips": 1,
+  "clips": [
+    {
+      "sample_id": "sample_000593",
+      "clip_id": "clip_001",
+      "original_clip_id": "group_002__clip_001",
+      "source_image": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_002/clip_001/panel_001.png",
+      "target_reference_image": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_002/clip_001/panel_002.png",
+      "source_caption_en": "A group of young individuals stand together in a clearing, gesturing outward with enthusiasm amid a backdrop of distant hills and trees.",
+      "target_caption_en": "The group moves closer together, with some members gesturing forward while others observe the surroundings in the forested landscape.",
+      "persistent_entities": [
+        {
+          "entity_id": "grp_01",
+          "name": "Group of young individuals",
+          "type": "crowd",
+          "description": "A group of young individuals standing and interacting in a natural outdoors setting.",
+          "visual_features": [
+            "group of individuals",
+            "gestures and movement",
+            "traditional attire"
+          ],
+          "expected_target_role": "Demonstrating interaction and communication."
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Distant hills",
+          "type": "background_entity",
+          "description": "Stylized distant hills forming the background scenery.",
+          "visual_features": [
+            "distant hills",
+            "linework"
+          ],
+          "expected_target_role": "Providing background scenery."
+        },
+        {
+          "entity_id": "bg_02",
+          "name": "Foreground tree",
+          "type": "scene_landmark",
+          "description": "Distinctive tree framing the foreground and extending into the scene.",
+          "visual_features": [
+            "tree",
+            "branching structure"
+          ],
+          "expected_target_role": "Framing the setting."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA group of young individuals stand together in a clearing, gesturing outward with enthusiasm amid a backdrop of distant hills and trees.\n\nTarget panel description:\nThe group moves closer together, with some members gesturing forward while others observe the surroundings in the forested landscape.\n\nPreserve the following recurring entities from the previous panel:\n1. Group of young individuals: A group of young individuals standing and interacting in a natural outdoors setting.. Visual features: group of individuals; gestures and movement; traditional attire. Expected role in next panel: Demonstrating interaction and communication.\n2. Distant hills: Stylized distant hills forming the background scenery.. Visual features: distant hills; linework. Expected role in next panel: Providing background scenery.\n3. Foreground tree: Distinctive tree framing the foreground and extending into the scene.. Visual features: tree; branching structure. Expected role in next panel: Framing the setting.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The group moves closer together, with some members gesturing forward while others observe the surroundings in the forested landscape. Keep these shared entities recognizable: Group of young individuals, Distant hills, Foreground tree. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_002/clip_001/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    }
+  ]
+}

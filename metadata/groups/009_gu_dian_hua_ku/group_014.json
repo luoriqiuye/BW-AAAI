@@ -1,0 +1,174 @@
+{
+  "book_name": "009_gu_dian_hua_ku",
+  "group_id": "group_014",
+  "source_group_dir": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_014",
+  "group_metadata_path": "metadata/groups/009_gu_dian_hua_ku/group_014.json",
+  "num_clips": 3,
+  "clips": [
+    {
+      "sample_id": "sample_000731",
+      "clip_id": "clip_001",
+      "original_clip_id": "group_014__clip_001",
+      "source_image": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_014/clip_001/panel_001.png",
+      "target_reference_image": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_014/clip_001/panel_002.png",
+      "source_caption_en": "A woman sits among sheep near a tree with a basket placed beside her.",
+      "target_caption_en": "The woman is startled as a wolf leaps towards the sheep from behind her.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Woman",
+          "type": "main_character",
+          "description": "A woman seated near sheep, depicted in traditional attire with a calm disposition.",
+          "visual_features": [
+            "human figure",
+            "sitting posture",
+            "traditional clothing",
+            "hair styled"
+          ],
+          "expected_target_role": "The primary focus of the panels."
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Tree",
+          "type": "scene_landmark",
+          "description": "A tree providing shade and structural balance to the scene.",
+          "visual_features": [
+            "tree trunk",
+            "branches extending",
+            "pine-like foliage"
+          ],
+          "expected_target_role": "Permanent scenery present in both panels."
+        },
+        {
+          "entity_id": "obj_01",
+          "name": "Basket",
+          "type": "prop",
+          "description": "A basket positioned beside the main character, possibly holding provisions.",
+          "visual_features": [
+            "woven basket structure",
+            "placed near the woman",
+            "contains material inside"
+          ],
+          "expected_target_role": "One of the maintained props connecting the panels."
+        },
+        {
+          "entity_id": "animal_01",
+          "name": "Sheep group",
+          "type": "animal",
+          "description": "A group of sheep surrounding the woman.",
+          "visual_features": [
+            "sheep-like form",
+            "docile nature",
+            "distinct positions"
+          ],
+          "expected_target_role": "Represent farm animals steadily implied as content malgré interruption."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA woman sits among sheep near a tree with a basket placed beside her.\n\nTarget panel description:\nThe woman is startled as a wolf leaps towards the sheep from behind her.\n\nPreserve the following recurring entities from the previous panel:\n1. Woman: A woman seated near sheep, depicted in traditional attire with a calm disposition.. Visual features: human figure; sitting posture; traditional clothing; hair styled. Expected role in next panel: The primary focus of the panels.\n2. Tree: A tree providing shade and structural balance to the scene.. Visual features: tree trunk; branches extending; pine-like foliage. Expected role in next panel: Permanent scenery present in both panels.\n3. Basket: A basket positioned beside the main character, possibly holding provisions.. Visual features: woven basket structure; placed near the woman; contains material inside. Expected role in next panel: One of the maintained props connecting the panels.\n4. Sheep group: A group of sheep surrounding the woman.. Visual features: sheep-like form; docile nature; distinct positions. Expected role in next panel: Represent farm animals steadily implied as content malgré interruption.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The woman is startled as a wolf leaps towards the sheep from behind her. Keep these shared entities recognizable: Woman, Tree, Basket, Sheep group. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_014/clip_001/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_000732",
+      "clip_id": "clip_002",
+      "original_clip_id": "group_014__clip_002",
+      "source_image": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_014/clip_002/panel_001.png",
+      "target_reference_image": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_014/clip_002/panel_002.png",
+      "source_caption_en": "A hunter hides behind a tree in the forest, aiming a drawn bow at a target.",
+      "target_caption_en": "The hunter holds a spear-like weapon in a forest clearing, with a wolf lying nearby.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "hunter",
+          "type": "main_character",
+          "description": "A person in traditional attire interacting in a forest environment.",
+          "visual_features": [
+            "human figure",
+            "traditional clothing",
+            "motion"
+          ],
+          "expected_target_role": "main_character performing actions"
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "forest",
+          "type": "scene_landmark",
+          "description": "A forest landscape with visible trees and vegetation.",
+          "visual_features": [
+            "wooded setting",
+            "tree trunks",
+            "leafy foliage"
+          ],
+          "expected_target_role": "background setting for actions"
+        }
+      ],
+      "entity_status": "usable_low_entity_count",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA hunter hides behind a tree in the forest, aiming a drawn bow at a target.\n\nTarget panel description:\nThe hunter holds a spear-like weapon in a forest clearing, with a wolf lying nearby.\n\nPreserve the following recurring entities from the previous panel:\n1. hunter: A person in traditional attire interacting in a forest environment.. Visual features: human figure; traditional clothing; motion. Expected role in next panel: main_character performing actions\n2. forest: A forest landscape with visible trees and vegetation.. Visual features: wooded setting; tree trunks; leafy foliage. Expected role in next panel: background setting for actions\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The hunter holds a spear-like weapon in a forest clearing, with a wolf lying nearby. Keep these shared entities recognizable: hunter, forest. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_014/clip_002/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": "Included entity metadata with status=usable_low_entity_count: Both panels share consistent forest elements and central characters; I focused on those entities."
+    },
+    {
+      "sample_id": "sample_000733",
+      "clip_id": "clip_003",
+      "original_clip_id": "group_014__clip_003",
+      "source_image": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_014/clip_003/panel_001.png",
+      "target_reference_image": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_014/clip_003/panel_002.png",
+      "source_caption_en": "A standing, long-bearded elder speaks to a younger man carrying a staff and a shield near a rocky shore.",
+      "target_caption_en": "The elder performs a magical transformation while the younger man watches attentively, holding his staff and shield.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Elder",
+          "type": "main_character",
+          "description": "A long-bearded elder with ornate traditional robes and radiant glow.",
+          "visual_features": [
+            "long beard",
+            "ornate robes",
+            "radiant glow"
+          ],
+          "expected_target_role": "The elder performs a magical act central to the scene's theme."
+        },
+        {
+          "entity_id": "char_02",
+          "name": "Younger man",
+          "type": "main_character",
+          "description": "A young man carrying a staff and shield, wearing spotted clothes typical of hunting gear.",
+          "visual_features": [
+            "short hair",
+            "spotted clothing",
+            "carrying staff and shield"
+          ],
+          "expected_target_role": "The younger man who observes the elder closely."
+        },
+        {
+          "entity_id": "obj_01",
+          "name": "Staff",
+          "type": "prop",
+          "description": "A staff carried by the younger man in both panels.",
+          "visual_features": [
+            "long rod",
+            "simple design"
+          ],
+          "expected_target_role": "A prop held by the younger man, emphasizing his character."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA standing, long-bearded elder speaks to a younger man carrying a staff and a shield near a rocky shore.\n\nTarget panel description:\nThe elder performs a magical transformation while the younger man watches attentively, holding his staff and shield.\n\nPreserve the following recurring entities from the previous panel:\n1. Elder: A long-bearded elder with ornate traditional robes and radiant glow.. Visual features: long beard; ornate robes; radiant glow. Expected role in next panel: The elder performs a magical act central to the scene's theme.\n2. Younger man: A young man carrying a staff and shield, wearing spotted clothes typical of hunting gear.. Visual features: short hair; spotted clothing; carrying staff and shield. Expected role in next panel: The younger man who observes the elder closely.\n3. Staff: A staff carried by the younger man in both panels.. Visual features: long rod; simple design. Expected role in next panel: A prop held by the younger man, emphasizing his character.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The elder performs a magical transformation while the younger man watches attentively, holding his staff and shield. Keep these shared entities recognizable: Elder, Younger man, Staff. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_014/clip_003/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    }
+  ]
+}

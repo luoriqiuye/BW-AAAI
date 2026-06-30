@@ -1,0 +1,116 @@
+{
+  "book_name": "024_lu_ban_de_chuan_shuo",
+  "group_id": "group_007",
+  "source_group_dir": "split_clip_data/024_lu_ban_de_chuan_shuo/_vlm_refined_strict_clips/group_007",
+  "group_metadata_path": "metadata/groups/024_lu_ban_de_chuan_shuo/group_007.json",
+  "num_clips": 2,
+  "clips": [
+    {
+      "sample_id": "sample_002239",
+      "clip_id": "clip_001",
+      "original_clip_id": "group_007__clip_001",
+      "source_image": "split_clip_data/024_lu_ban_de_chuan_shuo/_vlm_refined_strict_clips/group_007/clip_001/panel_001.png",
+      "target_reference_image": "split_clip_data/024_lu_ban_de_chuan_shuo/_vlm_refined_strict_clips/group_007/clip_001/panel_002.png",
+      "source_caption_en": "A man with a satchel observes a herd of goats grazing on a hill under a tree.",
+      "target_caption_en": "A man is holding a goat in his arms while running on a stone path under trees.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Main Character",
+          "type": "main_character",
+          "description": "A man carrying a satchel, later holding a goat in his arms.",
+          "visual_features": [
+            "long robe",
+            "satchel",
+            "tied-back hair"
+          ],
+          "expected_target_role": "main_focus"
+        },
+        {
+          "entity_id": "grp_01",
+          "name": "Goats",
+          "type": "crowd",
+          "description": "Goats grazing in the hill and being carried in the arm.",
+          "visual_features": [
+            "medium-sized animals with horns",
+            "group grazing and one carried"
+          ],
+          "expected_target_role": "supporting_background"
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Tree",
+          "type": "scene_landmark",
+          "description": "Tree providing cover in both scenes.",
+          "visual_features": [
+            "large branch extension",
+            "leafy canopy"
+          ],
+          "expected_target_role": "background_element"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA man with a satchel observes a herd of goats grazing on a hill under a tree.\n\nTarget panel description:\nA man is holding a goat in his arms while running on a stone path under trees.\n\nPreserve the following recurring entities from the previous panel:\n1. Main Character: A man carrying a satchel, later holding a goat in his arms.. Visual features: long robe; satchel; tied-back hair. Expected role in next panel: main_focus\n2. Goats: Goats grazing in the hill and being carried in the arm.. Visual features: medium-sized animals with horns; group grazing and one carried. Expected role in next panel: supporting_background\n3. Tree: Tree providing cover in both scenes.. Visual features: large branch extension; leafy canopy. Expected role in next panel: background_element\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: A man is holding a goat in his arms while running on a stone path under trees. Keep these shared entities recognizable: Main Character, Goats, Tree. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/024_lu_ban_de_chuan_shuo/_vlm_refined_strict_clips/group_007/clip_001/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_002240",
+      "clip_id": "clip_002",
+      "original_clip_id": "group_007__clip_002",
+      "source_image": "split_clip_data/024_lu_ban_de_chuan_shuo/_vlm_refined_strict_clips/group_007/clip_002/panel_001.png",
+      "target_reference_image": "split_clip_data/024_lu_ban_de_chuan_shuo/_vlm_refined_strict_clips/group_007/clip_002/panel_002.png",
+      "source_caption_en": "Two figures stand near a riverbank, observing the water flow under an arched bridge in a tree-lined area.",
+      "target_caption_en": "Two figures stand closely by the river, one pointing as they converse actively about the scene.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Man with tied-back hair",
+          "type": "main_character",
+          "description": "The man with his hair tied back, wearing a traditional robe, and standing on the riverbank.",
+          "visual_features": [
+            "tie-back hair",
+            "traditional robe",
+            "male"
+          ],
+          "expected_target_role": "Essential participant in the conversation, presenter and observer"
+        },
+        {
+          "entity_id": "char_02",
+          "name": "Man with a cane",
+          "type": "main_character",
+          "description": "The shorter man using a cane, wearing a traditional robe, on the riverbank.",
+          "visual_features": [
+            "shorter stature",
+            "traditional robe",
+            "use of cane"
+          ],
+          "expected_target_role": "Engaged conversant, observer"
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Stone arched bridge",
+          "type": "scene_landmark",
+          "description": "A stone arched bridge spanning the river.",
+          "visual_features": [
+            "arched structure",
+            "stone texture"
+          ],
+          "expected_target_role": "Background landmark for setting ambiance"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nTwo figures stand near a riverbank, observing the water flow under an arched bridge in a tree-lined area.\n\nTarget panel description:\nTwo figures stand closely by the river, one pointing as they converse actively about the scene.\n\nPreserve the following recurring entities from the previous panel:\n1. Man with tied-back hair: The man with his hair tied back, wearing a traditional robe, and standing on the riverbank.. Visual features: tie-back hair; traditional robe; male. Expected role in next panel: Essential participant in the conversation, presenter and observer\n2. Man with a cane: The shorter man using a cane, wearing a traditional robe, on the riverbank.. Visual features: shorter stature; traditional robe; use of cane. Expected role in next panel: Engaged conversant, observer\n3. Stone arched bridge: A stone arched bridge spanning the river.. Visual features: arched structure; stone texture. Expected role in next panel: Background landmark for setting ambiance\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: Two figures stand closely by the river, one pointing as they converse actively about the scene. Keep these shared entities recognizable: Man with tied-back hair, Man with a cane, Stone arched bridge. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/024_lu_ban_de_chuan_shuo/_vlm_refined_strict_clips/group_007/clip_002/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    }
+  ]
+}

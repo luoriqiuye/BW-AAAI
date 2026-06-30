@@ -1,0 +1,547 @@
+{
+  "book_name": "016_zhi_yuan_jun_ying_xiong_gu_shi",
+  "group_id": "group_006",
+  "source_group_dir": "split_clip_data/016_zhi_yuan_jun_ying_xiong_gu_shi/group_006",
+  "group_metadata_path": "metadata/groups/016_zhi_yuan_jun_ying_xiong_gu_shi/group_006.json",
+  "num_clips": 10,
+  "clips": [
+    {
+      "sample_id": "sample_001366",
+      "clip_id": "001_clip",
+      "original_clip_id": "group_006__001_clip",
+      "source_image": "split_clip_data/016_zhi_yuan_jun_ying_xiong_gu_shi/group_006/001_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/016_zhi_yuan_jun_ying_xiong_gu_shi/group_006/001_clip/panel_002.png",
+      "source_caption_en": "A person is standing near a ridge with a firearm, scanning the surrounding environment.",
+      "target_caption_en": "An armed individual surprises another by emerging from the underbrush, leading to a confrontation.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "armed_individual_1",
+          "type": "main_character",
+          "description": "The armed individual seen standing near a ridge in Panel 1 and then engaging with another character in confrontation in Panel 2.",
+          "visual_features": [
+            "wearing a military-style uniform",
+            "holding a firearm in their hands"
+          ],
+          "expected_target_role": "main protagonist observing their environment, transitioning into direct conflict"
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "ridge_and_trees",
+          "type": "scene_landmark",
+          "description": "The natural ridge serving as the background, prominent in both sequential panels.",
+          "visual_features": [
+            "shows rocky formations",
+            "has trees and bushes surrounding"
+          ],
+          "expected_target_role": "background natural setting linking action events"
+        }
+      ],
+      "entity_status": "usable_low_entity_count",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA person is standing near a ridge with a firearm, scanning the surrounding environment.\n\nTarget panel description:\nAn armed individual surprises another by emerging from the underbrush, leading to a confrontation.\n\nPreserve the following recurring entities from the previous panel:\n1. armed_individual_1: The armed individual seen standing near a ridge in Panel 1 and then engaging with another character in confrontation in Panel 2.. Visual features: wearing a military-style uniform; holding a firearm in their hands. Expected role in next panel: main protagonist observing their environment, transitioning into direct conflict\n2. ridge_and_trees: The natural ridge serving as the background, prominent in both sequential panels.. Visual features: shows rocky formations; has trees and bushes surrounding. Expected role in next panel: background natural setting linking action events\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: An armed individual surprises another by emerging from the underbrush, leading to a confrontation. Keep these shared entities recognizable: armed_individual_1, ridge_and_trees. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/016_zhi_yuan_jun_ying_xiong_gu_shi/group_006/001_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": "Included entity metadata with status=usable_low_entity_count: The shared entities described below are consistently visible across both panels."
+    },
+    {
+      "sample_id": "sample_001367",
+      "clip_id": "002_clip",
+      "original_clip_id": "group_006__002_clip",
+      "source_image": "split_clip_data/016_zhi_yuan_jun_ying_xiong_gu_shi/group_006/002_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/016_zhi_yuan_jun_ying_xiong_gu_shi/group_006/002_clip/panel_002.png",
+      "source_caption_en": "Two soldiers are cautiously advancing through a forest, holding their rifles.",
+      "target_caption_en": "The group of soldiers takes cover, observing their surroundings carefully as they advance.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Leading Soldier",
+          "type": "main_character",
+          "description": "A soldier positioned at the front, holding a rifle and wearing a military uniform.",
+          "visual_features": [
+            "military gear",
+            "rifle",
+            "uniform",
+            "helmet"
+          ],
+          "expected_target_role": "main_character"
+        },
+        {
+          "entity_id": "supp_01",
+          "name": "Supporting Soldier 1",
+          "type": "supporting_character",
+          "description": "A soldier positioned behind the leading soldier, also holding a rifle and wearing a similar uniform.",
+          "visual_features": [
+            "rifle",
+            "uniform",
+            "helmet"
+          ],
+          "expected_target_role": "supporting_character"
+        },
+        {
+          "entity_id": "supp_02",
+          "name": "Supporting Soldier 2",
+          "type": "supporting_character",
+          "description": "A soldier positioned close by in proximity to the leading characters, exhibiting cautious behavior, wearing a similar uniform, and carrying a rifle.",
+          "visual_features": [
+            "rifle",
+            "helmet",
+            "uniform"
+          ],
+          "expected_target_role": "supporting_character"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nTwo soldiers are cautiously advancing through a forest, holding their rifles.\n\nTarget panel description:\nThe group of soldiers takes cover, observing their surroundings carefully as they advance.\n\nPreserve the following recurring entities from the previous panel:\n1. Leading Soldier: A soldier positioned at the front, holding a rifle and wearing a military uniform.. Visual features: military gear; rifle; uniform; helmet. Expected role in next panel: main_character\n2. Supporting Soldier 1: A soldier positioned behind the leading soldier, also holding a rifle and wearing a similar uniform.. Visual features: rifle; uniform; helmet. Expected role in next panel: supporting_character\n3. Supporting Soldier 2: A soldier positioned close by in proximity to the leading characters, exhibiting cautious behavior, wearing a similar uniform, and carrying a rifle.. Visual features: rifle; helmet; uniform. Expected role in next panel: supporting_character\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The group of soldiers takes cover, observing their surroundings carefully as they advance. Keep these shared entities recognizable: Leading Soldier, Supporting Soldier 1, Supporting Soldier 2. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/016_zhi_yuan_jun_ying_xiong_gu_shi/group_006/002_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001368",
+      "clip_id": "003_clip",
+      "original_clip_id": "group_006__003_clip",
+      "source_image": "split_clip_data/016_zhi_yuan_jun_ying_xiong_gu_shi/group_006/003_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/016_zhi_yuan_jun_ying_xiong_gu_shi/group_006/003_clip/panel_002.png",
+      "source_caption_en": "Two armed soldiers stand near a fallen figure lying on rocky ground in a wilderness setting, observing the situation.",
+      "target_caption_en": "A third armed soldier joins the two as they closely inspect the fallen figure on the ground amidst the rocky terrain.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Armed soldier 1",
+          "type": "main_character",
+          "description": "A soldier wearing military attire and carrying a rifle.",
+          "visual_features": [
+            "military attire",
+            "rifle",
+            "standing posture"
+          ],
+          "expected_target_role": "A primary observer of the fallen figure."
+        },
+        {
+          "entity_id": "supp_01",
+          "name": "Armed soldier 2",
+          "type": "supporting_character",
+          "description": "A soldier wearing similar attire as soldier 1, armed.",
+          "visual_features": [
+            "military attire",
+            "rifle",
+            "standing posture"
+          ],
+          "expected_target_role": "Companion to soldier 1, inspecting the scene."
+        },
+        {
+          "entity_id": "obj_01",
+          "name": "Fallen figure",
+          "type": "prop",
+          "description": "A figure lying on the rocky ground, unmoving.",
+          "visual_features": [
+            "on rocky ground",
+            "prone position",
+            "unmoving"
+          ],
+          "expected_target_role": "Focus of investigation by the soldiers."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nTwo armed soldiers stand near a fallen figure lying on rocky ground in a wilderness setting, observing the situation.\n\nTarget panel description:\nA third armed soldier joins the two as they closely inspect the fallen figure on the ground amidst the rocky terrain.\n\nPreserve the following recurring entities from the previous panel:\n1. Armed soldier 1: A soldier wearing military attire and carrying a rifle.. Visual features: military attire; rifle; standing posture. Expected role in next panel: A primary observer of the fallen figure.\n2. Armed soldier 2: A soldier wearing similar attire as soldier 1, armed.. Visual features: military attire; rifle; standing posture. Expected role in next panel: Companion to soldier 1, inspecting the scene.\n3. Fallen figure: A figure lying on the rocky ground, unmoving.. Visual features: on rocky ground; prone position; unmoving. Expected role in next panel: Focus of investigation by the soldiers.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: A third armed soldier joins the two as they closely inspect the fallen figure on the ground amidst the rocky terrain. Keep these shared entities recognizable: Armed soldier 1, Armed soldier 2, Fallen figure. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/016_zhi_yuan_jun_ying_xiong_gu_shi/group_006/003_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001369",
+      "clip_id": "004_clip",
+      "original_clip_id": "group_006__004_clip",
+      "source_image": "split_clip_data/016_zhi_yuan_jun_ying_xiong_gu_shi/group_006/004_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/016_zhi_yuan_jun_ying_xiong_gu_shi/group_006/004_clip/panel_002.png",
+      "source_caption_en": "A group of soldiers moves through a wooded area, with one pointing forward and commanding the others.",
+      "target_caption_en": "The soldiers have reached a mountain area and listen attentively to the instructions of their leader.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Leader",
+          "type": "main_character",
+          "description": "A soldier standing and gesturing forward, indicating command.",
+          "visual_features": [
+            "wearing a cap",
+            "gesturing forward"
+          ],
+          "expected_target_role": "Leader of the group."
+        },
+        {
+          "entity_id": "grp_01",
+          "name": "Group of Soldiers",
+          "type": "crowd",
+          "description": "A group of soldiers together, moving as a unit.",
+          "visual_features": [
+            "group of soldiers",
+            "military uniforms",
+            "rifles carried"
+          ],
+          "expected_target_role": "Members of the group around the leader."
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Tree line",
+          "type": "background_entity",
+          "description": "Surrounding area with trees and bushes indicating an outdoor setting.",
+          "visual_features": [
+            "trees",
+            "vegetation"
+          ],
+          "expected_target_role": "Provides environmental context for the soldiers."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA group of soldiers moves through a wooded area, with one pointing forward and commanding the others.\n\nTarget panel description:\nThe soldiers have reached a mountain area and listen attentively to the instructions of their leader.\n\nPreserve the following recurring entities from the previous panel:\n1. Leader: A soldier standing and gesturing forward, indicating command.. Visual features: wearing a cap; gesturing forward. Expected role in next panel: Leader of the group.\n2. Group of Soldiers: A group of soldiers together, moving as a unit.. Visual features: group of soldiers; military uniforms; rifles carried. Expected role in next panel: Members of the group around the leader.\n3. Tree line: Surrounding area with trees and bushes indicating an outdoor setting.. Visual features: trees; vegetation. Expected role in next panel: Provides environmental context for the soldiers.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The soldiers have reached a mountain area and listen attentively to the instructions of their leader. Keep these shared entities recognizable: Leader, Group of Soldiers, Tree line. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/016_zhi_yuan_jun_ying_xiong_gu_shi/group_006/004_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001370",
+      "clip_id": "005_clip",
+      "original_clip_id": "group_006__005_clip",
+      "source_image": "split_clip_data/016_zhi_yuan_jun_ying_xiong_gu_shi/group_006/005_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/016_zhi_yuan_jun_ying_xiong_gu_shi/group_006/005_clip/panel_002.png",
+      "source_caption_en": "Two soldiers in camouflage positions aim their rifles from behind rocks.",
+      "target_caption_en": "Two soldiers holding rifles converse while standing near a rocky area.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Soldier A",
+          "type": "main_character",
+          "description": "A male soldier carrying a rifle. He appears to be in active communication and engagement with the environment.",
+          "visual_features": [
+            "Human figure",
+            "Military uniform",
+            "Holding a rifle"
+          ],
+          "expected_target_role": "Posed character actively interacting with their surroundings."
+        },
+        {
+          "entity_id": "char_02",
+          "name": "Soldier B",
+          "type": "main_character",
+          "description": "A male soldier carrying a rifle, positioned near Soldier A. He actively participates in the sequence.",
+          "visual_features": [
+            "Human figure",
+            "Military uniform",
+            "Holding a rifle"
+          ],
+          "expected_target_role": "Posed character actively interacting with their surroundings."
+        },
+        {
+          "entity_id": "obj_01",
+          "name": "Rifle A",
+          "type": "prop",
+          "description": "A standard-issue rifle, carried by Soldier A.",
+          "visual_features": [
+            "Long, slender design",
+            "Associated with Soldier A"
+          ],
+          "expected_target_role": "Firearm being held by Soldier A."
+        },
+        {
+          "entity_id": "obj_02",
+          "name": "Rifle B",
+          "type": "prop",
+          "description": "A standard-issue rifle, carried by Soldier B.",
+          "visual_features": [
+            "Long, slender design",
+            "Associated with Soldier B"
+          ],
+          "expected_target_role": "Firearm being held by Soldier B."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nTwo soldiers in camouflage positions aim their rifles from behind rocks.\n\nTarget panel description:\nTwo soldiers holding rifles converse while standing near a rocky area.\n\nPreserve the following recurring entities from the previous panel:\n1. Soldier A: A male soldier carrying a rifle. He appears to be in active communication and engagement with the environment.. Visual features: Human figure; Military uniform; Holding a rifle. Expected role in next panel: Posed character actively interacting with their surroundings.\n2. Soldier B: A male soldier carrying a rifle, positioned near Soldier A. He actively participates in the sequence.. Visual features: Human figure; Military uniform; Holding a rifle. Expected role in next panel: Posed character actively interacting with their surroundings.\n3. Rifle A: A standard-issue rifle, carried by Soldier A.. Visual features: Long, slender design; Associated with Soldier A. Expected role in next panel: Firearm being held by Soldier A.\n4. Rifle B: A standard-issue rifle, carried by Soldier B.. Visual features: Long, slender design; Associated with Soldier B. Expected role in next panel: Firearm being held by Soldier B.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: Two soldiers holding rifles converse while standing near a rocky area. Keep these shared entities recognizable: Soldier A, Soldier B, Rifle A, Rifle B. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/016_zhi_yuan_jun_ying_xiong_gu_shi/group_006/005_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001371",
+      "clip_id": "006_clip",
+      "original_clip_id": "group_006__006_clip",
+      "source_image": "split_clip_data/016_zhi_yuan_jun_ying_xiong_gu_shi/group_006/006_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/016_zhi_yuan_jun_ying_xiong_gu_shi/group_006/006_clip/panel_002.png",
+      "source_caption_en": "A man crouches beside a large rock in a grassy area while holding a tool, showing concern or hiding from danger.",
+      "target_caption_en": "The man lies prone on the ground with a rifle in a defensive position amidst the grass.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Man with tool/rifle",
+          "type": "main_character",
+          "description": "A crouching man in the first panel who transitions to lying prone in the second panel, now with a rifle.",
+          "visual_features": [
+            "visible hat",
+            "distinctive attire",
+            "consistent stature"
+          ],
+          "expected_target_role": "The focal character in both panels, consistent in posture and attire."
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Large rock",
+          "type": "scene_landmark",
+          "description": "Prominent rock present in the scene, noticeably large, serving as a landmark in both panels.",
+          "visual_features": [
+            "unique shape",
+            "consistent position"
+          ],
+          "expected_target_role": "Background element anchoring the setting."
+        },
+        {
+          "entity_id": "bg_02",
+          "name": "Grass area",
+          "type": "background_entity",
+          "description": "The grassy field that serves as the setting for the depicted actions in both panels.",
+          "visual_features": [
+            "consistent texture",
+            "covers the ground"
+          ],
+          "expected_target_role": "Forms the environment where the events take place."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA man crouches beside a large rock in a grassy area while holding a tool, showing concern or hiding from danger.\n\nTarget panel description:\nThe man lies prone on the ground with a rifle in a defensive position amidst the grass.\n\nPreserve the following recurring entities from the previous panel:\n1. Man with tool/rifle: A crouching man in the first panel who transitions to lying prone in the second panel, now with a rifle.. Visual features: visible hat; distinctive attire; consistent stature. Expected role in next panel: The focal character in both panels, consistent in posture and attire.\n2. Large rock: Prominent rock present in the scene, noticeably large, serving as a landmark in both panels.. Visual features: unique shape; consistent position. Expected role in next panel: Background element anchoring the setting.\n3. Grass area: The grassy field that serves as the setting for the depicted actions in both panels.. Visual features: consistent texture; covers the ground. Expected role in next panel: Forms the environment where the events take place.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The man lies prone on the ground with a rifle in a defensive position amidst the grass. Keep these shared entities recognizable: Man with tool/rifle, Large rock, Grass area. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/016_zhi_yuan_jun_ying_xiong_gu_shi/group_006/006_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001372",
+      "clip_id": "007_clip",
+      "original_clip_id": "group_006__007_clip",
+      "source_image": "split_clip_data/016_zhi_yuan_jun_ying_xiong_gu_shi/group_006/007_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/016_zhi_yuan_jun_ying_xiong_gu_shi/group_006/007_clip/panel_002.png",
+      "source_caption_en": "A soldier cautiously observes the surrounding area with a weapon ready in a rugged outdoor landscape.",
+      "target_caption_en": "A soldier prepares to confront several advancing enemies by the forest.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "cautious soldier",
+          "type": "main_character",
+          "description": "A soldier positioned cautiously, recognizable by their uniform and weapon.",
+          "visual_features": [
+            "military uniform",
+            "weapon",
+            "short haircut"
+          ],
+          "expected_target_role": "main_character"
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "forest shrubs and vegetation",
+          "type": "scene_landmark",
+          "description": "The rugged outdoor vegetation, a recurring scene detail.",
+          "visual_features": [
+            "dense foliage",
+            "outdoor terrain"
+          ],
+          "expected_target_role": "scene_reference"
+        },
+        {
+          "entity_id": "grp_01",
+          "name": "advancing enemies",
+          "type": "crowd",
+          "description": "A group of advancing enemies appearing as silhouettes in both panels.",
+          "visual_features": [
+            "group of figures",
+            "progression toward scene"
+          ],
+          "expected_target_role": "antagonist force"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA soldier cautiously observes the surrounding area with a weapon ready in a rugged outdoor landscape.\n\nTarget panel description:\nA soldier prepares to confront several advancing enemies by the forest.\n\nPreserve the following recurring entities from the previous panel:\n1. cautious soldier: A soldier positioned cautiously, recognizable by their uniform and weapon.. Visual features: military uniform; weapon; short haircut. Expected role in next panel: main_character\n2. forest shrubs and vegetation: The rugged outdoor vegetation, a recurring scene detail.. Visual features: dense foliage; outdoor terrain. Expected role in next panel: scene_reference\n3. advancing enemies: A group of advancing enemies appearing as silhouettes in both panels.. Visual features: group of figures; progression toward scene. Expected role in next panel: antagonist force\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: A soldier prepares to confront several advancing enemies by the forest. Keep these shared entities recognizable: cautious soldier, forest shrubs and vegetation, advancing enemies. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/016_zhi_yuan_jun_ying_xiong_gu_shi/group_006/007_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001373",
+      "clip_id": "008_clip",
+      "original_clip_id": "group_006__008_clip",
+      "source_image": "split_clip_data/016_zhi_yuan_jun_ying_xiong_gu_shi/group_006/008_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/016_zhi_yuan_jun_ying_xiong_gu_shi/group_006/008_clip/panel_002.png",
+      "source_caption_en": "A standing soldier aims his rifle at a group of soldiers raising their hands nearby in a forest clearing.",
+      "target_caption_en": "The group of soldiers surrenders as the standing soldier holds his rifle steady; one drops to his knees in capitulation.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "standing_soldier",
+          "type": "main_character",
+          "description": "A standing soldier aiming his rifle.",
+          "visual_features": [
+            "standing posture",
+            "rifle pointed",
+            "opposite to the group"
+          ],
+          "expected_target_role": "Main active character in both scenes."
+        },
+        {
+          "entity_id": "grp_01",
+          "name": "surrendering_soldiers",
+          "type": "crowd",
+          "description": "A group of soldiers raising their hands in surrender.",
+          "visual_features": [
+            "group",
+            "hands raised",
+            "military uniforms"
+          ],
+          "expected_target_role": "To portray the surrendering enemies."
+        },
+        {
+          "entity_id": "supp_01",
+          "name": "kneeling_soldier",
+          "type": "supporting_character",
+          "description": "A kneeling soldier dropping his weapon.",
+          "visual_features": [
+            "kneeling posture",
+            "weapon dropped",
+            "military uniform"
+          ],
+          "expected_target_role": "To emphasize capitulation in the group."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA standing soldier aims his rifle at a group of soldiers raising their hands nearby in a forest clearing.\n\nTarget panel description:\nThe group of soldiers surrenders as the standing soldier holds his rifle steady; one drops to his knees in capitulation.\n\nPreserve the following recurring entities from the previous panel:\n1. standing_soldier: A standing soldier aiming his rifle.. Visual features: standing posture; rifle pointed; opposite to the group. Expected role in next panel: Main active character in both scenes.\n2. surrendering_soldiers: A group of soldiers raising their hands in surrender.. Visual features: group; hands raised; military uniforms. Expected role in next panel: To portray the surrendering enemies.\n3. kneeling_soldier: A kneeling soldier dropping his weapon.. Visual features: kneeling posture; weapon dropped; military uniform. Expected role in next panel: To emphasize capitulation in the group.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The group of soldiers surrenders as the standing soldier holds his rifle steady; one drops to his knees in capitulation. Keep these shared entities recognizable: standing_soldier, surrendering_soldiers, kneeling_soldier. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/016_zhi_yuan_jun_ying_xiong_gu_shi/group_006/008_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001374",
+      "clip_id": "009_clip",
+      "original_clip_id": "group_006__009_clip",
+      "source_image": "split_clip_data/016_zhi_yuan_jun_ying_xiong_gu_shi/group_006/009_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/016_zhi_yuan_jun_ying_xiong_gu_shi/group_006/009_clip/panel_002.png",
+      "source_caption_en": "A soldier with a machine gun aims at fleeing enemies in a field while a group of soldiers stays gathered behind him.",
+      "target_caption_en": "The soldier holding the machine gun gestures towards a line of standing captives in the field while debris lies nearby.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Soldier with a machine gun",
+          "type": "main_character",
+          "description": "A soldier with a machine gun taking action",
+          "visual_features": [
+            "Military uniform",
+            "Standing position"
+          ],
+          "expected_target_role": "Consistent main character across the panels"
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Field landscape",
+          "type": "scene_landmark",
+          "description": "The field setting shown in the background",
+          "visual_features": [
+            "Rough landscape features",
+            "Sparse vegetation"
+          ],
+          "expected_target_role": "Persistent scene landmark providing spatial continuity"
+        },
+        {
+          "entity_id": "grp_01",
+          "name": "Line of captives",
+          "type": "crowd",
+          "description": "A small group of captives depicted in both panels",
+          "visual_features": [
+            "Military gear and casual stances",
+            "Group alignment"
+          ],
+          "expected_target_role": "Secondary group visible in the narrative across the sequence"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA soldier with a machine gun aims at fleeing enemies in a field while a group of soldiers stays gathered behind him.\n\nTarget panel description:\nThe soldier holding the machine gun gestures towards a line of standing captives in the field while debris lies nearby.\n\nPreserve the following recurring entities from the previous panel:\n1. Soldier with a machine gun: A soldier with a machine gun taking action. Visual features: Military uniform; Standing position. Expected role in next panel: Consistent main character across the panels\n2. Field landscape: The field setting shown in the background. Visual features: Rough landscape features; Sparse vegetation. Expected role in next panel: Persistent scene landmark providing spatial continuity\n3. Line of captives: A small group of captives depicted in both panels. Visual features: Military gear and casual stances; Group alignment. Expected role in next panel: Secondary group visible in the narrative across the sequence\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The soldier holding the machine gun gestures towards a line of standing captives in the field while debris lies nearby. Keep these shared entities recognizable: Soldier with a machine gun, Field landscape, Line of captives. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/016_zhi_yuan_jun_ying_xiong_gu_shi/group_006/009_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001375",
+      "clip_id": "010_clip",
+      "original_clip_id": "group_006__010_clip",
+      "source_image": "split_clip_data/016_zhi_yuan_jun_ying_xiong_gu_shi/group_006/010_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/016_zhi_yuan_jun_ying_xiong_gu_shi/group_006/010_clip/panel_002.png",
+      "source_caption_en": "A man in uniform gestures to a group of soldiers in a forest clearing.",
+      "target_caption_en": "One soldier hands out papers while addressing the group; another looks on from a distance.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Commanding Soldier",
+          "type": "main_character",
+          "description": "A soldier in uniform, performing commanding gestures towards fellow soldiers.",
+          "visual_features": [
+            "military uniform",
+            "helmet",
+            "gesturing towards others"
+          ],
+          "expected_target_role": "Receives prominence as a commander."
+        },
+        {
+          "entity_id": "supp_01",
+          "name": "Observing Soldier",
+          "type": "supporting_character",
+          "description": "A soldier observing the commander and responding as directed.",
+          "visual_features": [
+            "military uniform",
+            "helmet",
+            "observing actions"
+          ],
+          "expected_target_role": "Act as part of the following group taking direction."
+        },
+        {
+          "entity_id": "grp_01",
+          "name": "Soldier Group",
+          "type": "crowd",
+          "description": "A group of soldiers standing attentively in a clearing.",
+          "visual_features": [
+            "group formation",
+            "uniform appearance",
+            "all equipped with helmets"
+          ],
+          "expected_target_role": "Act as the collective audience the commander addresses."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA man in uniform gestures to a group of soldiers in a forest clearing.\n\nTarget panel description:\nOne soldier hands out papers while addressing the group; another looks on from a distance.\n\nPreserve the following recurring entities from the previous panel:\n1. Commanding Soldier: A soldier in uniform, performing commanding gestures towards fellow soldiers.. Visual features: military uniform; helmet; gesturing towards others. Expected role in next panel: Receives prominence as a commander.\n2. Observing Soldier: A soldier observing the commander and responding as directed.. Visual features: military uniform; helmet; observing actions. Expected role in next panel: Act as part of the following group taking direction.\n3. Soldier Group: A group of soldiers standing attentively in a clearing.. Visual features: group formation; uniform appearance; all equipped with helmets. Expected role in next panel: Act as the collective audience the commander addresses.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: One soldier hands out papers while addressing the group; another looks on from a distance. Keep these shared entities recognizable: Commanding Soldier, Observing Soldier, Soldier Group. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/016_zhi_yuan_jun_ying_xiong_gu_shi/group_006/010_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    }
+  ]
+}

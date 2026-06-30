@@ -1,0 +1,172 @@
+{
+  "book_name": "021_lian_huan_hua_wai_guo_min_jian_gu_shi",
+  "group_id": "group_010",
+  "source_group_dir": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_010",
+  "group_metadata_path": "metadata/groups/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_010.json",
+  "num_clips": 3,
+  "clips": [
+    {
+      "sample_id": "sample_001825",
+      "clip_id": "001_clip",
+      "original_clip_id": "group_010__001_clip",
+      "source_image": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_010/001_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_010/001_clip/panel_002.png",
+      "source_caption_en": "A large bird with intricate features enters a room, interacting with a woman who gestures toward it.",
+      "target_caption_en": "The large bird rests on a bed while the woman approaches it, holding something in her hands.",
+      "persistent_entities": [
+        {
+          "entity_id": "animal_01",
+          "name": "Large Bird",
+          "type": "animal",
+          "description": "An oversized bird with intricate plumage details.",
+          "visual_features": [
+            "large",
+            "feathered",
+            "bird-like in appearance"
+          ],
+          "expected_target_role": "Prominent subject interacting with the scene."
+        },
+        {
+          "entity_id": "supp_01",
+          "name": "Woman",
+          "type": "supporting_character",
+          "description": "A human figure interacting with the large bird.",
+          "visual_features": [
+            "wearing a flowing gown",
+            "human-like",
+            "gesturing"
+          ],
+          "expected_target_role": "Other main figure interacting with the bird."
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Bed",
+          "type": "scene_landmark",
+          "description": "A piece of furniture situated within the scene.",
+          "visual_features": [
+            "furniture",
+            "bed-like",
+            "located in dwelling setting"
+          ],
+          "expected_target_role": "Object where the bird is observed perching."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA large bird with intricate features enters a room, interacting with a woman who gestures toward it.\n\nTarget panel description:\nThe large bird rests on a bed while the woman approaches it, holding something in her hands.\n\nPreserve the following recurring entities from the previous panel:\n1. Large Bird: An oversized bird with intricate plumage details.. Visual features: large; feathered; bird-like in appearance. Expected role in next panel: Prominent subject interacting with the scene.\n2. Woman: A human figure interacting with the large bird.. Visual features: wearing a flowing gown; human-like; gesturing. Expected role in next panel: Other main figure interacting with the bird.\n3. Bed: A piece of furniture situated within the scene.. Visual features: furniture; bed-like; located in dwelling setting. Expected role in next panel: Object where the bird is observed perching.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The large bird rests on a bed while the woman approaches it, holding something in her hands. Keep these shared entities recognizable: Large Bird, Woman, Bed. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_010/001_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001826",
+      "clip_id": "002_clip",
+      "original_clip_id": "group_010__002_clip",
+      "source_image": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_010/002_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_010/002_clip/panel_002.png",
+      "source_caption_en": "A woman stands next to a large bird in a room and reaches out to it.",
+      "target_caption_en": "A woman touches the large bird's tail while seated in a room with furniture and candles.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "the woman",
+          "type": "main_character",
+          "description": "The woman interacting with the bird in the room",
+          "visual_features": [
+            "Long hair",
+            "Long robe",
+            "Engaged with the bird"
+          ],
+          "expected_target_role": "Present in the room, interacts directly with the bird"
+        },
+        {
+          "entity_id": "animal_01",
+          "name": "the large bird",
+          "type": "animal",
+          "description": "A large bird adorned with patterned feathers, located near the woman",
+          "visual_features": [
+            "Large bird",
+            "Patterned feathers",
+            "Prominent beak"
+          ],
+          "expected_target_role": "A central figure in the room interacting with the woman"
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "candle arrangement",
+          "type": "background_entity",
+          "description": "A cluster of candles providing light and ambiance in the room",
+          "visual_features": [
+            "Candle stand with three candles",
+            "Positioned on a piece of furniture"
+          ],
+          "expected_target_role": "Integrated part of the room's setting"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA woman stands next to a large bird in a room and reaches out to it.\n\nTarget panel description:\nA woman touches the large bird's tail while seated in a room with furniture and candles.\n\nPreserve the following recurring entities from the previous panel:\n1. the woman: The woman interacting with the bird in the room. Visual features: Long hair; Long robe; Engaged with the bird. Expected role in next panel: Present in the room, interacts directly with the bird\n2. the large bird: A large bird adorned with patterned feathers, located near the woman. Visual features: Large bird; Patterned feathers; Prominent beak. Expected role in next panel: A central figure in the room interacting with the woman\n3. candle arrangement: A cluster of candles providing light and ambiance in the room. Visual features: Candle stand with three candles; Positioned on a piece of furniture. Expected role in next panel: Integrated part of the room's setting\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: A woman touches the large bird's tail while seated in a room with furniture and candles. Keep these shared entities recognizable: the woman, the large bird, candle arrangement. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_010/002_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001827",
+      "clip_id": "003_clip",
+      "original_clip_id": "group_010__003_clip",
+      "source_image": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_010/003_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_010/003_clip/panel_002.png",
+      "source_caption_en": "A woman tends to a large bird resting indoors as objects are placed on the table in the background.",
+      "target_caption_en": "The woman interacts with the bird's beak while conversing, with candles visible nearby.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "the woman",
+          "type": "main_character",
+          "description": "A woman tending to the bird.",
+          "visual_features": [
+            "long hair",
+            "robe",
+            "seated stance"
+          ],
+          "expected_target_role": "Interacts with the bird."
+        },
+        {
+          "entity_id": "animal_01",
+          "name": "the large bird",
+          "type": "animal",
+          "description": "A large bird resting indoors.",
+          "visual_features": [
+            "feathers",
+            "large size",
+            "curved beak"
+          ],
+          "expected_target_role": "Interacts with the woman."
+        },
+        {
+          "entity_id": "obj_01",
+          "name": "the curtain",
+          "type": "prop",
+          "description": "A curtain framing the scene.",
+          "visual_features": [
+            "curtain",
+            "slightly opened"
+          ],
+          "expected_target_role": "Frames the scene and provides depth."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA woman tends to a large bird resting indoors as objects are placed on the table in the background.\n\nTarget panel description:\nThe woman interacts with the bird's beak while conversing, with candles visible nearby.\n\nPreserve the following recurring entities from the previous panel:\n1. the woman: A woman tending to the bird.. Visual features: long hair; robe; seated stance. Expected role in next panel: Interacts with the bird.\n2. the large bird: A large bird resting indoors.. Visual features: feathers; large size; curved beak. Expected role in next panel: Interacts with the woman.\n3. the curtain: A curtain framing the scene.. Visual features: curtain; slightly opened. Expected role in next panel: Frames the scene and provides depth.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The woman interacts with the bird's beak while conversing, with candles visible nearby. Keep these shared entities recognizable: the woman, the large bird, the curtain. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_010/003_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    }
+  ]
+}

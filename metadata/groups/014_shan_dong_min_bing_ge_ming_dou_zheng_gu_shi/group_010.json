@@ -1,0 +1,155 @@
+{
+  "book_name": "014_shan_dong_min_bing_ge_ming_dou_zheng_gu_shi",
+  "group_id": "group_010",
+  "source_group_dir": "split_clip_data/014_shan_dong_min_bing_ge_ming_dou_zheng_gu_shi/_vlm_refined_strict_clips/group_010",
+  "group_metadata_path": "metadata/groups/014_shan_dong_min_bing_ge_ming_dou_zheng_gu_shi/group_010.json",
+  "num_clips": 3,
+  "clips": [
+    {
+      "sample_id": "sample_001262",
+      "clip_id": "clip_001",
+      "original_clip_id": "group_010__clip_001",
+      "source_image": "split_clip_data/014_shan_dong_min_bing_ge_ming_dou_zheng_gu_shi/_vlm_refined_strict_clips/group_010/clip_001/panel_001.png",
+      "target_reference_image": "split_clip_data/014_shan_dong_min_bing_ge_ming_dou_zheng_gu_shi/_vlm_refined_strict_clips/group_010/clip_001/panel_002.png",
+      "source_caption_en": "A person crouches by the riverside amidst dense vegetation as two ducks are seen near the water surface after a gunshot is heard.",
+      "target_caption_en": "The person stands holding the two retrieved ducks, expressing excitement in a nearby clearing.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Person",
+          "type": "main_character",
+          "description": "The character interacting with the scene and the ducks.",
+          "visual_features": [
+            "short hair",
+            "wearing a shirt and pants"
+          ],
+          "expected_target_role": "Collecting ducks."
+        },
+        {
+          "entity_id": "animal_01",
+          "name": "Duck 1",
+          "type": "animal",
+          "description": "One of the persistently depicted ducks visible in this sequence.",
+          "visual_features": [
+            "small waterbird shape"
+          ],
+          "expected_target_role": "Being hunted by the character."
+        },
+        {
+          "entity_id": "animal_02",
+          "name": "Duck 2",
+          "type": "animal",
+          "description": "The other duck depicted, part of the hunted pair.",
+          "visual_features": [
+            "small waterbird shape"
+          ],
+          "expected_target_role": "Being collected by the character."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA person crouches by the riverside amidst dense vegetation as two ducks are seen near the water surface after a gunshot is heard.\n\nTarget panel description:\nThe person stands holding the two retrieved ducks, expressing excitement in a nearby clearing.\n\nPreserve the following recurring entities from the previous panel:\n1. Person: The character interacting with the scene and the ducks.. Visual features: short hair; wearing a shirt and pants. Expected role in next panel: Collecting ducks.\n2. Duck 1: One of the persistently depicted ducks visible in this sequence.. Visual features: small waterbird shape. Expected role in next panel: Being hunted by the character.\n3. Duck 2: The other duck depicted, part of the hunted pair.. Visual features: small waterbird shape. Expected role in next panel: Being collected by the character.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The person stands holding the two retrieved ducks, expressing excitement in a nearby clearing. Keep these shared entities recognizable: Person, Duck 1, Duck 2. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/014_shan_dong_min_bing_ge_ming_dou_zheng_gu_shi/_vlm_refined_strict_clips/group_010/clip_001/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001263",
+      "clip_id": "clip_002",
+      "original_clip_id": "group_010__clip_002",
+      "source_image": "split_clip_data/014_shan_dong_min_bing_ge_ming_dou_zheng_gu_shi/_vlm_refined_strict_clips/group_010/clip_002/panel_001.png",
+      "target_reference_image": "split_clip_data/014_shan_dong_min_bing_ge_ming_dou_zheng_gu_shi/_vlm_refined_strict_clips/group_010/clip_002/panel_002.png",
+      "source_caption_en": "A young person sits indoors near ornate floral arrangements, appearing relaxed in a quiet moment.",
+      "target_caption_en": "The person, now actively running, leaps over a rooftop amid an outdoor scene with trees and village surroundings.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Young Person",
+          "type": "main_character",
+          "description": "The main character present in both panels.",
+          "visual_features": [
+            "short hair",
+            "wearing sleeveless attire",
+            "physique matched",
+            "visible movement"
+          ],
+          "expected_target_role": "main_character"
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Roof",
+          "type": "background_entity",
+          "description": "A consistent roof structure visible in both panels.",
+          "visual_features": [
+            "tile pattern",
+            "structure alignment",
+            "continuity"
+          ],
+          "expected_target_role": "background_entity"
+        }
+      ],
+      "entity_status": "usable_low_entity_count",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA young person sits indoors near ornate floral arrangements, appearing relaxed in a quiet moment.\n\nTarget panel description:\nThe person, now actively running, leaps over a rooftop amid an outdoor scene with trees and village surroundings.\n\nPreserve the following recurring entities from the previous panel:\n1. Young Person: The main character present in both panels.. Visual features: short hair; wearing sleeveless attire; physique matched; visible movement. Expected role in next panel: main_character\n2. Roof: A consistent roof structure visible in both panels.. Visual features: tile pattern; structure alignment; continuity. Expected role in next panel: background_entity\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The person, now actively running, leaps over a rooftop amid an outdoor scene with trees and village surroundings. Keep these shared entities recognizable: Young Person, Roof. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/014_shan_dong_min_bing_ge_ming_dou_zheng_gu_shi/_vlm_refined_strict_clips/group_010/clip_002/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": "Included entity metadata with status=usable_low_entity_count: Shared entities identified between the two panels center around the main character and common architectural or environmental features."
+    },
+    {
+      "sample_id": "sample_001264",
+      "clip_id": "clip_003",
+      "original_clip_id": "group_010__clip_003",
+      "source_image": "split_clip_data/014_shan_dong_min_bing_ge_ming_dou_zheng_gu_shi/_vlm_refined_strict_clips/group_010/clip_003/panel_001.png",
+      "target_reference_image": "split_clip_data/014_shan_dong_min_bing_ge_ming_dou_zheng_gu_shi/_vlm_refined_strict_clips/group_010/clip_003/panel_002.png",
+      "source_caption_en": "Two figures approach a rocky riverside where a snake is eating a small creature.",
+      "target_caption_en": "The figures capture the snake with their equipment and prepare to leave the site.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Main Character 1",
+          "type": "main_character",
+          "description": "A main character approaching the snake near the riverside.",
+          "visual_features": [
+            "short hair",
+            "tank top clothing"
+          ],
+          "expected_target_role": "Interact with the snake using equipment."
+        },
+        {
+          "entity_id": "char_02",
+          "name": "Main Character 2",
+          "type": "main_character",
+          "description": "Another main character assisting in capturing the snake.",
+          "visual_features": [
+            "bald head",
+            "robe-like clothing"
+          ],
+          "expected_target_role": "Use equipment to capture the snake."
+        },
+        {
+          "entity_id": "animal_01",
+          "name": "Snake",
+          "type": "animal",
+          "description": "A snake near the riverside engaged in eating a small creature.",
+          "visual_features": [
+            "coiled position",
+            "near a creature"
+          ],
+          "expected_target_role": "Subject of interaction with the characters."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nTwo figures approach a rocky riverside where a snake is eating a small creature.\n\nTarget panel description:\nThe figures capture the snake with their equipment and prepare to leave the site.\n\nPreserve the following recurring entities from the previous panel:\n1. Main Character 1: A main character approaching the snake near the riverside.. Visual features: short hair; tank top clothing. Expected role in next panel: Interact with the snake using equipment.\n2. Main Character 2: Another main character assisting in capturing the snake.. Visual features: bald head; robe-like clothing. Expected role in next panel: Use equipment to capture the snake.\n3. Snake: A snake near the riverside engaged in eating a small creature.. Visual features: coiled position; near a creature. Expected role in next panel: Subject of interaction with the characters.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The figures capture the snake with their equipment and prepare to leave the site. Keep these shared entities recognizable: Main Character 1, Main Character 2, Snake. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/014_shan_dong_min_bing_ge_ming_dou_zheng_gu_shi/_vlm_refined_strict_clips/group_010/clip_003/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    }
+  ]
+}

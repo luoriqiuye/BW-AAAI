@@ -1,0 +1,498 @@
+{
+  "book_name": "021_lian_huan_hua_wai_guo_min_jian_gu_shi",
+  "group_id": "group_001",
+  "source_group_dir": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_001",
+  "group_metadata_path": "metadata/groups/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_001.json",
+  "num_clips": 10,
+  "clips": [
+    {
+      "sample_id": "sample_001733",
+      "clip_id": "001_clip",
+      "original_clip_id": "group_001__001_clip",
+      "source_image": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_001/001_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_001/001_clip/panel_002.png",
+      "source_caption_en": "A couple examines a swaddled baby together, looking closely at it while sitting indoors.",
+      "target_caption_en": "The couple holds the baby in their hands, lifting it joyfully while looking proud.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Adult 1",
+          "type": "main_character",
+          "description": "A seated adult examining or holding a baby, depicted with cultural attire.",
+          "visual_features": [
+            "traditional hairstyle",
+            "wearing patterned robe"
+          ],
+          "expected_target_role": "Observing an infant and expressing emotions."
+        },
+        {
+          "entity_id": "char_02",
+          "name": "Adult 2",
+          "type": "main_character",
+          "description": "A seated adult involved in examining or holding a baby, in cultural attire.",
+          "visual_features": [
+            "traditional hairstyle",
+            "robe with stripes"
+          ],
+          "expected_target_role": "Joyfully engaging and interacting with the infant."
+        },
+        {
+          "entity_id": "obj_01",
+          "name": "Swaddled Baby",
+          "type": "other",
+          "description": "An infant depicted swaddled, visible as the focus of action.",
+          "visual_features": [
+            "swaddling",
+            "small figure"
+          ],
+          "expected_target_role": "Central subject being examined and held."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA couple examines a swaddled baby together, looking closely at it while sitting indoors.\n\nTarget panel description:\nThe couple holds the baby in their hands, lifting it joyfully while looking proud.\n\nPreserve the following recurring entities from the previous panel:\n1. Adult 1: A seated adult examining or holding a baby, depicted with cultural attire.. Visual features: traditional hairstyle; wearing patterned robe. Expected role in next panel: Observing an infant and expressing emotions.\n2. Adult 2: A seated adult involved in examining or holding a baby, in cultural attire.. Visual features: traditional hairstyle; robe with stripes. Expected role in next panel: Joyfully engaging and interacting with the infant.\n3. Swaddled Baby: An infant depicted swaddled, visible as the focus of action.. Visual features: swaddling; small figure. Expected role in next panel: Central subject being examined and held.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The couple holds the baby in their hands, lifting it joyfully while looking proud. Keep these shared entities recognizable: Adult 1, Adult 2, Swaddled Baby. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_001/001_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001734",
+      "clip_id": "002_clip",
+      "original_clip_id": "group_001__002_clip",
+      "source_image": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_001/002_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_001/002_clip/panel_002.png",
+      "source_caption_en": "An elder holds a tiny person on their hand, engaging in a conversation.",
+      "target_caption_en": "A couple looks at a tiny figure on one of their hands in a setting with blooming flowers.",
+      "persistent_entities": [
+        {
+          "entity_id": "supp_01",
+          "name": "Tiny person",
+          "type": "supporting_character",
+          "description": "A tiny person standing on the hand, visible to others nearby.",
+          "visual_features": [
+            "Small stature",
+            "Standing pose",
+            "Visible from close interaction"
+          ],
+          "expected_target_role": "Supporting character"
+        },
+        {
+          "entity_id": "obj_01",
+          "name": "Human hand",
+          "type": "prop",
+          "description": "A human hand holding a tiny figure.",
+          "visual_features": [
+            "Large hand",
+            "Detailed anatomical depiction",
+            "Holding posture supporting a small figure"
+          ],
+          "expected_target_role": "Prop"
+        }
+      ],
+      "entity_status": "usable_low_entity_count",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nAn elder holds a tiny person on their hand, engaging in a conversation.\n\nTarget panel description:\nA couple looks at a tiny figure on one of their hands in a setting with blooming flowers.\n\nPreserve the following recurring entities from the previous panel:\n1. Tiny person: A tiny person standing on the hand, visible to others nearby.. Visual features: Small stature; Standing pose; Visible from close interaction. Expected role in next panel: Supporting character\n2. Human hand: A human hand holding a tiny figure.. Visual features: Large hand; Detailed anatomical depiction; Holding posture supporting a small figure. Expected role in next panel: Prop\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: A couple looks at a tiny figure on one of their hands in a setting with blooming flowers. Keep these shared entities recognizable: Tiny person, Human hand. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_001/002_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": "Included entity metadata with status=usable_low_entity_count: Extraction focuses on clear entities visible across both panels."
+    },
+    {
+      "sample_id": "sample_001735",
+      "clip_id": "003_clip",
+      "original_clip_id": "group_001__003_clip",
+      "source_image": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_001/003_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_001/003_clip/panel_002.png",
+      "source_caption_en": "A man dressed in traditional garb, holding a pipe, squats by the roadside near a village scene with other people visible in the background.",
+      "target_caption_en": "The same man is seen leaning forward and pointing at a direction, with another figure, quite small relative to him, standing on his hand.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Main Character",
+          "type": "main_character",
+          "description": "A man wearing traditional clothing with a head covering, depicted as the central character in both panels.",
+          "visual_features": [
+            "traditional clothing",
+            "head covering",
+            "strong facial expressions"
+          ],
+          "expected_target_role": "primary focus"
+        },
+        {
+          "entity_id": "supp_01",
+          "name": "Small Figure",
+          "type": "supporting_character",
+          "description": "The small figure seen interacting with the main character in the second panel, represents a significant element from the first.",
+          "visual_features": [
+            "small stature",
+            "standing pose",
+            "interaction with main character"
+          ],
+          "expected_target_role": "secondary focus"
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Background Village",
+          "type": "background_entity",
+          "description": "The background structures consistent across panels, setting a stationary village scene.",
+          "visual_features": [
+            "village houses",
+            "thatched roofs",
+            "repetitive patterns"
+          ],
+          "expected_target_role": "environment continuity"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA man dressed in traditional garb, holding a pipe, squats by the roadside near a village scene with other people visible in the background.\n\nTarget panel description:\nThe same man is seen leaning forward and pointing at a direction, with another figure, quite small relative to him, standing on his hand.\n\nPreserve the following recurring entities from the previous panel:\n1. Main Character: A man wearing traditional clothing with a head covering, depicted as the central character in both panels.. Visual features: traditional clothing; head covering; strong facial expressions. Expected role in next panel: primary focus\n2. Small Figure: The small figure seen interacting with the main character in the second panel, represents a significant element from the first.. Visual features: small stature; standing pose; interaction with main character. Expected role in next panel: secondary focus\n3. Background Village: The background structures consistent across panels, setting a stationary village scene.. Visual features: village houses; thatched roofs; repetitive patterns. Expected role in next panel: environment continuity\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The same man is seen leaning forward and pointing at a direction, with another figure, quite small relative to him, standing on his hand. Keep these shared entities recognizable: Main Character, Small Figure, Background Village. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_001/003_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001736",
+      "clip_id": "004_clip",
+      "original_clip_id": "group_001__004_clip",
+      "source_image": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_001/004_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_001/004_clip/panel_002.png",
+      "source_caption_en": "A man stands at a door looking outward with a concerned expression.",
+      "target_caption_en": "A bright light reveals a small child standing before an older man in a robe.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Older Man",
+          "type": "main_character",
+          "description": "An older man wearing a traditional robe with a concerned expression.",
+          "visual_features": [
+            "wears robe",
+            "facial hair",
+            "aged appearance"
+          ],
+          "expected_target_role": "Continues as one of the central characters in the narrative and visually interacts with other entities."
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Doorway",
+          "type": "scene_landmark",
+          "description": "A doorway serving as the central passage in both scenes.",
+          "visual_features": [
+            "wooden structure",
+            "rectangular shape"
+          ],
+          "expected_target_role": "Continues to provide structural context and location coordinates."
+        }
+      ],
+      "entity_status": "usable_low_entity_count",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA man stands at a door looking outward with a concerned expression.\n\nTarget panel description:\nA bright light reveals a small child standing before an older man in a robe.\n\nPreserve the following recurring entities from the previous panel:\n1. Older Man: An older man wearing a traditional robe with a concerned expression.. Visual features: wears robe; facial hair; aged appearance. Expected role in next panel: Continues as one of the central characters in the narrative and visually interacts with other entities.\n2. Doorway: A doorway serving as the central passage in both scenes.. Visual features: wooden structure; rectangular shape. Expected role in next panel: Continues to provide structural context and location coordinates.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: A bright light reveals a small child standing before an older man in a robe. Keep these shared entities recognizable: Older Man, Doorway. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_001/004_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": "Included entity metadata with status=usable_low_entity_count: Entities were extracted by identifying clear visual features across the panels, focusing on prominent characters and items."
+    },
+    {
+      "sample_id": "sample_001737",
+      "clip_id": "005_clip",
+      "original_clip_id": "group_001__005_clip",
+      "source_image": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_001/005_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_001/005_clip/panel_002.png",
+      "source_caption_en": "A person in traditional attire gestures towards another figure holding a cloth-covered object.",
+      "target_caption_en": "A group of people in traditional costumes observe a small figure interacting with the scene.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Traditionally-dressed person",
+          "type": "main_character",
+          "description": "A person wearing traditional costume who appears prominently in both panels.",
+          "visual_features": [
+            "traditional attire",
+            "hair adorned",
+            "gesturing"
+          ],
+          "expected_target_role": "main participant in the scene"
+        },
+        {
+          "entity_id": "supp_01",
+          "name": "Small figure",
+          "type": "supporting_character",
+          "description": "A small figure engaging actively with the scene, visible in both panels.",
+          "visual_features": [
+            "small build",
+            "holding object",
+            "traditional garments"
+          ],
+          "expected_target_role": "small interacting character"
+        },
+        {
+          "entity_id": "obj_01",
+          "name": "Cloth-covered object",
+          "type": "prop",
+          "description": "A covered object held by the small figure, appearing in both panels.",
+          "visual_features": [
+            "rectangular shape",
+            "covered with cloth",
+            "hand-held"
+          ],
+          "expected_target_role": "cultural artifact or centerpiece"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA person in traditional attire gestures towards another figure holding a cloth-covered object.\n\nTarget panel description:\nA group of people in traditional costumes observe a small figure interacting with the scene.\n\nPreserve the following recurring entities from the previous panel:\n1. Traditionally-dressed person: A person wearing traditional costume who appears prominently in both panels.. Visual features: traditional attire; hair adorned; gesturing. Expected role in next panel: main participant in the scene\n2. Small figure: A small figure engaging actively with the scene, visible in both panels.. Visual features: small build; holding object; traditional garments. Expected role in next panel: small interacting character\n3. Cloth-covered object: A covered object held by the small figure, appearing in both panels.. Visual features: rectangular shape; covered with cloth; hand-held. Expected role in next panel: cultural artifact or centerpiece\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: A group of people in traditional costumes observe a small figure interacting with the scene. Keep these shared entities recognizable: Traditionally-dressed person, Small figure, Cloth-covered object. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_001/005_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001738",
+      "clip_id": "006_clip",
+      "original_clip_id": "group_001__006_clip",
+      "source_image": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_001/006_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_001/006_clip/panel_002.png",
+      "source_caption_en": "Three figures hide partially within tall grass while observing a distant individual and discussing among themselves.",
+      "target_caption_en": "One of the figures moves to lie down, positioning themselves further into the tall grass for concealment.",
+      "persistent_entities": [
+        {
+          "entity_id": "supp_01",
+          "name": "Human figure with distinctive striped shirt",
+          "type": "supporting_character",
+          "description": "A human-like figure wearing a striped shirt, partially visible among the grass.",
+          "visual_features": [
+            "striped shirt",
+            "distinct head feature"
+          ],
+          "expected_target_role": "A persistent background observer."
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Tall grass",
+          "type": "background_entity",
+          "description": "Overgrown grass that provides a hiding place for the characters.",
+          "visual_features": [
+            "tall dense structure",
+            "covering characters"
+          ],
+          "expected_target_role": "Setting element used for concealment."
+        },
+        {
+          "entity_id": "supp_02",
+          "name": "Pointed-towards figure",
+          "type": "supporting_character",
+          "description": "A small and distant figure noticeable in the landscape.",
+          "visual_features": [
+            "distant",
+            "small proportions"
+          ],
+          "expected_target_role": "Potentially being observed by the other figures."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nThree figures hide partially within tall grass while observing a distant individual and discussing among themselves.\n\nTarget panel description:\nOne of the figures moves to lie down, positioning themselves further into the tall grass for concealment.\n\nPreserve the following recurring entities from the previous panel:\n1. Human figure with distinctive striped shirt: A human-like figure wearing a striped shirt, partially visible among the grass.. Visual features: striped shirt; distinct head feature. Expected role in next panel: A persistent background observer.\n2. Tall grass: Overgrown grass that provides a hiding place for the characters.. Visual features: tall dense structure; covering characters. Expected role in next panel: Setting element used for concealment.\n3. Pointed-towards figure: A small and distant figure noticeable in the landscape.. Visual features: distant; small proportions. Expected role in next panel: Potentially being observed by the other figures.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: One of the figures moves to lie down, positioning themselves further into the tall grass for concealment. Keep these shared entities recognizable: Human figure with distinctive striped shirt, Tall grass, Pointed-towards figure. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_001/006_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001739",
+      "clip_id": "007_clip",
+      "original_clip_id": "group_001__007_clip",
+      "source_image": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_001/007_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_001/007_clip/panel_002.png",
+      "source_caption_en": "A person lying in tall grass is startled by another individual and raises their hands defensively.",
+      "target_caption_en": "The startled person reacts by covering their face, while the other figure moves closer in the grass.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Startled individual",
+          "type": "main_character",
+          "description": "A startled person lying on the ground in the tall grass, raising their hands in panel 1 and covering their face in panel 2.",
+          "visual_features": [
+            "Person lying on ground",
+            "Raised hands covering face",
+            "Short hair"
+          ],
+          "expected_target_role": "Continue being startled and reacting to the other figure."
+        },
+        {
+          "entity_id": "supp_01",
+          "name": "Approaching figure",
+          "type": "supporting_character",
+          "description": "A figure moving closer in the tall grass, with flowing hair and distinctive gestures.",
+          "visual_features": [
+            "Flowing hair",
+            "Tall stature",
+            "Moving forward"
+          ],
+          "expected_target_role": "Continuing their approach and interacting closely with the startled person."
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Tall grass",
+          "type": "scene_landmark",
+          "description": "Tall grass that obscures and surrounds the characters in both panels.",
+          "visual_features": [
+            "Overgrown plants",
+            "Grassy environment"
+          ],
+          "expected_target_role": "Provide consistent background and environmental context."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA person lying in tall grass is startled by another individual and raises their hands defensively.\n\nTarget panel description:\nThe startled person reacts by covering their face, while the other figure moves closer in the grass.\n\nPreserve the following recurring entities from the previous panel:\n1. Startled individual: A startled person lying on the ground in the tall grass, raising their hands in panel 1 and covering their face in panel 2.. Visual features: Person lying on ground; Raised hands covering face; Short hair. Expected role in next panel: Continue being startled and reacting to the other figure.\n2. Approaching figure: A figure moving closer in the tall grass, with flowing hair and distinctive gestures.. Visual features: Flowing hair; Tall stature; Moving forward. Expected role in next panel: Continuing their approach and interacting closely with the startled person.\n3. Tall grass: Tall grass that obscures and surrounds the characters in both panels.. Visual features: Overgrown plants; Grassy environment. Expected role in next panel: Provide consistent background and environmental context.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The startled person reacts by covering their face, while the other figure moves closer in the grass. Keep these shared entities recognizable: Startled individual, Approaching figure, Tall grass. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_001/007_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001740",
+      "clip_id": "008_clip",
+      "original_clip_id": "group_001__008_clip",
+      "source_image": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_001/008_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_001/008_clip/panel_002.png",
+      "source_caption_en": "A figure leaps energetically through tall grass, approaching another in a striped outfit.",
+      "target_caption_en": "Two figures wrestle amidst tall grass, displaying intense movement.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Figure in striped outfit",
+          "type": "main_character",
+          "description": "Figure recognizable for wearing striped clothing and involved in the action scenes.",
+          "visual_features": [
+            "striped outfit",
+            "dynamic posture"
+          ],
+          "expected_target_role": "supporting_character"
+        },
+        {
+          "entity_id": "supp_01",
+          "name": "Figure in plain outfit",
+          "type": "supporting_character",
+          "description": "Figure making energetic gestures while interacting with other entity.",
+          "visual_features": [
+            "plain outfit",
+            "energetic movement"
+          ],
+          "expected_target_role": "main_character"
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Tall grass environment",
+          "type": "scene_landmark",
+          "description": "Tall grass framing the scene, essential to the environment.",
+          "visual_features": [
+            "dense tall grass",
+            "occupies background"
+          ],
+          "expected_target_role": "background_entity"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA figure leaps energetically through tall grass, approaching another in a striped outfit.\n\nTarget panel description:\nTwo figures wrestle amidst tall grass, displaying intense movement.\n\nPreserve the following recurring entities from the previous panel:\n1. Figure in striped outfit: Figure recognizable for wearing striped clothing and involved in the action scenes.. Visual features: striped outfit; dynamic posture. Expected role in next panel: supporting_character\n2. Figure in plain outfit: Figure making energetic gestures while interacting with other entity.. Visual features: plain outfit; energetic movement. Expected role in next panel: main_character\n3. Tall grass environment: Tall grass framing the scene, essential to the environment.. Visual features: dense tall grass; occupies background. Expected role in next panel: background_entity\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: Two figures wrestle amidst tall grass, displaying intense movement. Keep these shared entities recognizable: Figure in striped outfit, Figure in plain outfit, Tall grass environment. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_001/008_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001741",
+      "clip_id": "009_clip",
+      "original_clip_id": "group_001__009_clip",
+      "source_image": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_001/009_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_001/009_clip/panel_002.png",
+      "source_caption_en": "The child is running through a bamboo forest holding an object in their hand.",
+      "target_caption_en": "The child hands the object to a woman and converses with her.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Child",
+          "type": "main_character",
+          "description": "A young character with traditional hairstyle wearing a robe visible in both panels.",
+          "visual_features": [
+            "small stature",
+            "traditional hairstyle",
+            "light robe attire"
+          ],
+          "expected_target_role": "primary focus interacting with another character"
+        },
+        {
+          "entity_id": "obj_01",
+          "name": "Object in hand",
+          "type": "prop",
+          "description": "An object being held and later handed over by the child visible in both panels.",
+          "visual_features": [
+            "elongated shape",
+            "visible held position"
+          ],
+          "expected_target_role": "focus as an action element between characters"
+        }
+      ],
+      "entity_status": "usable_low_entity_count",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nThe child is running through a bamboo forest holding an object in their hand.\n\nTarget panel description:\nThe child hands the object to a woman and converses with her.\n\nPreserve the following recurring entities from the previous panel:\n1. Child: A young character with traditional hairstyle wearing a robe visible in both panels.. Visual features: small stature; traditional hairstyle; light robe attire. Expected role in next panel: primary focus interacting with another character\n2. Object in hand: An object being held and later handed over by the child visible in both panels.. Visual features: elongated shape; visible held position. Expected role in next panel: focus as an action element between characters\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The child hands the object to a woman and converses with her. Keep these shared entities recognizable: Child, Object in hand. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_001/009_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": "Included entity metadata with status=usable_low_entity_count: Sequential panels contain consistent main entities aiding in evaluating visual content coherence."
+    },
+    {
+      "sample_id": "sample_001742",
+      "clip_id": "010_clip",
+      "original_clip_id": "group_001__010_clip",
+      "source_image": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_001/010_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_001/010_clip/panel_002.png",
+      "source_caption_en": "In a room with an open window, three figures are present; one figure is seated and holding a scroll, while the other two are standing and observing.",
+      "target_caption_en": "A man and a woman embrace against a radiant backdrop with birds flying in the sky.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "left-standing figure",
+          "type": "main_character",
+          "description": "The figure standing on the left side, characterized by traditional attire and a prominent hairstyle, and actively participating in both scenes.",
+          "visual_features": [
+            "robe",
+            "topknot hairstyle",
+            "sleeveless overgarment"
+          ],
+          "expected_target_role": "main figure in narrative progression"
+        },
+        {
+          "entity_id": "char_02",
+          "name": "right-standing figure",
+          "type": "main_character",
+          "description": "The female figure on the right side, represented with distinct traditional attire and headgear, prominent in both panels.",
+          "visual_features": [
+            "kimono-style outfit",
+            "decorative hair accessories"
+          ],
+          "expected_target_role": "main figure in narrative progression"
+        }
+      ],
+      "entity_status": "usable_low_entity_count",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nIn a room with an open window, three figures are present; one figure is seated and holding a scroll, while the other two are standing and observing.\n\nTarget panel description:\nA man and a woman embrace against a radiant backdrop with birds flying in the sky.\n\nPreserve the following recurring entities from the previous panel:\n1. left-standing figure: The figure standing on the left side, characterized by traditional attire and a prominent hairstyle, and actively participating in both scenes.. Visual features: robe; topknot hairstyle; sleeveless overgarment. Expected role in next panel: main figure in narrative progression\n2. right-standing figure: The female figure on the right side, represented with distinct traditional attire and headgear, prominent in both panels.. Visual features: kimono-style outfit; decorative hair accessories. Expected role in next panel: main figure in narrative progression\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: A man and a woman embrace against a radiant backdrop with birds flying in the sky. Keep these shared entities recognizable: left-standing figure, right-standing figure. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_001/010_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": "Included entity metadata with status=usable_low_entity_count: The change in the visual focus and composition between the panels suggests significant scene progression. Persistent entities are identified when visually consistent."
+    }
+  ]
+}

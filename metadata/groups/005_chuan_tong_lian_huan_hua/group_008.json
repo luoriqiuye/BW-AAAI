@@ -1,0 +1,156 @@
+{
+  "book_name": "005_chuan_tong_lian_huan_hua",
+  "group_id": "group_008",
+  "source_group_dir": "split_clip_data/005_chuan_tong_lian_huan_hua/group_008",
+  "group_metadata_path": "metadata/groups/005_chuan_tong_lian_huan_hua/group_008.json",
+  "num_clips": 3,
+  "clips": [
+    {
+      "sample_id": "sample_000399",
+      "clip_id": "001_clip",
+      "original_clip_id": "group_008__001_clip",
+      "source_image": "split_clip_data/005_chuan_tong_lian_huan_hua/group_008/001_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/005_chuan_tong_lian_huan_hua/group_008/001_clip/panel_002.png",
+      "source_caption_en": "A seated man with a braided hairstyle looks out onto a peaceful riverside with boats and foliage, next to a wooden post and a bundle.",
+      "target_caption_en": "The man remains seated by the riverside, appearing contemplative as the tranquil scenery surrounds him.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Seated Man",
+          "type": "main_character",
+          "description": "A man seated with a braided hairstyle, wearing traditional attire.",
+          "visual_features": [
+            "traditional attire",
+            "braided hairstyle",
+            "seated posture"
+          ],
+          "expected_target_role": "main visible character in the scene"
+        },
+        {
+          "entity_id": "obj_01",
+          "name": "Wooden Post",
+          "type": "prop",
+          "description": "A small wooden post located near the seated man.",
+          "visual_features": [
+            "wooden structure",
+            "upright post"
+          ],
+          "expected_target_role": "structural element near the man"
+        },
+        {
+          "entity_id": "obj_02",
+          "name": "Bundle",
+          "type": "prop",
+          "description": "A bundle tied together, located beside the seated man.",
+          "visual_features": [
+            "wrapped and tied",
+            "small size",
+            "located next to the man"
+          ],
+          "expected_target_role": "man's belonging or equipment"
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Riverside Scene",
+          "type": "background_entity",
+          "description": "A quiet riverside area with foliage and a small boat visible.",
+          "visual_features": [
+            "water",
+            "boat",
+            "foliage"
+          ],
+          "expected_target_role": "scenic background feature providing context"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA seated man with a braided hairstyle looks out onto a peaceful riverside with boats and foliage, next to a wooden post and a bundle.\n\nTarget panel description:\nThe man remains seated by the riverside, appearing contemplative as the tranquil scenery surrounds him.\n\nPreserve the following recurring entities from the previous panel:\n1. Seated Man: A man seated with a braided hairstyle, wearing traditional attire.. Visual features: traditional attire; braided hairstyle; seated posture. Expected role in next panel: main visible character in the scene\n2. Wooden Post: A small wooden post located near the seated man.. Visual features: wooden structure; upright post. Expected role in next panel: structural element near the man\n3. Bundle: A bundle tied together, located beside the seated man.. Visual features: wrapped and tied; small size; located next to the man. Expected role in next panel: man's belonging or equipment\n4. Riverside Scene: A quiet riverside area with foliage and a small boat visible.. Visual features: water; boat; foliage. Expected role in next panel: scenic background feature providing context\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The man remains seated by the riverside, appearing contemplative as the tranquil scenery surrounds him. Keep these shared entities recognizable: Seated Man, Wooden Post, Bundle, Riverside Scene. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/005_chuan_tong_lian_huan_hua/group_008/001_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_000400",
+      "clip_id": "002_clip",
+      "original_clip_id": "group_008__002_clip",
+      "source_image": "split_clip_data/005_chuan_tong_lian_huan_hua/group_008/002_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/005_chuan_tong_lian_huan_hua/group_008/002_clip/panel_002.png",
+      "source_caption_en": "A village nestled amidst a mountainous landscape with tall trees and rocky terrain.",
+      "target_caption_en": "Villagers carrying heavy baskets and barrels walk along a forested path.",
+      "persistent_entities": [
+        {
+          "entity_id": "bg_01",
+          "name": "mountains",
+          "type": "scene_landmark",
+          "description": "A series of mountains forming a backdrop.",
+          "visual_features": [
+            "rocky",
+            "high peaks"
+          ],
+          "expected_target_role": "Backdrops part of the scene composition"
+        },
+        {
+          "entity_id": "bg_02",
+          "name": "tall trees",
+          "type": "background_entity",
+          "description": "Cluster of trees surrounding the forested path.",
+          "visual_features": [
+            "dense foliage",
+            "tall trunks"
+          ],
+          "expected_target_role": "Provide setting context for characters and action"
+        }
+      ],
+      "entity_status": "usable_low_entity_count",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA village nestled amidst a mountainous landscape with tall trees and rocky terrain.\n\nTarget panel description:\nVillagers carrying heavy baskets and barrels walk along a forested path.\n\nPreserve the following recurring entities from the previous panel:\n1. mountains: A series of mountains forming a backdrop.. Visual features: rocky; high peaks. Expected role in next panel: Backdrops part of the scene composition\n2. tall trees: Cluster of trees surrounding the forested path.. Visual features: dense foliage; tall trunks. Expected role in next panel: Provide setting context for characters and action\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: Villagers carrying heavy baskets and barrels walk along a forested path. Keep these shared entities recognizable: mountains, tall trees. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/005_chuan_tong_lian_huan_hua/group_008/002_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": "Included entity metadata with status=usable_low_entity_count: Entities persist through both panels but may emphasize slightly differing perspectives."
+    },
+    {
+      "sample_id": "sample_000402",
+      "clip_id": "004_clip",
+      "original_clip_id": "group_008__004_clip",
+      "source_image": "split_clip_data/005_chuan_tong_lian_huan_hua/group_008/004_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/005_chuan_tong_lian_huan_hua/group_008/004_clip/panel_002.png",
+      "source_caption_en": "Three travelers proceed along a path in a mountainous landscape.",
+      "target_caption_en": "A man in chains is seated on the ground while two standing individuals engage with him.",
+      "persistent_entities": [
+        {
+          "entity_id": "grp_01",
+          "name": "Group of two standing travelers",
+          "type": "crowd",
+          "description": "Two main travelers, joint presence recognizable, standing towards the right of each panel scene.",
+          "visual_features": [
+            "visible positional walking stances toward paths in greenery.",
+            "Common visibly joint upheld group pair posture."
+          ],
+          "expected_target_role": "supporting_character"
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Landmark Tree marker strong large per figure navigating locality",
+          "type": "background_entity",
+          "description": "Natural scenery consistent includes large barren tree mostly left panel foreground but continues consistency path toward figure travels.",
+          "visual_features": [
+            "Smooth skyline recess slope remains  in tree position leading visual location paths."
+          ],
+          "expected_target_role": "scene_landmark"
+        }
+      ],
+      "entity_status": "usable_low_entity_count",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nThree travelers proceed along a path in a mountainous landscape.\n\nTarget panel description:\nA man in chains is seated on the ground while two standing individuals engage with him.\n\nPreserve the following recurring entities from the previous panel:\n1. Group of two standing travelers: Two main travelers, joint presence recognizable, standing towards the right of each panel scene.. Visual features: visible positional walking stances toward paths in greenery.; Common visibly joint upheld group pair posture.. Expected role in next panel: supporting_character\n2. Landmark Tree marker strong large per figure navigating locality: Natural scenery consistent includes large barren tree mostly left panel foreground but continues consistency path toward figure travels.. Visual features: Smooth skyline recess slope remains  in tree position leading visual location paths.. Expected role in next panel: scene_landmark\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: A man in chains is seated on the ground while two standing individuals engage with him. Keep these shared entities recognizable: Group of two standing travelers, Landmark Tree marker strong large per figure navigating locality. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/005_chuan_tong_lian_huan_hua/group_008/004_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": "Included entity metadata with status=usable_low_entity_count: Three persistent entities clearly connect the panels."
+    }
+  ]
+}

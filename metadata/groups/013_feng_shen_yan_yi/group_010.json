@@ -1,0 +1,709 @@
+{
+  "book_name": "013_feng_shen_yan_yi",
+  "group_id": "group_010",
+  "source_group_dir": "split_clip_data/013_feng_shen_yan_yi/_vlm_refined_strict_clips/group_010",
+  "group_metadata_path": "metadata/groups/013_feng_shen_yan_yi/group_010.json",
+  "num_clips": 13,
+  "clips": [
+    {
+      "sample_id": "sample_001134",
+      "clip_id": "clip_001",
+      "original_clip_id": "group_010__clip_001",
+      "source_image": "split_clip_data/013_feng_shen_yan_yi/_vlm_refined_strict_clips/group_010/clip_001/panel_001.png",
+      "target_reference_image": "split_clip_data/013_feng_shen_yan_yi/_vlm_refined_strict_clips/group_010/clip_001/panel_002.png",
+      "source_caption_en": "A dragon rises from a whirlpool as a human figure stands nearby holding a staff.",
+      "target_caption_en": "The dragon reveals its full form, surrounded by swirling water, while the figure pulls on a rope.",
+      "persistent_entities": [
+        {
+          "entity_id": "animal_01",
+          "name": "Dragon",
+          "type": "animal",
+          "description": "A large serpentine dragon rising from and interacting with a swirling whirlpool.",
+          "visual_features": [
+            "serpentine body",
+            "scales",
+            "whirlpool context"
+          ],
+          "expected_target_role": "main_character"
+        },
+        {
+          "entity_id": "char_01",
+          "name": "Human figure",
+          "type": "main_character",
+          "description": "A human figure appearing near the dragon, interacting with it in both panels.",
+          "visual_features": [
+            "holding a pole",
+            "standing near or interacting with the dragon"
+          ],
+          "expected_target_role": "main_character"
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Whirlpool",
+          "type": "scene_landmark",
+          "description": "A significant whirlpool dynamic in both panels, representing a key environmental feature.",
+          "visual_features": [
+            "circular pattern of water",
+            "surrounding and dynamic"
+          ],
+          "expected_target_role": "scene_landmark"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA dragon rises from a whirlpool as a human figure stands nearby holding a staff.\n\nTarget panel description:\nThe dragon reveals its full form, surrounded by swirling water, while the figure pulls on a rope.\n\nPreserve the following recurring entities from the previous panel:\n1. Dragon: A large serpentine dragon rising from and interacting with a swirling whirlpool.. Visual features: serpentine body; scales; whirlpool context. Expected role in next panel: main_character\n2. Human figure: A human figure appearing near the dragon, interacting with it in both panels.. Visual features: holding a pole; standing near or interacting with the dragon. Expected role in next panel: main_character\n3. Whirlpool: A significant whirlpool dynamic in both panels, representing a key environmental feature.. Visual features: circular pattern of water; surrounding and dynamic. Expected role in next panel: scene_landmark\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The dragon reveals its full form, surrounded by swirling water, while the figure pulls on a rope. Keep these shared entities recognizable: Dragon, Human figure, Whirlpool. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/013_feng_shen_yan_yi/_vlm_refined_strict_clips/group_010/clip_001/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001135",
+      "clip_id": "clip_002",
+      "original_clip_id": "group_010__clip_002",
+      "source_image": "split_clip_data/013_feng_shen_yan_yi/_vlm_refined_strict_clips/group_010/clip_002/panel_001.png",
+      "target_reference_image": "split_clip_data/013_feng_shen_yan_yi/_vlm_refined_strict_clips/group_010/clip_002/panel_002.png",
+      "source_caption_en": "The person grasps onto the neck of a dragon as it moves through the air.",
+      "target_caption_en": "The dragon flicks its tail while the person maintains their position.",
+      "persistent_entities": [
+        {
+          "entity_id": "animal_01",
+          "name": "Dragon",
+          "type": "animal",
+          "description": "A large, mythical dragon that spans across the panel with visible head, scales, and a winding tail.",
+          "visual_features": [
+            "scaled body",
+            "long tail",
+            "horns"
+          ],
+          "expected_target_role": "Primary entity dominating the panels"
+        },
+        {
+          "entity_id": "char_01",
+          "name": "Person",
+          "type": "main_character",
+          "description": "The human figure holding onto the dragon, central to the scene.",
+          "visual_features": [
+            "human figure",
+            "grasping action"
+          ],
+          "expected_target_role": "Human character interacting with the dragon"
+        }
+      ],
+      "entity_status": "usable_low_entity_count",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nThe person grasps onto the neck of a dragon as it moves through the air.\n\nTarget panel description:\nThe dragon flicks its tail while the person maintains their position.\n\nPreserve the following recurring entities from the previous panel:\n1. Dragon: A large, mythical dragon that spans across the panel with visible head, scales, and a winding tail.. Visual features: scaled body; long tail; horns. Expected role in next panel: Primary entity dominating the panels\n2. Person: The human figure holding onto the dragon, central to the scene.. Visual features: human figure; grasping action. Expected role in next panel: Human character interacting with the dragon\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The dragon flicks its tail while the person maintains their position. Keep these shared entities recognizable: Dragon, Person. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/013_feng_shen_yan_yi/_vlm_refined_strict_clips/group_010/clip_002/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": "Included entity metadata with status=usable_low_entity_count: Fewer than 3 persistent entities were extracted."
+    },
+    {
+      "sample_id": "sample_001136",
+      "clip_id": "clip_003",
+      "original_clip_id": "group_010__clip_003",
+      "source_image": "split_clip_data/013_feng_shen_yan_yi/_vlm_refined_strict_clips/group_010/clip_003/panel_001.png",
+      "target_reference_image": "split_clip_data/013_feng_shen_yan_yi/_vlm_refined_strict_clips/group_010/clip_003/panel_002.png",
+      "source_caption_en": "A group of soldiers stand in formation while a figure approaches beside ceremonial objects emitting smoke.",
+      "target_caption_en": "Two figures are in an intense dialog near ceremonial objects emitting smoke, with one gesturing accusingly at the other.",
+      "persistent_entities": [
+        {
+          "entity_id": "obj_01",
+          "name": "Ceremonial Vessel",
+          "type": "prop",
+          "description": "A ceremonial smoking vessel positioned prominently in the scene.",
+          "visual_features": [
+            "emitting smoke",
+            "engraved motifs",
+            "rounded form"
+          ],
+          "expected_target_role": "prop"
+        },
+        {
+          "entity_id": "char_01",
+          "name": "Leading Figure",
+          "type": "main_character",
+          "description": "An approaching figure engaging in the dialog in the second panel.",
+          "visual_features": [
+            "long robe",
+            "gesturing posture",
+            "complex hairstyle"
+          ],
+          "expected_target_role": "main_character"
+        },
+        {
+          "entity_id": "char_02",
+          "name": "Confrontational Figure",
+          "type": "main_character",
+          "description": "A secondary standing figure in dialog confrontation.",
+          "visual_features": [
+            "ornate attire",
+            "pointed gesture",
+            "complex sleeves"
+          ],
+          "expected_target_role": "main_character"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA group of soldiers stand in formation while a figure approaches beside ceremonial objects emitting smoke.\n\nTarget panel description:\nTwo figures are in an intense dialog near ceremonial objects emitting smoke, with one gesturing accusingly at the other.\n\nPreserve the following recurring entities from the previous panel:\n1. Ceremonial Vessel: A ceremonial smoking vessel positioned prominently in the scene.. Visual features: emitting smoke; engraved motifs; rounded form. Expected role in next panel: prop\n2. Leading Figure: An approaching figure engaging in the dialog in the second panel.. Visual features: long robe; gesturing posture; complex hairstyle. Expected role in next panel: main_character\n3. Confrontational Figure: A secondary standing figure in dialog confrontation.. Visual features: ornate attire; pointed gesture; complex sleeves. Expected role in next panel: main_character\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: Two figures are in an intense dialog near ceremonial objects emitting smoke, with one gesturing accusingly at the other. Keep these shared entities recognizable: Ceremonial Vessel, Leading Figure, Confrontational Figure. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/013_feng_shen_yan_yi/_vlm_refined_strict_clips/group_010/clip_003/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001137",
+      "clip_id": "clip_004",
+      "original_clip_id": "group_010__clip_004",
+      "source_image": "split_clip_data/013_feng_shen_yan_yi/_vlm_refined_strict_clips/group_010/clip_004/panel_001.png",
+      "target_reference_image": "split_clip_data/013_feng_shen_yan_yi/_vlm_refined_strict_clips/group_010/clip_004/panel_002.png",
+      "source_caption_en": "The figure gestures animatedly at another, holding a long sash-like object in an outdoor setting.",
+      "target_caption_en": "The figure hands over the sash-like object to someone, who inspects it while others observe in what appears to be a camp.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Main figure with ornate clothing",
+          "type": "main_character",
+          "description": "The prominent figure appearing actively involved in the interaction, wearing structured attire typical of their setting.",
+          "visual_features": [
+            "decorative attire",
+            "gesturing or interacting"
+          ],
+          "expected_target_role": "main_character in the action"
+        },
+        {
+          "entity_id": "supp_01",
+          "name": "Person receiving the sash-like object",
+          "type": "supporting_character",
+          "description": "A figure positioned to receive or hold items handed to them, with plain clothing.",
+          "visual_features": [
+            "simple attire",
+            "receiving items"
+          ],
+          "expected_target_role": "recipient of the object in the target panel"
+        },
+        {
+          "entity_id": "obj_01",
+          "name": "Long sash-like object",
+          "type": "prop",
+          "description": "The item prominently handled, elongated and resembling a sash or similar object.",
+          "visual_features": [
+            "elongated appearance",
+            "interaction"
+          ],
+          "expected_target_role": "item of interaction"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nThe figure gestures animatedly at another, holding a long sash-like object in an outdoor setting.\n\nTarget panel description:\nThe figure hands over the sash-like object to someone, who inspects it while others observe in what appears to be a camp.\n\nPreserve the following recurring entities from the previous panel:\n1. Main figure with ornate clothing: The prominent figure appearing actively involved in the interaction, wearing structured attire typical of their setting.. Visual features: decorative attire; gesturing or interacting. Expected role in next panel: main_character in the action\n2. Person receiving the sash-like object: A figure positioned to receive or hold items handed to them, with plain clothing.. Visual features: simple attire; receiving items. Expected role in next panel: recipient of the object in the target panel\n3. Long sash-like object: The item prominently handled, elongated and resembling a sash or similar object.. Visual features: elongated appearance; interaction. Expected role in next panel: item of interaction\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The figure hands over the sash-like object to someone, who inspects it while others observe in what appears to be a camp. Keep these shared entities recognizable: Main figure with ornate clothing, Person receiving the sash-like object, Long sash-like object. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/013_feng_shen_yan_yi/_vlm_refined_strict_clips/group_010/clip_004/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001138",
+      "clip_id": "clip_005",
+      "original_clip_id": "group_010__clip_005",
+      "source_image": "split_clip_data/013_feng_shen_yan_yi/_vlm_refined_strict_clips/group_010/clip_005/panel_001.png",
+      "target_reference_image": "split_clip_data/013_feng_shen_yan_yi/_vlm_refined_strict_clips/group_010/clip_005/panel_002.png",
+      "source_caption_en": "An elderly figure sits on a floating platform while a young boy kneels before him in reverence.",
+      "target_caption_en": "The seated elder speaks kindly to the standing boy, showing trust and understanding.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Elderly Figure",
+          "type": "main_character",
+          "description": "An elderly individual seated in a dignified posture, wearing a flowing robe.",
+          "visual_features": [
+            "elderly appearance",
+            "seated posture",
+            "visible facial features",
+            "flowing robe"
+          ],
+          "expected_target_role": "main sage figure"
+        },
+        {
+          "entity_id": "supp_01",
+          "name": "Young Boy",
+          "type": "supporting_character",
+          "description": "A young boy interacting respectfully with the elderly figure.",
+          "visual_features": [
+            "youthful appearance",
+            "upright or kneeling posture",
+            "visible hair tied in a small bun"
+          ],
+          "expected_target_role": "central junior figure"
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Platform",
+          "type": "scene_landmark",
+          "description": "A distinctive elevated platform, seemingly floating.",
+          "visual_features": [
+            "platform floating",
+            "mottled texture",
+            "distinct root-like base"
+          ],
+          "expected_target_role": "floating structure for characters"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nAn elderly figure sits on a floating platform while a young boy kneels before him in reverence.\n\nTarget panel description:\nThe seated elder speaks kindly to the standing boy, showing trust and understanding.\n\nPreserve the following recurring entities from the previous panel:\n1. Elderly Figure: An elderly individual seated in a dignified posture, wearing a flowing robe.. Visual features: elderly appearance; seated posture; visible facial features; flowing robe. Expected role in next panel: main sage figure\n2. Young Boy: A young boy interacting respectfully with the elderly figure.. Visual features: youthful appearance; upright or kneeling posture; visible hair tied in a small bun. Expected role in next panel: central junior figure\n3. Platform: A distinctive elevated platform, seemingly floating.. Visual features: platform floating; mottled texture; distinct root-like base. Expected role in next panel: floating structure for characters\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The seated elder speaks kindly to the standing boy, showing trust and understanding. Keep these shared entities recognizable: Elderly Figure, Young Boy, Platform. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/013_feng_shen_yan_yi/_vlm_refined_strict_clips/group_010/clip_005/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001139",
+      "clip_id": "clip_006",
+      "original_clip_id": "group_010__clip_006",
+      "source_image": "split_clip_data/013_feng_shen_yan_yi/_vlm_refined_strict_clips/group_010/clip_006/panel_001.png",
+      "target_reference_image": "split_clip_data/013_feng_shen_yan_yi/_vlm_refined_strict_clips/group_010/clip_006/panel_002.png",
+      "source_caption_en": "A figure stands on a cloud pathway approaching a palace surrounded by celestial scenery.",
+      "target_caption_en": "An ornate celestial figure confronts the character on the cloud pathway outside the palace.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Central Figure",
+          "type": "main_character",
+          "description": "This figure is depicted standing on the cloud pathway, likely the protagonist of the narrative.",
+          "visual_features": [
+            "Standing posture",
+            "Garment details"
+          ],
+          "expected_target_role": "Confronted figure"
+        },
+        {
+          "entity_id": "building_01",
+          "name": "Celestial Palace",
+          "type": "building",
+          "description": "This palace serves as a central landmark in the celestial environment.",
+          "visual_features": [
+            "Ornate design",
+            "Clouds around the base"
+          ],
+          "expected_target_role": "Background symbolism"
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Cloud Pathway",
+          "type": "scene_landmark",
+          "description": "The cloud pathway extends toward the palace and is used for traversal.",
+          "visual_features": [
+            "Wispy structure",
+            "Repeating patterns"
+          ],
+          "expected_target_role": "Shared traversal route"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA figure stands on a cloud pathway approaching a palace surrounded by celestial scenery.\n\nTarget panel description:\nAn ornate celestial figure confronts the character on the cloud pathway outside the palace.\n\nPreserve the following recurring entities from the previous panel:\n1. Central Figure: This figure is depicted standing on the cloud pathway, likely the protagonist of the narrative.. Visual features: Standing posture; Garment details. Expected role in next panel: Confronted figure\n2. Celestial Palace: This palace serves as a central landmark in the celestial environment.. Visual features: Ornate design; Clouds around the base. Expected role in next panel: Background symbolism\n3. Cloud Pathway: The cloud pathway extends toward the palace and is used for traversal.. Visual features: Wispy structure; Repeating patterns. Expected role in next panel: Shared traversal route\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: An ornate celestial figure confronts the character on the cloud pathway outside the palace. Keep these shared entities recognizable: Central Figure, Celestial Palace, Cloud Pathway. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/013_feng_shen_yan_yi/_vlm_refined_strict_clips/group_010/clip_006/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001140",
+      "clip_id": "clip_007",
+      "original_clip_id": "group_010__clip_007",
+      "source_image": "split_clip_data/013_feng_shen_yan_yi/_vlm_refined_strict_clips/group_010/clip_007/panel_001.png",
+      "target_reference_image": "split_clip_data/013_feng_shen_yan_yi/_vlm_refined_strict_clips/group_010/clip_007/panel_002.png",
+      "source_caption_en": "Seated individuals converse while attendants stand nearby with trays and cups.",
+      "target_caption_en": "Another character approaches, raising a hand as the individuals continue their discussion with the attendants present.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Seated individual",
+          "type": "main_character",
+          "description": "An individual dressed in traditional clothing, seated on a comfortable seat",
+          "visual_features": [
+            "sitting posture",
+            "traditional attire",
+            "hair styled upward"
+          ],
+          "expected_target_role": "Main character present in both panels"
+        },
+        {
+          "entity_id": "supp_01",
+          "name": "Standing attendant with tray",
+          "type": "supporting_character",
+          "description": "Attendant standing near the primary individuals, holding a tray with objects",
+          "visual_features": [
+            "standing posture",
+            "holding a tray with objects",
+            "traditional attire"
+          ],
+          "expected_target_role": "Supporting role in serving as an attendant"
+        },
+        {
+          "entity_id": "obj_01",
+          "name": "Cushioned seat",
+          "type": "prop",
+          "description": "A detailed, cushioned seat upon which the main character is located",
+          "visual_features": [
+            "rectangular structure",
+            "intricate patterns"
+          ],
+          "expected_target_role": "Furniture used by the main character"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nSeated individuals converse while attendants stand nearby with trays and cups.\n\nTarget panel description:\nAnother character approaches, raising a hand as the individuals continue their discussion with the attendants present.\n\nPreserve the following recurring entities from the previous panel:\n1. Seated individual: An individual dressed in traditional clothing, seated on a comfortable seat. Visual features: sitting posture; traditional attire; hair styled upward. Expected role in next panel: Main character present in both panels\n2. Standing attendant with tray: Attendant standing near the primary individuals, holding a tray with objects. Visual features: standing posture; holding a tray with objects; traditional attire. Expected role in next panel: Supporting role in serving as an attendant\n3. Cushioned seat: A detailed, cushioned seat upon which the main character is located. Visual features: rectangular structure; intricate patterns. Expected role in next panel: Furniture used by the main character\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: Another character approaches, raising a hand as the individuals continue their discussion with the attendants present. Keep these shared entities recognizable: Seated individual, Standing attendant with tray, Cushioned seat. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/013_feng_shen_yan_yi/_vlm_refined_strict_clips/group_010/clip_007/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001141",
+      "clip_id": "clip_008",
+      "original_clip_id": "group_010__clip_008",
+      "source_image": "split_clip_data/013_feng_shen_yan_yi/_vlm_refined_strict_clips/group_010/clip_008/panel_001.png",
+      "target_reference_image": "split_clip_data/013_feng_shen_yan_yi/_vlm_refined_strict_clips/group_010/clip_008/panel_002.png",
+      "source_caption_en": "A figure stands sternly on a rooftop while another figure approaches from the sky amid swirling clouds.",
+      "target_caption_en": "The airborne figure confronts the standing one, gesturing earnestly while clouds surround them.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Standing figure",
+          "type": "main_character",
+          "description": "A figure positioned on the pointed edge of the rooftop, gesturing and interacting with the airborne figure.",
+          "visual_features": [
+            "Humanoid silhouette",
+            "Standing on a rooftop",
+            "Flowing robe"
+          ],
+          "expected_target_role": "Primary character for the depicted storyline."
+        },
+        {
+          "entity_id": "char_02",
+          "name": "Airborne figure",
+          "type": "main_character",
+          "description": "Appears flying using swirling clouds, possibly interacting with the standing figure.",
+          "visual_features": [
+            "Humanoid figure",
+            "Hovering in the air",
+            "Lined background"
+          ],
+          "expected_target_role": "The second interacting figure, adds dynamics to the scene."
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Cloud formations",
+          "type": "scene_landmark",
+          "description": "Swirling clouds providing depth and environmental context, present across both panels.",
+          "visual_features": [
+            "Swirly patterns",
+            "Multiple layers across panels",
+            "Outlining scene depth"
+          ],
+          "expected_target_role": "Environmental elements enhancing the scene's atmosphere."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA figure stands sternly on a rooftop while another figure approaches from the sky amid swirling clouds.\n\nTarget panel description:\nThe airborne figure confronts the standing one, gesturing earnestly while clouds surround them.\n\nPreserve the following recurring entities from the previous panel:\n1. Standing figure: A figure positioned on the pointed edge of the rooftop, gesturing and interacting with the airborne figure.. Visual features: Humanoid silhouette; Standing on a rooftop; Flowing robe. Expected role in next panel: Primary character for the depicted storyline.\n2. Airborne figure: Appears flying using swirling clouds, possibly interacting with the standing figure.. Visual features: Humanoid figure; Hovering in the air; Lined background. Expected role in next panel: The second interacting figure, adds dynamics to the scene.\n3. Cloud formations: Swirling clouds providing depth and environmental context, present across both panels.. Visual features: Swirly patterns; Multiple layers across panels; Outlining scene depth. Expected role in next panel: Environmental elements enhancing the scene's atmosphere.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The airborne figure confronts the standing one, gesturing earnestly while clouds surround them. Keep these shared entities recognizable: Standing figure, Airborne figure, Cloud formations. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/013_feng_shen_yan_yi/_vlm_refined_strict_clips/group_010/clip_008/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001142",
+      "clip_id": "clip_009",
+      "original_clip_id": "group_010__clip_009",
+      "source_image": "split_clip_data/013_feng_shen_yan_yi/_vlm_refined_strict_clips/group_010/clip_009/panel_001.png",
+      "target_reference_image": "split_clip_data/013_feng_shen_yan_yi/_vlm_refined_strict_clips/group_010/clip_009/panel_002.png",
+      "source_caption_en": "Four dragons fly amid dark clouds in a dynamic scene with a nearby pagoda and figures observing below.",
+      "target_caption_en": "A figure standing below raises a weapon towards the dragons as they hover among the clouds; the scene remains dynamic and tense.",
+      "persistent_entities": [
+        {
+          "entity_id": "animal_01",
+          "name": "Flying Dragons",
+          "type": "animal",
+          "description": "A group of mythical dragons flying amidst dark clouds in a dynamic and tense atmosphere.",
+          "visual_features": [
+            "elongated bodies",
+            "scaled skin",
+            "head crests"
+          ],
+          "expected_target_role": "They drive the narrative as dynamic elements central to the scene."
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Pagoda",
+          "type": "scene_landmark",
+          "description": "A traditional pagoda structure visible near the center and bottom portion of the panels.",
+          "visual_features": [
+            "distinctive architecture",
+            "multiple roofs"
+          ],
+          "expected_target_role": "A landmark anchoring the terrestrial setting."
+        },
+        {
+          "entity_id": "char_01",
+          "name": "Observing Figure",
+          "type": "main_character",
+          "description": "A standing figure among a small group, engaged in addressing the airborne dragons.",
+          "visual_features": [
+            "humanoid outline",
+            "sparse clothing"
+          ],
+          "expected_target_role": "A participant figure adding grounded human reaction to the scene."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nFour dragons fly amid dark clouds in a dynamic scene with a nearby pagoda and figures observing below.\n\nTarget panel description:\nA figure standing below raises a weapon towards the dragons as they hover among the clouds; the scene remains dynamic and tense.\n\nPreserve the following recurring entities from the previous panel:\n1. Flying Dragons: A group of mythical dragons flying amidst dark clouds in a dynamic and tense atmosphere.. Visual features: elongated bodies; scaled skin; head crests. Expected role in next panel: They drive the narrative as dynamic elements central to the scene.\n2. Pagoda: A traditional pagoda structure visible near the center and bottom portion of the panels.. Visual features: distinctive architecture; multiple roofs. Expected role in next panel: A landmark anchoring the terrestrial setting.\n3. Observing Figure: A standing figure among a small group, engaged in addressing the airborne dragons.. Visual features: humanoid outline; sparse clothing. Expected role in next panel: A participant figure adding grounded human reaction to the scene.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: A figure standing below raises a weapon towards the dragons as they hover among the clouds; the scene remains dynamic and tense. Keep these shared entities recognizable: Flying Dragons, Pagoda, Observing Figure. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/013_feng_shen_yan_yi/_vlm_refined_strict_clips/group_010/clip_009/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001143",
+      "clip_id": "clip_010",
+      "original_clip_id": "group_010__clip_010",
+      "source_image": "split_clip_data/013_feng_shen_yan_yi/_vlm_refined_strict_clips/group_010/clip_010/panel_001.png",
+      "target_reference_image": "split_clip_data/013_feng_shen_yan_yi/_vlm_refined_strict_clips/group_010/clip_010/panel_002.png",
+      "source_caption_en": "A figure stands holding a sword while another figure leaps with others toward the foreground.",
+      "target_caption_en": "A figure is embraced by another as a sword is shown falling towards the ground.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Sword-bearing figure",
+          "type": "main_character",
+          "description": "A primary individual shown standing and gripping a sword in hand.",
+          "visual_features": [
+            "holding_sword",
+            "standing_position",
+            "topknot_hair"
+          ],
+          "expected_target_role": "main_character"
+        },
+        {
+          "entity_id": "weapon_01",
+          "name": "Falling sword",
+          "type": "weapon",
+          "description": "A blade that is seen initially held and later in motion, representing an important item between the scenes.",
+          "visual_features": [
+            "long_blade",
+            "simple_hilt"
+          ],
+          "expected_target_role": "prop"
+        }
+      ],
+      "entity_status": "usable_low_entity_count",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA figure stands holding a sword while another figure leaps with others toward the foreground.\n\nTarget panel description:\nA figure is embraced by another as a sword is shown falling towards the ground.\n\nPreserve the following recurring entities from the previous panel:\n1. Sword-bearing figure: A primary individual shown standing and gripping a sword in hand.. Visual features: holding_sword; standing_position; topknot_hair. Expected role in next panel: main_character\n2. Falling sword: A blade that is seen initially held and later in motion, representing an important item between the scenes.. Visual features: long_blade; simple_hilt. Expected role in next panel: prop\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: A figure is embraced by another as a sword is shown falling towards the ground. Keep these shared entities recognizable: Sword-bearing figure, Falling sword. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/013_feng_shen_yan_yi/_vlm_refined_strict_clips/group_010/clip_010/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": "Included entity metadata with status=usable_low_entity_count: Fewer than 3 persistent entities were extracted."
+    },
+    {
+      "sample_id": "sample_001144",
+      "clip_id": "clip_011",
+      "original_clip_id": "group_010__clip_011",
+      "source_image": "split_clip_data/013_feng_shen_yan_yi/_vlm_refined_strict_clips/group_010/clip_011/panel_001.png",
+      "target_reference_image": "split_clip_data/013_feng_shen_yan_yi/_vlm_refined_strict_clips/group_010/clip_011/panel_002.png",
+      "source_caption_en": "Two figures and several cranes are situated in a hanging area surrounded by vegetation and a central platform.",
+      "target_caption_en": "A figure moves closer as two individuals seated on the central platform engage in conversation.",
+      "persistent_entities": [
+        {
+          "entity_id": "bg_01",
+          "name": "Central Platform",
+          "type": "scene_landmark",
+          "description": "The central decorative platform visible in the hanging environment.",
+          "visual_features": [
+            "elevated",
+            "ornate design",
+            "surrounded by vegetation"
+          ],
+          "expected_target_role": "scene_landmark"
+        },
+        {
+          "entity_id": "char_01",
+          "name": "Seated Figure",
+          "type": "main_character",
+          "description": "A seated human figure on the platform, engaging in conversation.",
+          "visual_features": [
+            "seated posture",
+            "flowing clothing",
+            "central location"
+          ],
+          "expected_target_role": "main_character"
+        },
+        {
+          "entity_id": "animal_01",
+          "name": "Crane",
+          "type": "animal",
+          "description": "A crane positioned near the vegetation in the scene.",
+          "visual_features": [
+            "long neck",
+            "near vegetation",
+            "distinct crane form"
+          ],
+          "expected_target_role": "animal"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nTwo figures and several cranes are situated in a hanging area surrounded by vegetation and a central platform.\n\nTarget panel description:\nA figure moves closer as two individuals seated on the central platform engage in conversation.\n\nPreserve the following recurring entities from the previous panel:\n1. Central Platform: The central decorative platform visible in the hanging environment.. Visual features: elevated; ornate design; surrounded by vegetation. Expected role in next panel: scene_landmark\n2. Seated Figure: A seated human figure on the platform, engaging in conversation.. Visual features: seated posture; flowing clothing; central location. Expected role in next panel: main_character\n3. Crane: A crane positioned near the vegetation in the scene.. Visual features: long neck; near vegetation; distinct crane form. Expected role in next panel: animal\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: A figure moves closer as two individuals seated on the central platform engage in conversation. Keep these shared entities recognizable: Central Platform, Seated Figure, Crane. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/013_feng_shen_yan_yi/_vlm_refined_strict_clips/group_010/clip_011/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001145",
+      "clip_id": "clip_012",
+      "original_clip_id": "group_010__clip_012",
+      "source_image": "split_clip_data/013_feng_shen_yan_yi/_vlm_refined_strict_clips/group_010/clip_012/panel_001.png",
+      "target_reference_image": "split_clip_data/013_feng_shen_yan_yi/_vlm_refined_strict_clips/group_010/clip_012/panel_002.png",
+      "source_caption_en": "Two seated figures atop a raised surface communicate with a figure kneeling in front of them.",
+      "target_caption_en": "Several characters are positioned near the elevated area with a decorative railing, speaking and moving between the space.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Seated Figure 1",
+          "type": "main_character",
+          "description": "A seated figure in traditional attire on the left side of the raised platform.",
+          "visual_features": [
+            "traditional robe",
+            "seated posture",
+            "long hair."
+          ],
+          "expected_target_role": "Provides context for the interaction on the platform."
+        },
+        {
+          "entity_id": "char_02",
+          "name": "Seated Figure 2",
+          "type": "main_character",
+          "description": "A seated figure in traditional attire on the right side of the raised platform.",
+          "visual_features": [
+            "traditional robe",
+            "seated posture",
+            "gesture with one hand."
+          ],
+          "expected_target_role": "Interacting on the platform."
+        },
+        {
+          "entity_id": "supp_01",
+          "name": "Kneeling Figure",
+          "type": "supporting_character",
+          "description": "A kneeling figure below the platform interacting with the seated individuals.",
+          "visual_features": [
+            "short build",
+            "kneeling posture",
+            "dynamic gesture."
+          ],
+          "expected_target_role": "Provides narrative progression via interaction."
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Platform",
+          "type": "scene_landmark",
+          "description": "The ornate platform with decorations and fencing observable in both panels.",
+          "visual_features": [
+            "raised area",
+            "decorative railing",
+            "textured pattern."
+          ],
+          "expected_target_role": "Establishes the main location where the interactions occur."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nTwo seated figures atop a raised surface communicate with a figure kneeling in front of them.\n\nTarget panel description:\nSeveral characters are positioned near the elevated area with a decorative railing, speaking and moving between the space.\n\nPreserve the following recurring entities from the previous panel:\n1. Seated Figure 1: A seated figure in traditional attire on the left side of the raised platform.. Visual features: traditional robe; seated posture; long hair.. Expected role in next panel: Provides context for the interaction on the platform.\n2. Seated Figure 2: A seated figure in traditional attire on the right side of the raised platform.. Visual features: traditional robe; seated posture; gesture with one hand.. Expected role in next panel: Interacting on the platform.\n3. Kneeling Figure: A kneeling figure below the platform interacting with the seated individuals.. Visual features: short build; kneeling posture; dynamic gesture.. Expected role in next panel: Provides narrative progression via interaction.\n4. Platform: The ornate platform with decorations and fencing observable in both panels.. Visual features: raised area; decorative railing; textured pattern.. Expected role in next panel: Establishes the main location where the interactions occur.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: Several characters are positioned near the elevated area with a decorative railing, speaking and moving between the space. Keep these shared entities recognizable: Seated Figure 1, Seated Figure 2, Kneeling Figure, Platform. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/013_feng_shen_yan_yi/_vlm_refined_strict_clips/group_010/clip_012/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001146",
+      "clip_id": "clip_013",
+      "original_clip_id": "group_010__clip_013",
+      "source_image": "split_clip_data/013_feng_shen_yan_yi/_vlm_refined_strict_clips/group_010/clip_013/panel_001.png",
+      "target_reference_image": "split_clip_data/013_feng_shen_yan_yi/_vlm_refined_strict_clips/group_010/clip_013/panel_002.png",
+      "source_caption_en": "A bold character with a spear challenges the distance between them and a group of figures atop a rocky cliff under swirling skies.",
+      "target_caption_en": "The confident character, armed with their spear, ascends closer to the summit, now occupied by the resolute figure and the background observer.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Spear Holding Character",
+          "type": "main_character",
+          "description": "A bold central character holding a spear, central to the plot progression.",
+          "visual_features": [
+            "Human-like",
+            "Holding a spear",
+            "Standing"
+          ],
+          "expected_target_role": "Protagonist navigating the challenge."
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Cliff",
+          "type": "background_entity",
+          "description": "A prominent rocky cliff that separates the main character from the figures above.",
+          "visual_features": [
+            "Rocky and elevated",
+            "Spanning across the scene"
+          ],
+          "expected_target_role": "Physical obstacle separating entities."
+        },
+        {
+          "entity_id": "supp_01",
+          "name": "Resolute Figure",
+          "type": "supporting_character",
+          "description": "A figure demonstrating a resolute stance atop the cliff.",
+          "visual_features": [
+            "Standing posture",
+            "Detailed clothing"
+          ],
+          "expected_target_role": "Partial antagonist or test of resolve for the protagonist."
+        },
+        {
+          "entity_id": "supp_02",
+          "name": "Background Observer",
+          "type": "supporting_character",
+          "description": "A distant observer overseeing the event, adding to the ambience.",
+          "visual_features": [
+            "Distant",
+            "Clothed"
+          ],
+          "expected_target_role": "Passive observer enhancing backdrop and context."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA bold character with a spear challenges the distance between them and a group of figures atop a rocky cliff under swirling skies.\n\nTarget panel description:\nThe confident character, armed with their spear, ascends closer to the summit, now occupied by the resolute figure and the background observer.\n\nPreserve the following recurring entities from the previous panel:\n1. Spear Holding Character: A bold central character holding a spear, central to the plot progression.. Visual features: Human-like; Holding a spear; Standing. Expected role in next panel: Protagonist navigating the challenge.\n2. Cliff: A prominent rocky cliff that separates the main character from the figures above.. Visual features: Rocky and elevated; Spanning across the scene. Expected role in next panel: Physical obstacle separating entities.\n3. Resolute Figure: A figure demonstrating a resolute stance atop the cliff.. Visual features: Standing posture; Detailed clothing. Expected role in next panel: Partial antagonist or test of resolve for the protagonist.\n4. Background Observer: A distant observer overseeing the event, adding to the ambience.. Visual features: Distant; Clothed. Expected role in next panel: Passive observer enhancing backdrop and context.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The confident character, armed with their spear, ascends closer to the summit, now occupied by the resolute figure and the background observer. Keep these shared entities recognizable: Spear Holding Character, Cliff, Resolute Figure, Background Observer. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/013_feng_shen_yan_yi/_vlm_refined_strict_clips/group_010/clip_013/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    }
+  ]
+}

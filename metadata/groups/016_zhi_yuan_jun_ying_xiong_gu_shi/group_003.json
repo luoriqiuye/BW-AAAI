@@ -1,0 +1,516 @@
+{
+  "book_name": "016_zhi_yuan_jun_ying_xiong_gu_shi",
+  "group_id": "group_003",
+  "source_group_dir": "split_clip_data/016_zhi_yuan_jun_ying_xiong_gu_shi/group_003",
+  "group_metadata_path": "metadata/groups/016_zhi_yuan_jun_ying_xiong_gu_shi/group_003.json",
+  "num_clips": 9,
+  "clips": [
+    {
+      "sample_id": "sample_001339",
+      "clip_id": "001_clip",
+      "original_clip_id": "group_003__001_clip",
+      "source_image": "split_clip_data/016_zhi_yuan_jun_ying_xiong_gu_shi/group_003/001_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/016_zhi_yuan_jun_ying_xiong_gu_shi/group_003/001_clip/panel_002.png",
+      "source_caption_en": "A person inspects the front of a parked cargo truck as another individual stands nearby observing.",
+      "target_caption_en": "One person works under the truck while another brings assistance in a grassy area adjacent to the road.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Individual inspecting the truck",
+          "type": "main_character",
+          "description": "A person actively engaged near the vehicle's front or side, inspecting or working on it.",
+          "visual_features": [
+            "Human figure wearing plain clothing",
+            "Involved in inspecting or working near the truck"
+          ],
+          "expected_target_role": "In panel 2, this individual works under the truck."
+        },
+        {
+          "entity_id": "vehicle_01",
+          "name": "Cargo truck",
+          "type": "vehicle",
+          "description": "A parked cargo truck; serves as the main prop and vehicle in the panels.",
+          "visual_features": [
+            "Cab section with visible logo",
+            "Large tires and cargo bed"
+          ],
+          "expected_target_role": "The vehicle continues to dominate the scene in both panels as the central item."
+        },
+        {
+          "entity_id": "supp_01",
+          "name": "Individual standing nearby",
+          "type": "supporting_character",
+          "description": "Another person present in the scene, standing nearby and involved indirectly.",
+          "visual_features": [
+            "Human figure standing and observing or assisting"
+          ],
+          "expected_target_role": "In panel 2, this individual provides assistance."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA person inspects the front of a parked cargo truck as another individual stands nearby observing.\n\nTarget panel description:\nOne person works under the truck while another brings assistance in a grassy area adjacent to the road.\n\nPreserve the following recurring entities from the previous panel:\n1. Individual inspecting the truck: A person actively engaged near the vehicle's front or side, inspecting or working on it.. Visual features: Human figure wearing plain clothing; Involved in inspecting or working near the truck. Expected role in next panel: In panel 2, this individual works under the truck.\n2. Cargo truck: A parked cargo truck; serves as the main prop and vehicle in the panels.. Visual features: Cab section with visible logo; Large tires and cargo bed. Expected role in next panel: The vehicle continues to dominate the scene in both panels as the central item.\n3. Individual standing nearby: Another person present in the scene, standing nearby and involved indirectly.. Visual features: Human figure standing and observing or assisting. Expected role in next panel: In panel 2, this individual provides assistance.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: One person works under the truck while another brings assistance in a grassy area adjacent to the road. Keep these shared entities recognizable: Individual inspecting the truck, Cargo truck, Individual standing nearby. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/016_zhi_yuan_jun_ying_xiong_gu_shi/group_003/001_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001340",
+      "clip_id": "002_clip",
+      "original_clip_id": "group_003__002_clip",
+      "source_image": "split_clip_data/016_zhi_yuan_jun_ying_xiong_gu_shi/group_003/002_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/016_zhi_yuan_jun_ying_xiong_gu_shi/group_003/002_clip/panel_002.png",
+      "source_caption_en": "Two individuals stand near a parked truck in a rural setting, engaging in conversation.",
+      "target_caption_en": "One individual gestures while speaking to the other near the same parked truck, showing interaction.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Main Character 1",
+          "type": "main_character",
+          "description": "A person dressed in light attire facing the truck, engaging the other individual in conversation. They appear near the left side of the panels.",
+          "visual_features": [
+            "clothed figure",
+            "facing right",
+            "near the truck"
+          ],
+          "expected_target_role": "continue the interaction."
+        },
+        {
+          "entity_id": "char_02",
+          "name": "Main Character 2",
+          "type": "main_character",
+          "description": "A person in similar attire to the first but gesturing with their hand in the second panel, facing the first person.",
+          "visual_features": [
+            "standing position",
+            "gesture visible",
+            "near the truck"
+          ],
+          "expected_target_role": "continue interacting with the first character."
+        },
+        {
+          "entity_id": "vehicle_01",
+          "name": "Parked Truck",
+          "type": "vehicle",
+          "description": "The visibly large truck parked near the two individuals, which appears consistently across panels.",
+          "visual_features": [
+            "truck body",
+            "front grille visible",
+            "rear wheel on the left side"
+          ],
+          "expected_target_role": "acts as a location reference and setting for the conversation."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nTwo individuals stand near a parked truck in a rural setting, engaging in conversation.\n\nTarget panel description:\nOne individual gestures while speaking to the other near the same parked truck, showing interaction.\n\nPreserve the following recurring entities from the previous panel:\n1. Main Character 1: A person dressed in light attire facing the truck, engaging the other individual in conversation. They appear near the left side of the panels.. Visual features: clothed figure; facing right; near the truck. Expected role in next panel: continue the interaction.\n2. Main Character 2: A person in similar attire to the first but gesturing with their hand in the second panel, facing the first person.. Visual features: standing position; gesture visible; near the truck. Expected role in next panel: continue interacting with the first character.\n3. Parked Truck: The visibly large truck parked near the two individuals, which appears consistently across panels.. Visual features: truck body; front grille visible; rear wheel on the left side. Expected role in next panel: acts as a location reference and setting for the conversation.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: One individual gestures while speaking to the other near the same parked truck, showing interaction. Keep these shared entities recognizable: Main Character 1, Main Character 2, Parked Truck. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/016_zhi_yuan_jun_ying_xiong_gu_shi/group_003/002_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001341",
+      "clip_id": "003_clip",
+      "original_clip_id": "group_003__003_clip",
+      "source_image": "split_clip_data/016_zhi_yuan_jun_ying_xiong_gu_shi/group_003/003_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/016_zhi_yuan_jun_ying_xiong_gu_shi/group_003/003_clip/panel_002.png",
+      "source_caption_en": "Workers load large bags onto a truck while others assist nearby in a rural setting with a house in the background.",
+      "target_caption_en": "Workers finalize the packing of the loaded bags on the truck, preparing to secure and organize them for transport.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Worker at Truck Rear",
+          "type": "main_character",
+          "description": "A worker positioned at the rear of the truck, handling the freight.",
+          "visual_features": [
+            "male figure",
+            "wearing a traditional cap",
+            "positioned on the truck cargo"
+          ],
+          "expected_target_role": "assist in loading items onto the truck in both panels."
+        },
+        {
+          "entity_id": "vehicle_01",
+          "name": "Large Transport Truck",
+          "type": "vehicle",
+          "description": "A truck used for transporting goods, loaded with cargo.",
+          "visual_features": [
+            "rear cargo bed",
+            "visible wheels",
+            "side structure with a retractable flap"
+          ],
+          "expected_target_role": "vehicle for carrying stacked items"
+        },
+        {
+          "entity_id": "supp_01",
+          "name": "Worker Assisting",
+          "type": "supporting_character",
+          "description": "Another worker assisting with lifting material near the truck.",
+          "visual_features": [
+            "standing at the truck's side",
+            "visible posture consistent with lifting or interacting with cargo"
+          ],
+          "expected_target_role": "involved with preparing and securing the cargo."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nWorkers load large bags onto a truck while others assist nearby in a rural setting with a house in the background.\n\nTarget panel description:\nWorkers finalize the packing of the loaded bags on the truck, preparing to secure and organize them for transport.\n\nPreserve the following recurring entities from the previous panel:\n1. Worker at Truck Rear: A worker positioned at the rear of the truck, handling the freight.. Visual features: male figure; wearing a traditional cap; positioned on the truck cargo. Expected role in next panel: assist in loading items onto the truck in both panels.\n2. Large Transport Truck: A truck used for transporting goods, loaded with cargo.. Visual features: rear cargo bed; visible wheels; side structure with a retractable flap. Expected role in next panel: vehicle for carrying stacked items\n3. Worker Assisting: Another worker assisting with lifting material near the truck.. Visual features: standing at the truck's side; visible posture consistent with lifting or interacting with cargo. Expected role in next panel: involved with preparing and securing the cargo.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: Workers finalize the packing of the loaded bags on the truck, preparing to secure and organize them for transport. Keep these shared entities recognizable: Worker at Truck Rear, Large Transport Truck, Worker Assisting. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/016_zhi_yuan_jun_ying_xiong_gu_shi/group_003/003_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001342",
+      "clip_id": "004_clip",
+      "original_clip_id": "group_003__004_clip",
+      "source_image": "split_clip_data/016_zhi_yuan_jun_ying_xiong_gu_shi/group_003/004_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/016_zhi_yuan_jun_ying_xiong_gu_shi/group_003/004_clip/panel_002.png",
+      "source_caption_en": "A person lies on the ground near a vehicle, appearing unconscious in a snowy setting.",
+      "target_caption_en": "The person sits up near the vehicle, holding snow to their face.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Main Character",
+          "type": "main_character",
+          "description": "A uniformed figure who experiences an accident and revives, illustrating a transition in action in the narrative.",
+          "visual_features": [
+            "Clothing includes uniform",
+            "Lying in snow in panel 1, sitting up in panel 2"
+          ],
+          "expected_target_role": "A main character involved in the unfolding story actions."
+        },
+        {
+          "entity_id": "vehicle_01",
+          "name": "Vehicle",
+          "type": "vehicle",
+          "description": "A vehicle parked on the snowy path, central to the scene.",
+          "visual_features": [
+            "Vehicle with distinctive front design",
+            "Position unchanged between panels but viewed from various angles"
+          ],
+          "expected_target_role": "Acts as a static background element giving setting context."
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Vegetation",
+          "type": "background_entity",
+          "description": "Elements of vegetation providing environmental realism.",
+          "visual_features": [
+            "Sparse vegetation on the right side of the scene",
+            "Visible through both perspectives of the panels"
+          ],
+          "expected_target_role": "Background that supports the snow-covered setting."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA person lies on the ground near a vehicle, appearing unconscious in a snowy setting.\n\nTarget panel description:\nThe person sits up near the vehicle, holding snow to their face.\n\nPreserve the following recurring entities from the previous panel:\n1. Main Character: A uniformed figure who experiences an accident and revives, illustrating a transition in action in the narrative.. Visual features: Clothing includes uniform; Lying in snow in panel 1, sitting up in panel 2. Expected role in next panel: A main character involved in the unfolding story actions.\n2. Vehicle: A vehicle parked on the snowy path, central to the scene.. Visual features: Vehicle with distinctive front design; Position unchanged between panels but viewed from various angles. Expected role in next panel: Acts as a static background element giving setting context.\n3. Vegetation: Elements of vegetation providing environmental realism.. Visual features: Sparse vegetation on the right side of the scene; Visible through both perspectives of the panels. Expected role in next panel: Background that supports the snow-covered setting.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The person sits up near the vehicle, holding snow to their face. Keep these shared entities recognizable: Main Character, Vehicle, Vegetation. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/016_zhi_yuan_jun_ying_xiong_gu_shi/group_003/004_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001343",
+      "clip_id": "005_clip",
+      "original_clip_id": "group_003__005_clip",
+      "source_image": "split_clip_data/016_zhi_yuan_jun_ying_xiong_gu_shi/group_003/005_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/016_zhi_yuan_jun_ying_xiong_gu_shi/group_003/005_clip/panel_002.png",
+      "source_caption_en": "Two men walk together on a tree-lined dirt path while others follow behind them in a single file formation.",
+      "target_caption_en": "One man gestures while speaking to the other on the path, as the background group remains distant among trees and utility poles.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Man 1",
+          "type": "main_character",
+          "description": "A man walking on the path, gesturing in the second panel.",
+          "visual_features": [
+            "standing",
+            "walking",
+            "gesturing"
+          ],
+          "expected_target_role": "Prominent."
+        },
+        {
+          "entity_id": "char_02",
+          "name": "Man 2",
+          "type": "main_character",
+          "description": "Another man walking closely next to the gesturing man.",
+          "visual_features": [
+            "standing",
+            "walking"
+          ],
+          "expected_target_role": "Interacts in scene."
+        },
+        {
+          "entity_id": "grp_01",
+          "name": "Distant Group",
+          "type": "crowd",
+          "description": "Group of individuals following the main characters in the distance.",
+          "visual_features": [
+            "small group",
+            "visible figures"
+          ],
+          "expected_target_role": "Background participants."
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Utility poles",
+          "type": "scene_landmark",
+          "description": "Utility poles in the background adding to environmental consistency.",
+          "visual_features": [
+            "upright",
+            "consistent placement"
+          ],
+          "expected_target_role": "Backdrop consistency."
+        },
+        {
+          "entity_id": "bg_02",
+          "name": "Foreground tree",
+          "type": "scene_landmark",
+          "description": "Tree on the path adding continuity to the setting.",
+          "visual_features": [
+            "tall",
+            "branching"
+          ],
+          "expected_target_role": "Backdrop consistency."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nTwo men walk together on a tree-lined dirt path while others follow behind them in a single file formation.\n\nTarget panel description:\nOne man gestures while speaking to the other on the path, as the background group remains distant among trees and utility poles.\n\nPreserve the following recurring entities from the previous panel:\n1. Man 1: A man walking on the path, gesturing in the second panel.. Visual features: standing; walking; gesturing. Expected role in next panel: Prominent.\n2. Man 2: Another man walking closely next to the gesturing man.. Visual features: standing; walking. Expected role in next panel: Interacts in scene.\n3. Distant Group: Group of individuals following the main characters in the distance.. Visual features: small group; visible figures. Expected role in next panel: Background participants.\n4. Utility poles: Utility poles in the background adding to environmental consistency.. Visual features: upright; consistent placement. Expected role in next panel: Backdrop consistency.\n5. Foreground tree: Tree on the path adding continuity to the setting.. Visual features: tall; branching. Expected role in next panel: Backdrop consistency.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: One man gestures while speaking to the other on the path, as the background group remains distant among trees and utility poles. Keep these shared entities recognizable: Man 1, Man 2, Distant Group, Utility poles, Foreground tree. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/016_zhi_yuan_jun_ying_xiong_gu_shi/group_003/005_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001344",
+      "clip_id": "006_clip",
+      "original_clip_id": "group_003__006_clip",
+      "source_image": "split_clip_data/016_zhi_yuan_jun_ying_xiong_gu_shi/group_003/006_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/016_zhi_yuan_jun_ying_xiong_gu_shi/group_003/006_clip/panel_002.png",
+      "source_caption_en": "Two individuals are seated in a cabin, having a discussion with one gesturing actively and another listening attentively.",
+      "target_caption_en": "One character stands while speaking to the seated individual, who listens actively inside the cabin.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Seated listener",
+          "type": "main_character",
+          "description": "A seated man in a coat, actively listening.",
+          "visual_features": [
+            "seated posture",
+            "wears coat",
+            "attentive expression"
+          ],
+          "expected_target_role": "listener"
+        },
+        {
+          "entity_id": "char_02",
+          "name": "Standing speaker",
+          "type": "main_character",
+          "description": "Standing man gesturing while speaking to the seated person.",
+          "visual_features": [
+            "gesturing",
+            "standing posture",
+            "focused interaction"
+          ],
+          "expected_target_role": "speaker"
+        },
+        {
+          "entity_id": "obj_01",
+          "name": "Wooden bench",
+          "type": "prop",
+          "description": "A bench, part of the interior furniture of the cabin.",
+          "visual_features": [
+            "rectangular shape",
+            "wooden texture",
+            "part of interior"
+          ],
+          "expected_target_role": "furniture"
+        },
+        {
+          "entity_id": "obj_02",
+          "name": "Cabin bed",
+          "type": "prop",
+          "description": "A curved bed in the back corner of the cabin.",
+          "visual_features": [
+            "curved design",
+            "part of interior cabin",
+            "secondary use"
+          ],
+          "expected_target_role": "background furniture"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nTwo individuals are seated in a cabin, having a discussion with one gesturing actively and another listening attentively.\n\nTarget panel description:\nOne character stands while speaking to the seated individual, who listens actively inside the cabin.\n\nPreserve the following recurring entities from the previous panel:\n1. Seated listener: A seated man in a coat, actively listening.. Visual features: seated posture; wears coat; attentive expression. Expected role in next panel: listener\n2. Standing speaker: Standing man gesturing while speaking to the seated person.. Visual features: gesturing; standing posture; focused interaction. Expected role in next panel: speaker\n3. Wooden bench: A bench, part of the interior furniture of the cabin.. Visual features: rectangular shape; wooden texture; part of interior. Expected role in next panel: furniture\n4. Cabin bed: A curved bed in the back corner of the cabin.. Visual features: curved design; part of interior cabin; secondary use. Expected role in next panel: background furniture\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: One character stands while speaking to the seated individual, who listens actively inside the cabin. Keep these shared entities recognizable: Seated listener, Standing speaker, Wooden bench, Cabin bed. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/016_zhi_yuan_jun_ying_xiong_gu_shi/group_003/006_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001345",
+      "clip_id": "007_clip",
+      "original_clip_id": "group_003__007_clip",
+      "source_image": "split_clip_data/016_zhi_yuan_jun_ying_xiong_gu_shi/group_003/007_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/016_zhi_yuan_jun_ying_xiong_gu_shi/group_003/007_clip/panel_002.png",
+      "source_caption_en": "Two workers prepare oil near a large truck, transferring it carefully into a container.",
+      "target_caption_en": "One worker holds a bowl containing oil while another observes near the truck.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Worker with container",
+          "type": "main_character",
+          "description": "A worker seen interacting with oil-related tasks near the truck.",
+          "visual_features": [
+            "standing posture",
+            "holding objects associated with oil handling"
+          ],
+          "expected_target_role": "main worker involved in oil handling."
+        },
+        {
+          "entity_id": "vehicle_01",
+          "name": "Large truck",
+          "type": "vehicle",
+          "description": "A large truck present in the background serving as a key element of the scene.",
+          "visual_features": [
+            "enclosed cab",
+            "prominent front grill",
+            "large wheels"
+          ],
+          "expected_target_role": "Background vehicle supporting the context of industrial oil transfer."
+        },
+        {
+          "entity_id": "obj_01",
+          "name": "Oil container",
+          "type": "prop",
+          "description": "A container used for handling oil, visible near the workers.",
+          "visual_features": [
+            "cylindrical shape",
+            "near workers",
+            "likely metallic"
+          ],
+          "expected_target_role": "Storage vessel for containing transferred oil."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nTwo workers prepare oil near a large truck, transferring it carefully into a container.\n\nTarget panel description:\nOne worker holds a bowl containing oil while another observes near the truck.\n\nPreserve the following recurring entities from the previous panel:\n1. Worker with container: A worker seen interacting with oil-related tasks near the truck.. Visual features: standing posture; holding objects associated with oil handling. Expected role in next panel: main worker involved in oil handling.\n2. Large truck: A large truck present in the background serving as a key element of the scene.. Visual features: enclosed cab; prominent front grill; large wheels. Expected role in next panel: Background vehicle supporting the context of industrial oil transfer.\n3. Oil container: A container used for handling oil, visible near the workers.. Visual features: cylindrical shape; near workers; likely metallic. Expected role in next panel: Storage vessel for containing transferred oil.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: One worker holds a bowl containing oil while another observes near the truck. Keep these shared entities recognizable: Worker with container, Large truck, Oil container. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/016_zhi_yuan_jun_ying_xiong_gu_shi/group_003/007_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001346",
+      "clip_id": "008_clip",
+      "original_clip_id": "group_003__008_clip",
+      "source_image": "split_clip_data/016_zhi_yuan_jun_ying_xiong_gu_shi/group_003/008_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/016_zhi_yuan_jun_ying_xiong_gu_shi/group_003/008_clip/panel_002.png",
+      "source_caption_en": "A group of soldiers gathers around a truck in a snowy outdoor setting, with two soldiers engaged in discussion while others observe.",
+      "target_caption_en": "The soldiers engage in conversation near the truck, with one soldier making gestures while others attentively listen.",
+      "persistent_entities": [
+        {
+          "entity_id": "vehicle_01",
+          "name": "Truck",
+          "type": "vehicle",
+          "description": "The truck standing in the background, which acts as the primary prop and setting detail.",
+          "visual_features": [
+            "rectangular shape",
+            "windows on cabin",
+            "positioned centrally in composition"
+          ],
+          "expected_target_role": "background_element"
+        },
+        {
+          "entity_id": "char_01",
+          "name": "Gesturing Soldier",
+          "type": "main_character",
+          "description": "A main character soldier standing in the foreground, making hand gestures and interacting with others.",
+          "visual_features": [
+            "standing posture",
+            "specific hand gestures",
+            "front central focus of the frame"
+          ],
+          "expected_target_role": "main_character"
+        },
+        {
+          "entity_id": "supp_01",
+          "name": "Listening Soldier",
+          "type": "supporting_character",
+          "description": "One of the interpreting or listening soldiers, actively engaged in the scene.",
+          "visual_features": [
+            "attentive expression",
+            "positioned near main soldier",
+            "standing posture"
+          ],
+          "expected_target_role": "supporting_character"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA group of soldiers gathers around a truck in a snowy outdoor setting, with two soldiers engaged in discussion while others observe.\n\nTarget panel description:\nThe soldiers engage in conversation near the truck, with one soldier making gestures while others attentively listen.\n\nPreserve the following recurring entities from the previous panel:\n1. Truck: The truck standing in the background, which acts as the primary prop and setting detail.. Visual features: rectangular shape; windows on cabin; positioned centrally in composition. Expected role in next panel: background_element\n2. Gesturing Soldier: A main character soldier standing in the foreground, making hand gestures and interacting with others.. Visual features: standing posture; specific hand gestures; front central focus of the frame. Expected role in next panel: main_character\n3. Listening Soldier: One of the interpreting or listening soldiers, actively engaged in the scene.. Visual features: attentive expression; positioned near main soldier; standing posture. Expected role in next panel: supporting_character\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The soldiers engage in conversation near the truck, with one soldier making gestures while others attentively listen. Keep these shared entities recognizable: Truck, Gesturing Soldier, Listening Soldier. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/016_zhi_yuan_jun_ying_xiong_gu_shi/group_003/008_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001347",
+      "clip_id": "009_clip",
+      "original_clip_id": "group_003__009_clip",
+      "source_image": "split_clip_data/016_zhi_yuan_jun_ying_xiong_gu_shi/group_003/009_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/016_zhi_yuan_jun_ying_xiong_gu_shi/group_003/009_clip/panel_002.png",
+      "source_caption_en": "A truck drives along a snowy mountain road under the light of the full moon.",
+      "target_caption_en": "The truck speeds up as an aircraft begins flying overhead.",
+      "persistent_entities": [
+        {
+          "entity_id": "vehicle_01",
+          "name": "truck",
+          "type": "vehicle",
+          "description": "A medium-sized truck depicted driving on the road.",
+          "visual_features": [
+            "front grille",
+            "headlights",
+            "cargo area",
+            "wheels"
+          ],
+          "expected_target_role": "The vehicle engaging with the environment and representing progression."
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "mountain road",
+          "type": "scene_landmark",
+          "description": "A winding road in a mountainous area.",
+          "visual_features": [
+            "curved path",
+            "rocky terrain",
+            "located under moonlight"
+          ],
+          "expected_target_role": "Feature providing environmental context for the scene."
+        }
+      ],
+      "entity_status": "usable_low_entity_count",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA truck drives along a snowy mountain road under the light of the full moon.\n\nTarget panel description:\nThe truck speeds up as an aircraft begins flying overhead.\n\nPreserve the following recurring entities from the previous panel:\n1. truck: A medium-sized truck depicted driving on the road.. Visual features: front grille; headlights; cargo area; wheels. Expected role in next panel: The vehicle engaging with the environment and representing progression.\n2. mountain road: A winding road in a mountainous area.. Visual features: curved path; rocky terrain; located under moonlight. Expected role in next panel: Feature providing environmental context for the scene.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The truck speeds up as an aircraft begins flying overhead. Keep these shared entities recognizable: truck, mountain road. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/016_zhi_yuan_jun_ying_xiong_gu_shi/group_003/009_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": "Included entity metadata with status=usable_low_entity_count: Entities were selected based on their clarity and prominent roles in both panels."
+    }
+  ]
+}

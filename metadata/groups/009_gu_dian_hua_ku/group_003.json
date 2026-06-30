@@ -1,0 +1,63 @@
+{
+  "book_name": "009_gu_dian_hua_ku",
+  "group_id": "group_003",
+  "source_group_dir": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_003",
+  "group_metadata_path": "metadata/groups/009_gu_dian_hua_ku/group_003.json",
+  "num_clips": 1,
+  "clips": [
+    {
+      "sample_id": "sample_000594",
+      "clip_id": "clip_001",
+      "original_clip_id": "group_003__clip_001",
+      "source_image": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_003/clip_001/panel_001.png",
+      "target_reference_image": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_003/clip_001/panel_002.png",
+      "source_caption_en": "Two individuals in ornate robes sit behind a table as a kneeling figure in plain clothing gestures towards them in a discussion.",
+      "target_caption_en": "One of the seated figures gives instructions as the kneeling messenger listens attentively while still positioned near the table.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Seated figure on the right",
+          "type": "main_character",
+          "description": "One of the seated individuals wearing an ornate outfit.",
+          "visual_features": [
+            "ornate robe",
+            "seated posture",
+            "decorative headgear"
+          ],
+          "expected_target_role": "central figure and speaker"
+        },
+        {
+          "entity_id": "supp_01",
+          "name": "Kneeling figure",
+          "type": "supporting_character",
+          "description": "The individual interacting with the seated figures.",
+          "visual_features": [
+            "plain robe",
+            "kneeling posture",
+            "extended hand gesture"
+          ],
+          "expected_target_role": "listener and participant in the discussion"
+        },
+        {
+          "entity_id": "obj_01",
+          "name": "Table between characters",
+          "type": "prop",
+          "description": "A table that serves as a barrier and support for the interaction.",
+          "visual_features": [
+            "simple rectangular design",
+            "placed between the seated figures and the kneeling figure"
+          ],
+          "expected_target_role": "furniture used during the discussion"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nTwo individuals in ornate robes sit behind a table as a kneeling figure in plain clothing gestures towards them in a discussion.\n\nTarget panel description:\nOne of the seated figures gives instructions as the kneeling messenger listens attentively while still positioned near the table.\n\nPreserve the following recurring entities from the previous panel:\n1. Seated figure on the right: One of the seated individuals wearing an ornate outfit.. Visual features: ornate robe; seated posture; decorative headgear. Expected role in next panel: central figure and speaker\n2. Kneeling figure: The individual interacting with the seated figures.. Visual features: plain robe; kneeling posture; extended hand gesture. Expected role in next panel: listener and participant in the discussion\n3. Table between characters: A table that serves as a barrier and support for the interaction.. Visual features: simple rectangular design; placed between the seated figures and the kneeling figure. Expected role in next panel: furniture used during the discussion\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: One of the seated figures gives instructions as the kneeling messenger listens attentively while still positioned near the table. Keep these shared entities recognizable: Seated figure on the right, Kneeling figure, Table between characters. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_003/clip_001/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    }
+  ]
+}

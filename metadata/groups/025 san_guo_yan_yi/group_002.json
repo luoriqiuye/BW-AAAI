@@ -1,0 +1,475 @@
+{
+  "book_name": "025 san_guo_yan_yi",
+  "group_id": "group_002",
+  "source_group_dir": "split_clip_data/025 san_guo_yan_yi/group_002",
+  "group_metadata_path": "metadata/groups/025 san_guo_yan_yi/group_002.json",
+  "num_clips": 9,
+  "clips": [
+    {
+      "sample_id": "sample_002255",
+      "clip_id": "clip_002",
+      "original_clip_id": "group_002__clip_002",
+      "source_image": "split_clip_data/025 san_guo_yan_yi/group_002/clip_002/panel_001.png",
+      "target_reference_image": "split_clip_data/025 san_guo_yan_yi/group_002/clip_002/panel_002.png",
+      "source_caption_en": "Two individuals, dressed in traditional robes, crawl carefully next to tall grass beside a riverbank during a tranquil moment.",
+      "target_caption_en": "The two individuals help each other to walk along a rural path, approaching a visible village in the distance.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Individual One",
+          "type": "main_character",
+          "description": "The first individual visible in both panels; dressed in traditional robes and assisting movement.",
+          "visual_features": [
+            "traditional attire",
+            "human form",
+            "motion towards destination"
+          ],
+          "expected_target_role": "main_character"
+        },
+        {
+          "entity_id": "char_02",
+          "name": "Individual Two",
+          "type": "main_character",
+          "description": "The second individual visible in both panels; also dressed in traditional attire and accompanying pursuit.",
+          "visual_features": [
+            "traditional attire",
+            "human form",
+            "interaction with Individual One"
+          ],
+          "expected_target_role": "main_character"
+        }
+      ],
+      "entity_status": "usable_low_entity_count",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nTwo individuals, dressed in traditional robes, crawl carefully next to tall grass beside a riverbank during a tranquil moment.\n\nTarget panel description:\nThe two individuals help each other to walk along a rural path, approaching a visible village in the distance.\n\nPreserve the following recurring entities from the previous panel:\n1. Individual One: The first individual visible in both panels; dressed in traditional robes and assisting movement.. Visual features: traditional attire; human form; motion towards destination. Expected role in next panel: main_character\n2. Individual Two: The second individual visible in both panels; also dressed in traditional attire and accompanying pursuit.. Visual features: traditional attire; human form; interaction with Individual One. Expected role in next panel: main_character\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The two individuals help each other to walk along a rural path, approaching a visible village in the distance. Keep these shared entities recognizable: Individual One, Individual Two. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/025 san_guo_yan_yi/group_002/clip_002/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": "Included entity metadata with status=usable_low_entity_count: Two main characters were identified and matched across both panels consistently."
+    },
+    {
+      "sample_id": "sample_002256",
+      "clip_id": "clip_003",
+      "original_clip_id": "group_002__clip_003",
+      "source_image": "split_clip_data/025 san_guo_yan_yi/group_002/clip_003/panel_001.png",
+      "target_reference_image": "split_clip_data/025 san_guo_yan_yi/group_002/clip_003/panel_002.png",
+      "source_caption_en": "A seated individual wearing elegant attire speaks to another figure in ceremonial garments within a furnished chamber.",
+      "target_caption_en": "Two individuals converse outside a large building with ornate architecture and statues, discussing a matter urgently.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Ceremonial-robed Character",
+          "type": "main_character",
+          "description": "An individual depicted in elaborate ceremonial clothing, highly engaged in conversation.",
+          "visual_features": [
+            "Wearing ceremonial garments",
+            "Standing position"
+          ],
+          "expected_target_role": "A key figure driving the dialogue and central to the narrative."
+        },
+        {
+          "entity_id": "building_01",
+          "name": "Large Ornate Structure",
+          "type": "building",
+          "description": "A significant building that is visible in the background of both panels, showing ornate architectural details.",
+          "visual_features": [
+            "Large building",
+            "Ornate architecture"
+          ],
+          "expected_target_role": "Set location anchoring the scene to facilitate context."
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Statues",
+          "type": "scene_landmark",
+          "description": "Decorative statues that are part of the scene, visible in both panels near key figures.",
+          "visual_features": [
+            "Statues",
+            "Ground placement"
+          ],
+          "expected_target_role": "Provides contextual coherence and sets the historical tone."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA seated individual wearing elegant attire speaks to another figure in ceremonial garments within a furnished chamber.\n\nTarget panel description:\nTwo individuals converse outside a large building with ornate architecture and statues, discussing a matter urgently.\n\nPreserve the following recurring entities from the previous panel:\n1. Ceremonial-robed Character: An individual depicted in elaborate ceremonial clothing, highly engaged in conversation.. Visual features: Wearing ceremonial garments; Standing position. Expected role in next panel: A key figure driving the dialogue and central to the narrative.\n2. Large Ornate Structure: A significant building that is visible in the background of both panels, showing ornate architectural details.. Visual features: Large building; Ornate architecture. Expected role in next panel: Set location anchoring the scene to facilitate context.\n3. Statues: Decorative statues that are part of the scene, visible in both panels near key figures.. Visual features: Statues; Ground placement. Expected role in next panel: Provides contextual coherence and sets the historical tone.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: Two individuals converse outside a large building with ornate architecture and statues, discussing a matter urgently. Keep these shared entities recognizable: Ceremonial-robed Character, Large Ornate Structure, Statues. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/025 san_guo_yan_yi/group_002/clip_003/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_002257",
+      "clip_id": "clip_004",
+      "original_clip_id": "group_002__clip_004",
+      "source_image": "split_clip_data/025 san_guo_yan_yi/group_002/clip_004/panel_001.png",
+      "target_reference_image": "split_clip_data/025 san_guo_yan_yi/group_002/clip_004/panel_002.png",
+      "source_caption_en": "A distinguished figure in traditional attire approaches a seated noblewoman on a balcony, while other individuals stand nearby observing.",
+      "target_caption_en": "The distinguished figure presents a cup of beverage to the seated noblewoman as the surrounding individuals look on intently.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Distinguished figure",
+          "type": "main_character",
+          "description": "A figure dressed in traditional attire presenting a beverage cup.",
+          "visual_features": [
+            "traditional attire",
+            "beverage cup"
+          ],
+          "expected_target_role": "Interact with the noblewoman, offering a beverage."
+        },
+        {
+          "entity_id": "char_02",
+          "name": "Noblewoman",
+          "type": "main_character",
+          "description": "A seated noblewoman with dignified attire.",
+          "visual_features": [
+            "seated posture",
+            "noble attire"
+          ],
+          "expected_target_role": "Accept beverage, central to the event."
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Ornate balcony",
+          "type": "background_entity",
+          "description": "The balcony setting with ornate railings and lattice designs.",
+          "visual_features": [
+            "ornate balcony railings",
+            "distinctive lattice design"
+          ],
+          "expected_target_role": "Provides spatial context for the scene."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA distinguished figure in traditional attire approaches a seated noblewoman on a balcony, while other individuals stand nearby observing.\n\nTarget panel description:\nThe distinguished figure presents a cup of beverage to the seated noblewoman as the surrounding individuals look on intently.\n\nPreserve the following recurring entities from the previous panel:\n1. Distinguished figure: A figure dressed in traditional attire presenting a beverage cup.. Visual features: traditional attire; beverage cup. Expected role in next panel: Interact with the noblewoman, offering a beverage.\n2. Noblewoman: A seated noblewoman with dignified attire.. Visual features: seated posture; noble attire. Expected role in next panel: Accept beverage, central to the event.\n3. Ornate balcony: The balcony setting with ornate railings and lattice designs.. Visual features: ornate balcony railings; distinctive lattice design. Expected role in next panel: Provides spatial context for the scene.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The distinguished figure presents a cup of beverage to the seated noblewoman as the surrounding individuals look on intently. Keep these shared entities recognizable: Distinguished figure, Noblewoman, Ornate balcony. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/025 san_guo_yan_yi/group_002/clip_004/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_002258",
+      "clip_id": "clip_005",
+      "original_clip_id": "group_002__clip_005",
+      "source_image": "split_clip_data/025 san_guo_yan_yi/group_002/clip_005/panel_001.png",
+      "target_reference_image": "split_clip_data/025 san_guo_yan_yi/group_002/clip_005/panel_002.png",
+      "source_caption_en": "An individual rests on a grand bed in an ornate room while a figure is visible in the background near the doorway.",
+      "target_caption_en": "A gathering of people is seen in a busy street marketplace as a group observes from an elevated position nearby.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Dignified Figure",
+          "type": "main_character",
+          "description": "A seated individual with long garments adorned with intricate patterns.",
+          "visual_features": [
+            "long beard seen",
+            "patterned clothing evident"
+          ],
+          "expected_target_role": "main observer and leader"
+        },
+        {
+          "entity_id": "obj_01",
+          "name": "Ornate Prop",
+          "type": "prop",
+          "description": "Decorative object with an ornate structure, likely symbolizing wealth or station.",
+          "visual_features": [
+            "ornate design",
+            "subtle prominence in scene context"
+          ],
+          "expected_target_role": "symbolic object in the scene"
+        },
+        {
+          "entity_id": "supp_01",
+          "name": "Boundary Utility",
+          "type": "supporting_character",
+          "description": "Fabric element or chair-like structure used subtly as delimiter adding hierarchies.",
+          "visual_features": [
+            "Ornate realism detailed features granting model point"
+          ],
+          "expected_target_role": "Scene structuring visual guide"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nAn individual rests on a grand bed in an ornate room while a figure is visible in the background near the doorway.\n\nTarget panel description:\nA gathering of people is seen in a busy street marketplace as a group observes from an elevated position nearby.\n\nPreserve the following recurring entities from the previous panel:\n1. Dignified Figure: A seated individual with long garments adorned with intricate patterns.. Visual features: long beard seen; patterned clothing evident. Expected role in next panel: main observer and leader\n2. Ornate Prop: Decorative object with an ornate structure, likely symbolizing wealth or station.. Visual features: ornate design; subtle prominence in scene context. Expected role in next panel: symbolic object in the scene\n3. Boundary Utility: Fabric element or chair-like structure used subtly as delimiter adding hierarchies.. Visual features: Ornate realism detailed features granting model point. Expected role in next panel: Scene structuring visual guide\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: A gathering of people is seen in a busy street marketplace as a group observes from an elevated position nearby. Keep these shared entities recognizable: Dignified Figure, Ornate Prop, Boundary Utility. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/025 san_guo_yan_yi/group_002/clip_005/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_002259",
+      "clip_id": "clip_006",
+      "original_clip_id": "group_002__clip_006",
+      "source_image": "split_clip_data/025 san_guo_yan_yi/group_002/clip_006/panel_001.png",
+      "target_reference_image": "split_clip_data/025 san_guo_yan_yi/group_002/clip_006/panel_002.png",
+      "source_caption_en": "Two individuals in a room discuss a document on a table, with ornamental decor surrounding them.",
+      "target_caption_en": "A person in elaborate attire gestures while addressing others in a formal gathering, drawing focused attention.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Seated Individual",
+          "type": "main_character",
+          "description": "A seated individual in formal attire, interacting conversationally.",
+          "visual_features": [
+            "formal attire",
+            "seated position",
+            "gesturing hand"
+          ],
+          "expected_target_role": "main_character leading the scene discussion."
+        },
+        {
+          "entity_id": "supp_01",
+          "name": "Standing Individual",
+          "type": "supporting_character",
+          "description": "An individual in elaborate attire standing and gesturing.",
+          "visual_features": [
+            "elaborate attire",
+            "engaged stance",
+            "gesturing hand"
+          ],
+          "expected_target_role": "A secondary character participating actively."
+        },
+        {
+          "entity_id": "obj_01",
+          "name": "Table with Documents",
+          "type": "prop",
+          "description": "A flat table with documents and scrolls placed.",
+          "visual_features": [
+            "flat rectangular shape",
+            "contains scrolls",
+            "central placement"
+          ],
+          "expected_target_role": "A key environment object for the scene."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nTwo individuals in a room discuss a document on a table, with ornamental decor surrounding them.\n\nTarget panel description:\nA person in elaborate attire gestures while addressing others in a formal gathering, drawing focused attention.\n\nPreserve the following recurring entities from the previous panel:\n1. Seated Individual: A seated individual in formal attire, interacting conversationally.. Visual features: formal attire; seated position; gesturing hand. Expected role in next panel: main_character leading the scene discussion.\n2. Standing Individual: An individual in elaborate attire standing and gesturing.. Visual features: elaborate attire; engaged stance; gesturing hand. Expected role in next panel: A secondary character participating actively.\n3. Table with Documents: A flat table with documents and scrolls placed.. Visual features: flat rectangular shape; contains scrolls; central placement. Expected role in next panel: A key environment object for the scene.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: A person in elaborate attire gestures while addressing others in a formal gathering, drawing focused attention. Keep these shared entities recognizable: Seated Individual, Standing Individual, Table with Documents. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/025 san_guo_yan_yi/group_002/clip_006/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_002260",
+      "clip_id": "clip_007",
+      "original_clip_id": "group_002__clip_007",
+      "source_image": "split_clip_data/025 san_guo_yan_yi/group_002/clip_007/panel_001.png",
+      "target_reference_image": "split_clip_data/025 san_guo_yan_yi/group_002/clip_007/panel_002.png",
+      "source_caption_en": "A delegation enters the grand palace gates, escorted by guards with banners.",
+      "target_caption_en": "A formal ceremony takes place in a grand hall with kneeling figures before seated officials.",
+      "persistent_entities": [
+        {
+          "entity_id": "building_01",
+          "name": "Grand palace building",
+          "type": "building",
+          "description": "The building is the grand palace where the delegation was shown entering.",
+          "visual_features": [
+            "elaborate architectural style",
+            "arched entranceways",
+            "ornate roofs"
+          ],
+          "expected_target_role": "Scene backdrop in the ceremonial hall."
+        },
+        {
+          "entity_id": "grp_01",
+          "name": "Delegation members",
+          "type": "crowd",
+          "description": "The people entering the palace gates who are present in the ceremony.",
+          "visual_features": [
+            "formal robes",
+            "grouped formation"
+          ],
+          "expected_target_role": "Participants or observers during the ceremony."
+        },
+        {
+          "entity_id": "grp_02",
+          "name": "Escorting guards",
+          "type": "crowd",
+          "description": "The guards escorting the delegation who appear managing the ceremony setting.",
+          "visual_features": [
+            "arms with banners",
+            "uniformed in armor"
+          ],
+          "expected_target_role": "Support personnel near the officials."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA delegation enters the grand palace gates, escorted by guards with banners.\n\nTarget panel description:\nA formal ceremony takes place in a grand hall with kneeling figures before seated officials.\n\nPreserve the following recurring entities from the previous panel:\n1. Grand palace building: The building is the grand palace where the delegation was shown entering.. Visual features: elaborate architectural style; arched entranceways; ornate roofs. Expected role in next panel: Scene backdrop in the ceremonial hall.\n2. Delegation members: The people entering the palace gates who are present in the ceremony.. Visual features: formal robes; grouped formation. Expected role in next panel: Participants or observers during the ceremony.\n3. Escorting guards: The guards escorting the delegation who appear managing the ceremony setting.. Visual features: arms with banners; uniformed in armor. Expected role in next panel: Support personnel near the officials.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: A formal ceremony takes place in a grand hall with kneeling figures before seated officials. Keep these shared entities recognizable: Grand palace building, Delegation members, Escorting guards. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/025 san_guo_yan_yi/group_002/clip_007/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_002261",
+      "clip_id": "clip_008",
+      "original_clip_id": "group_002__clip_008",
+      "source_image": "split_clip_data/025 san_guo_yan_yi/group_002/clip_008/panel_001.png",
+      "target_reference_image": "split_clip_data/025 san_guo_yan_yi/group_002/clip_008/panel_002.png",
+      "source_caption_en": "A lively banquet scene unfolds as one of the figures rises to make a statement.",
+      "target_caption_en": "The figure elaborates, making a hand gesture and addressing someone around him.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Speaker",
+          "type": "main_character",
+          "description": "A figure standing and speaking with emphasis, adorned in decorative clothing.",
+          "visual_features": [
+            "bearded",
+            "ornate robes",
+            "hat"
+          ],
+          "expected_target_role": "Speaker elaborating with gestures"
+        },
+        {
+          "entity_id": "obj_01",
+          "name": "Banquet tables",
+          "type": "prop",
+          "description": "Wooden tables positioned in the banquet scene.",
+          "visual_features": [
+            "rectangular",
+            "on banquet tables"
+          ],
+          "expected_target_role": "Background objects in the banquet space"
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Rectangular table microphones",
+          "type": "scene_landmark",
+          "description": "Large pillars and canopy framing the banquet area.",
+          "visual_features": [
+            "decorative columns",
+            "canopy"
+          ],
+          "expected_target_role": "Architectural backdrop for the banquet."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA lively banquet scene unfolds as one of the figures rises to make a statement.\n\nTarget panel description:\nThe figure elaborates, making a hand gesture and addressing someone around him.\n\nPreserve the following recurring entities from the previous panel:\n1. Speaker: A figure standing and speaking with emphasis, adorned in decorative clothing.. Visual features: bearded; ornate robes; hat. Expected role in next panel: Speaker elaborating with gestures\n2. Banquet tables: Wooden tables positioned in the banquet scene.. Visual features: rectangular; on banquet tables. Expected role in next panel: Background objects in the banquet space\n3. Rectangular table microphones: Large pillars and canopy framing the banquet area.. Visual features: decorative columns; canopy. Expected role in next panel: Architectural backdrop for the banquet.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The figure elaborates, making a hand gesture and addressing someone around him. Keep these shared entities recognizable: Speaker, Banquet tables, Rectangular table microphones. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/025 san_guo_yan_yi/group_002/clip_008/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_002262",
+      "clip_id": "clip_009",
+      "original_clip_id": "group_002__clip_009",
+      "source_image": "split_clip_data/025 san_guo_yan_yi/group_002/clip_009/panel_001.png",
+      "target_reference_image": "split_clip_data/025 san_guo_yan_yi/group_002/clip_009/panel_002.png",
+      "source_caption_en": "A person stumbles backward, startled, near a large, ornate wooden gate held fast by a heavy beam.",
+      "target_caption_en": "Several armored warriors forcefully confront and overpower the individual, swords raised, while others observe nearby.",
+      "persistent_entities": [
+        {
+          "entity_id": "bg_01",
+          "name": "Ornate Wooden Gate",
+          "type": "scene_landmark",
+          "description": "An ornate wooden gate with detailed carvings, held closed by a heavy beam.",
+          "visual_features": [
+            "carved patterns",
+            "beam-style closure",
+            "arched design"
+          ],
+          "expected_target_role": "Scene element in the background, providing context for the confrontation."
+        },
+        {
+          "entity_id": "char_01",
+          "name": "Stumbling Individual",
+          "type": "main_character",
+          "description": "A person in traditional attire, seen reacting to events in both panels.",
+          "visual_features": [
+            "traditional robes",
+            "reactive posture",
+            "located near the gate"
+          ],
+          "expected_target_role": "Main subject involved in the confrontation."
+        },
+        {
+          "entity_id": "bg_02",
+          "name": "Stone Staircase",
+          "type": "background_entity",
+          "description": "Stairs leading to the gate, visually connecting the two panels.",
+          "visual_features": [
+            "stone texture",
+            "multiple steps",
+            "linked to the gate area"
+          ],
+          "expected_target_role": "Connecting feature in the scene."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA person stumbles backward, startled, near a large, ornate wooden gate held fast by a heavy beam.\n\nTarget panel description:\nSeveral armored warriors forcefully confront and overpower the individual, swords raised, while others observe nearby.\n\nPreserve the following recurring entities from the previous panel:\n1. Ornate Wooden Gate: An ornate wooden gate with detailed carvings, held closed by a heavy beam.. Visual features: carved patterns; beam-style closure; arched design. Expected role in next panel: Scene element in the background, providing context for the confrontation.\n2. Stumbling Individual: A person in traditional attire, seen reacting to events in both panels.. Visual features: traditional robes; reactive posture; located near the gate. Expected role in next panel: Main subject involved in the confrontation.\n3. Stone Staircase: Stairs leading to the gate, visually connecting the two panels.. Visual features: stone texture; multiple steps; linked to the gate area. Expected role in next panel: Connecting feature in the scene.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: Several armored warriors forcefully confront and overpower the individual, swords raised, while others observe nearby. Keep these shared entities recognizable: Ornate Wooden Gate, Stumbling Individual, Stone Staircase. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/025 san_guo_yan_yi/group_002/clip_009/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_002263",
+      "clip_id": "clip_010",
+      "original_clip_id": "group_002__clip_010",
+      "source_image": "split_clip_data/025 san_guo_yan_yi/group_002/clip_010/panel_001.png",
+      "target_reference_image": "split_clip_data/025 san_guo_yan_yi/group_002/clip_010/panel_002.png",
+      "source_caption_en": "Several individuals bow before a seated figure in a grand ceremonial hall.",
+      "target_caption_en": "A group of people stands near a table set with offerings, interacting in a chamber decorated with ornate details.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Seated figure on dais",
+          "type": "main_character",
+          "description": "A prominent figure seated in a ceremonial setting.",
+          "visual_features": [
+            "seated posture",
+            "ornate surroundings"
+          ],
+          "expected_target_role": "Central character in ceremonial scene."
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Decorative chamber",
+          "type": "scene_landmark",
+          "description": "An elaborately decorated location visible in both panels.",
+          "visual_features": [
+            "ornate decorations",
+            "structured interior"
+          ],
+          "expected_target_role": "Setting for ceremonial and social events."
+        },
+        {
+          "entity_id": "grp_01",
+          "name": "Group of people interacting",
+          "type": "crowd",
+          "description": "Group of people collectively participating in the scene.",
+          "visual_features": [
+            "interaction poses",
+            "traditional garments"
+          ],
+          "expected_target_role": "Participants in the depicted ceremony."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nSeveral individuals bow before a seated figure in a grand ceremonial hall.\n\nTarget panel description:\nA group of people stands near a table set with offerings, interacting in a chamber decorated with ornate details.\n\nPreserve the following recurring entities from the previous panel:\n1. Seated figure on dais: A prominent figure seated in a ceremonial setting.. Visual features: seated posture; ornate surroundings. Expected role in next panel: Central character in ceremonial scene.\n2. Decorative chamber: An elaborately decorated location visible in both panels.. Visual features: ornate decorations; structured interior. Expected role in next panel: Setting for ceremonial and social events.\n3. Group of people interacting: Group of people collectively participating in the scene.. Visual features: interaction poses; traditional garments. Expected role in next panel: Participants in the depicted ceremony.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: A group of people stands near a table set with offerings, interacting in a chamber decorated with ornate details. Keep these shared entities recognizable: Seated figure on dais, Decorative chamber, Group of people interacting. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/025 san_guo_yan_yi/group_002/clip_010/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    }
+  ]
+}

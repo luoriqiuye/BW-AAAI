@@ -1,0 +1,52 @@
+{
+  "book_name": "024_lu_ban_de_chuan_shuo",
+  "group_id": "group_006",
+  "source_group_dir": "split_clip_data/024_lu_ban_de_chuan_shuo/_vlm_refined_strict_clips/group_006",
+  "group_metadata_path": "metadata/groups/024_lu_ban_de_chuan_shuo/group_006.json",
+  "num_clips": 1,
+  "clips": [
+    {
+      "sample_id": "sample_002238",
+      "clip_id": "clip_001",
+      "original_clip_id": "group_006__clip_001",
+      "source_image": "split_clip_data/024_lu_ban_de_chuan_shuo/_vlm_refined_strict_clips/group_006/clip_001/panel_001.png",
+      "target_reference_image": "split_clip_data/024_lu_ban_de_chuan_shuo/_vlm_refined_strict_clips/group_006/clip_001/panel_002.png",
+      "source_caption_en": "A group of people stand near a wooden horse and converse under a tree, as one man prepares to walk away with a staff.",
+      "target_caption_en": "A person operates a mechanical wooden horse near a millstone while a woman with a tool approaches the horse.",
+      "persistent_entities": [
+        {
+          "entity_id": "obj_01",
+          "name": "The Wooden Horse",
+          "type": "prop",
+          "description": "A mechanical wooden horse, central to the workplace scene.",
+          "visual_features": [
+            "wooden material",
+            "horse shape",
+            "visible mechanical details"
+          ],
+          "expected_target_role": "central tool in the mechanical setup"
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "The Tree",
+          "type": "scene_landmark",
+          "description": "A tree providing shade, visible in the background of both panels.",
+          "visual_features": [
+            "dense foliage",
+            "tree trunk",
+            "branches"
+          ],
+          "expected_target_role": "background element of the outdoor scene"
+        }
+      ],
+      "entity_status": "usable_low_entity_count",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA group of people stand near a wooden horse and converse under a tree, as one man prepares to walk away with a staff.\n\nTarget panel description:\nA person operates a mechanical wooden horse near a millstone while a woman with a tool approaches the horse.\n\nPreserve the following recurring entities from the previous panel:\n1. The Wooden Horse: A mechanical wooden horse, central to the workplace scene.. Visual features: wooden material; horse shape; visible mechanical details. Expected role in next panel: central tool in the mechanical setup\n2. The Tree: A tree providing shade, visible in the background of both panels.. Visual features: dense foliage; tree trunk; branches. Expected role in next panel: background element of the outdoor scene\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: A person operates a mechanical wooden horse near a millstone while a woman with a tool approaches the horse. Keep these shared entities recognizable: The Wooden Horse, The Tree. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/024_lu_ban_de_chuan_shuo/_vlm_refined_strict_clips/group_006/clip_001/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": "Included entity metadata with status=usable_low_entity_count: Two shared entities are identified that are prominent and connect clearly between both panels."
+    }
+  ]
+}

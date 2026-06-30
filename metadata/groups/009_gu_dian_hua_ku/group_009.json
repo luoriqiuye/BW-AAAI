@@ -1,0 +1,472 @@
+{
+  "book_name": "009_gu_dian_hua_ku",
+  "group_id": "group_009",
+  "source_group_dir": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_009",
+  "group_metadata_path": "metadata/groups/009_gu_dian_hua_ku/group_009.json",
+  "num_clips": 9,
+  "clips": [
+    {
+      "sample_id": "sample_000641",
+      "clip_id": "clip_001",
+      "original_clip_id": "group_009__clip_001",
+      "source_image": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_009/clip_001/panel_001.png",
+      "target_reference_image": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_009/clip_001/panel_002.png",
+      "source_caption_en": "A group of individuals wearing traditional attire sit and stand around a round table, engaged in a discussion in a decorative room.",
+      "target_caption_en": "The discussion continues, with a person standing up near the head of the table, appearing to express a viewpoint.",
+      "persistent_entities": [
+        {
+          "entity_id": "bg_01",
+          "name": "decorative room interior",
+          "type": "scene_landmark",
+          "description": "An interior consisting of elements such as a wall with geometric patterns, a wooden lattice window, and a decorative vase, providing an ornate setting for the discussion.",
+          "visual_features": [
+            "wall with geometric patterns",
+            "ornamental wooden lattice window",
+            "decorative vase on stand"
+          ],
+          "expected_target_role": "background visuals that frame the narrative's ambiance"
+        },
+        {
+          "entity_id": "obj_01",
+          "name": "round table",
+          "type": "prop",
+          "description": "A round table positioned as the focus of the participants' gathering, adorned with items like cups and documents that suggest an ongoing discussion.",
+          "visual_features": [
+            "cylindrical shape",
+            "carved legs",
+            "objects placed on the surface"
+          ],
+          "expected_target_role": "central meeting point for the discussion participants"
+        },
+        {
+          "entity_id": "char_01",
+          "name": "person standing up and gesturing near the head of the table",
+          "type": "main_character",
+          "description": "A figure taking an active role in the scene, prominently positioned to communicate a viewpoint to the gathered individuals.",
+          "visual_features": [
+            "oriental traditional garb",
+            "gesturing posture",
+            "positioned near the head of the table"
+          ],
+          "expected_target_role": "leading the discussion"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA group of individuals wearing traditional attire sit and stand around a round table, engaged in a discussion in a decorative room.\n\nTarget panel description:\nThe discussion continues, with a person standing up near the head of the table, appearing to express a viewpoint.\n\nPreserve the following recurring entities from the previous panel:\n1. decorative room interior: An interior consisting of elements such as a wall with geometric patterns, a wooden lattice window, and a decorative vase, providing an ornate setting for the discussion.. Visual features: wall with geometric patterns; ornamental wooden lattice window; decorative vase on stand. Expected role in next panel: background visuals that frame the narrative's ambiance\n2. round table: A round table positioned as the focus of the participants' gathering, adorned with items like cups and documents that suggest an ongoing discussion.. Visual features: cylindrical shape; carved legs; objects placed on the surface. Expected role in next panel: central meeting point for the discussion participants\n3. person standing up and gesturing near the head of the table: A figure taking an active role in the scene, prominently positioned to communicate a viewpoint to the gathered individuals.. Visual features: oriental traditional garb; gesturing posture; positioned near the head of the table. Expected role in next panel: leading the discussion\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The discussion continues, with a person standing up near the head of the table, appearing to express a viewpoint. Keep these shared entities recognizable: decorative room interior, round table, person standing up and gesturing near the head of the table. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_009/clip_001/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_000642",
+      "clip_id": "clip_002",
+      "original_clip_id": "group_009__clip_002",
+      "source_image": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_009/clip_002/panel_001.png",
+      "target_reference_image": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_009/clip_002/panel_002.png",
+      "source_caption_en": "A group of individuals dressed in uniform stand on a ship's deck near some rope and ladders, observing a person emerging from a hatch.",
+      "target_caption_en": "The scene progresses to show the group gathered near a cannon with smoke surrounding them, seemingly addressing tactical decisions.",
+      "persistent_entities": [
+        {
+          "entity_id": "grp_01",
+          "name": "Crew Group",
+          "type": "crowd",
+          "description": "A group of people wearing similar uniforms, representing a crew.",
+          "visual_features": [
+            "group of people in uniform",
+            "standing together"
+          ],
+          "expected_target_role": "Maintain the context of the unified group of crew members."
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Ship Deck Cannon",
+          "type": "scene_landmark",
+          "description": "A cannon positioned on the deck, notable in the crew's gathering spot.",
+          "visual_features": [
+            "cannon present on ship deck",
+            "large and cylindrical"
+          ],
+          "expected_target_role": "Provide context to the ship's armament or tactical decisions."
+        },
+        {
+          "entity_id": "obj_01",
+          "name": "Deck Rope",
+          "type": "prop",
+          "description": "Coiled rope on the ship deck, used as a working tool or ship equipment.",
+          "visual_features": [
+            "rope tied onto deck",
+            "coiled near the gathering area"
+          ],
+          "expected_target_role": "Present as part of the environmental detail of the ship."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA group of individuals dressed in uniform stand on a ship's deck near some rope and ladders, observing a person emerging from a hatch.\n\nTarget panel description:\nThe scene progresses to show the group gathered near a cannon with smoke surrounding them, seemingly addressing tactical decisions.\n\nPreserve the following recurring entities from the previous panel:\n1. Crew Group: A group of people wearing similar uniforms, representing a crew.. Visual features: group of people in uniform; standing together. Expected role in next panel: Maintain the context of the unified group of crew members.\n2. Ship Deck Cannon: A cannon positioned on the deck, notable in the crew's gathering spot.. Visual features: cannon present on ship deck; large and cylindrical. Expected role in next panel: Provide context to the ship's armament or tactical decisions.\n3. Deck Rope: Coiled rope on the ship deck, used as a working tool or ship equipment.. Visual features: rope tied onto deck; coiled near the gathering area. Expected role in next panel: Present as part of the environmental detail of the ship.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The scene progresses to show the group gathered near a cannon with smoke surrounding them, seemingly addressing tactical decisions. Keep these shared entities recognizable: Crew Group, Ship Deck Cannon, Deck Rope. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_009/clip_002/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_000643",
+      "clip_id": "clip_003",
+      "original_clip_id": "group_009__clip_003",
+      "source_image": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_009/clip_003/panel_001.png",
+      "target_reference_image": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_009/clip_003/panel_002.png",
+      "source_caption_en": "A group of individuals are gathered around tables in a festive setting, with one person appearing to present something to the room.",
+      "target_caption_en": "Three individuals stand near a table, with one speaking to the others while gestures are exchanged.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Gesturing Person",
+          "type": "main_character",
+          "description": "A person wearing traditional clothing standing near a table, gesturing while interacting with others.",
+          "visual_features": [
+            "standing posture",
+            "Chinese traditional male attire",
+            "interaction with others near a table"
+          ],
+          "expected_target_role": "A participant in the discussion"
+        },
+        {
+          "entity_id": "supp_01",
+          "name": "Bearded Man with Hat",
+          "type": "supporting_character",
+          "description": "A figure with distinct headwear, situated toward the left in both panels, interacting with nearby individuals.",
+          "visual_features": [
+            "Chinese traditional male attire with headwear",
+            "standing position near a table in both panels"
+          ],
+          "expected_target_role": "An engaged conversationalist"
+        },
+        {
+          "entity_id": "obj_01",
+          "name": "Dining Table",
+          "type": "prop",
+          "description": "A table setup with food and utensils, serving as a central element in the scene.",
+          "visual_features": [
+            "wooden table and stools",
+            "Chinese meal settings"
+          ],
+          "expected_target_role": "Part of the setting for the conversation"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA group of individuals are gathered around tables in a festive setting, with one person appearing to present something to the room.\n\nTarget panel description:\nThree individuals stand near a table, with one speaking to the others while gestures are exchanged.\n\nPreserve the following recurring entities from the previous panel:\n1. Gesturing Person: A person wearing traditional clothing standing near a table, gesturing while interacting with others.. Visual features: standing posture; Chinese traditional male attire; interaction with others near a table. Expected role in next panel: A participant in the discussion\n2. Bearded Man with Hat: A figure with distinct headwear, situated toward the left in both panels, interacting with nearby individuals.. Visual features: Chinese traditional male attire with headwear; standing position near a table in both panels. Expected role in next panel: An engaged conversationalist\n3. Dining Table: A table setup with food and utensils, serving as a central element in the scene.. Visual features: wooden table and stools; Chinese meal settings. Expected role in next panel: Part of the setting for the conversation\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: Three individuals stand near a table, with one speaking to the others while gestures are exchanged. Keep these shared entities recognizable: Gesturing Person, Bearded Man with Hat, Dining Table. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_009/clip_003/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_000644",
+      "clip_id": "clip_004",
+      "original_clip_id": "group_009__clip_004",
+      "source_image": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_009/clip_004/panel_001.png",
+      "target_reference_image": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_009/clip_004/panel_002.png",
+      "source_caption_en": "Three people are seated in a small boat sailing on rough waters near the shore.",
+      "target_caption_en": "A confrontation occurs on the boat as waves crash around, with two of the individuals engaged in a struggle.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Boat Captain",
+          "type": "main_character",
+          "description": "An older individual managing the boat's steering from the stern.",
+          "visual_features": [
+            "seated on the stern",
+            "holding the rudder"
+          ],
+          "expected_target_role": "main"
+        },
+        {
+          "entity_id": "supp_01",
+          "name": "Middle Passenger",
+          "type": "supporting_character",
+          "description": "An individual who was seated centrally and becomes involved in the altercation.",
+          "visual_features": [
+            "seated mid-boat",
+            "actively involved in the struggle"
+          ],
+          "expected_target_role": "engaged in conflict"
+        },
+        {
+          "entity_id": "vehicle_01",
+          "name": "Boat and its Sail",
+          "type": "vehicle",
+          "description": "The boat utilized for sailing the waters including its prominent sail structure.",
+          "visual_features": [
+            "small wooden boat",
+            "large cloth sail"
+          ],
+          "expected_target_role": "collateral"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nThree people are seated in a small boat sailing on rough waters near the shore.\n\nTarget panel description:\nA confrontation occurs on the boat as waves crash around, with two of the individuals engaged in a struggle.\n\nPreserve the following recurring entities from the previous panel:\n1. Boat Captain: An older individual managing the boat's steering from the stern.. Visual features: seated on the stern; holding the rudder. Expected role in next panel: main\n2. Middle Passenger: An individual who was seated centrally and becomes involved in the altercation.. Visual features: seated mid-boat; actively involved in the struggle. Expected role in next panel: engaged in conflict\n3. Boat and its Sail: The boat utilized for sailing the waters including its prominent sail structure.. Visual features: small wooden boat; large cloth sail. Expected role in next panel: collateral\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: A confrontation occurs on the boat as waves crash around, with two of the individuals engaged in a struggle. Keep these shared entities recognizable: Boat Captain, Middle Passenger, Boat and its Sail. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_009/clip_004/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_000645",
+      "clip_id": "clip_005",
+      "original_clip_id": "group_009__clip_005",
+      "source_image": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_009/clip_005/panel_001.png",
+      "target_reference_image": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_009/clip_005/panel_002.png",
+      "source_caption_en": "A group of soldiers in formation are addressed by an officer holding a ceremonial object in front of banners.",
+      "target_caption_en": "Two officers seated near a large ceremonial drum interact as soldiers and banners stand present in formation nearby.",
+      "persistent_entities": [
+        {
+          "entity_id": "grp_01",
+          "name": "Soldier Formation",
+          "type": "crowd",
+          "description": "A group of soldiers standing in formation.",
+          "visual_features": [
+            "uniforms",
+            "aligned rows"
+          ],
+          "expected_target_role": "crowd formation"
+        },
+        {
+          "entity_id": "obj_01",
+          "name": "Ceremonial Drum",
+          "type": "prop",
+          "description": "A large ceremonial drum placed prominently.",
+          "visual_features": [
+            "cylindrical shape",
+            "decorative patterns"
+          ],
+          "expected_target_role": "ceremonial object"
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Ceremonial Banners",
+          "type": "scene_landmark",
+          "description": "Banners visible in the background.",
+          "visual_features": [
+            "fabric shapes",
+            "motion indication"
+          ],
+          "expected_target_role": "scene decoration"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA group of soldiers in formation are addressed by an officer holding a ceremonial object in front of banners.\n\nTarget panel description:\nTwo officers seated near a large ceremonial drum interact as soldiers and banners stand present in formation nearby.\n\nPreserve the following recurring entities from the previous panel:\n1. Soldier Formation: A group of soldiers standing in formation.. Visual features: uniforms; aligned rows. Expected role in next panel: crowd formation\n2. Ceremonial Drum: A large ceremonial drum placed prominently.. Visual features: cylindrical shape; decorative patterns. Expected role in next panel: ceremonial object\n3. Ceremonial Banners: Banners visible in the background.. Visual features: fabric shapes; motion indication. Expected role in next panel: scene decoration\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: Two officers seated near a large ceremonial drum interact as soldiers and banners stand present in formation nearby. Keep these shared entities recognizable: Soldier Formation, Ceremonial Drum, Ceremonial Banners. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_009/clip_005/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_000646",
+      "clip_id": "clip_006",
+      "original_clip_id": "group_009__clip_006",
+      "source_image": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_009/clip_006/panel_001.png",
+      "target_reference_image": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_009/clip_006/panel_002.png",
+      "source_caption_en": "Crew members are gathered on the deck of a ship adorned with nautical and dragon motifs.",
+      "target_caption_en": "Two individuals on a ship converse with gestures as waves crash in the background.",
+      "persistent_entities": [
+        {
+          "entity_id": "bg_01",
+          "name": "Ship Bow",
+          "type": "scene_landmark",
+          "description": "The bow of a ship adorned with nautical features and a dragon motif.",
+          "visual_features": [
+            "Dragon motif",
+            "Portholes",
+            "Cannon barrel visible in Panel 2"
+          ],
+          "expected_target_role": "Background feature for thematic context."
+        },
+        {
+          "entity_id": "grp_01",
+          "name": "Crew Members",
+          "type": "crowd",
+          "description": "Two individuals on the deck, conversing with gestures.",
+          "visual_features": [
+            "Distinct traditional outfits",
+            "Engaged in animated discussion"
+          ],
+          "expected_target_role": "Central participants in depicted scene."
+        }
+      ],
+      "entity_status": "usable_low_entity_count",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nCrew members are gathered on the deck of a ship adorned with nautical and dragon motifs.\n\nTarget panel description:\nTwo individuals on a ship converse with gestures as waves crash in the background.\n\nPreserve the following recurring entities from the previous panel:\n1. Ship Bow: The bow of a ship adorned with nautical features and a dragon motif.. Visual features: Dragon motif; Portholes; Cannon barrel visible in Panel 2. Expected role in next panel: Background feature for thematic context.\n2. Crew Members: Two individuals on the deck, conversing with gestures.. Visual features: Distinct traditional outfits; Engaged in animated discussion. Expected role in next panel: Central participants in depicted scene.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: Two individuals on a ship converse with gestures as waves crash in the background. Keep these shared entities recognizable: Ship Bow, Crew Members. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_009/clip_006/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": "Included entity metadata with status=usable_low_entity_count: Focused on identifying persistent entities shared and clearly visible in both panels."
+    },
+    {
+      "sample_id": "sample_000647",
+      "clip_id": "clip_007",
+      "original_clip_id": "group_009__clip_007",
+      "source_image": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_009/clip_007/panel_001.png",
+      "target_reference_image": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_009/clip_007/panel_002.png",
+      "source_caption_en": "A fleet of ships battles with fierce waves under cloudy skies, with one vessel prominently in the foreground.",
+      "target_caption_en": "Two individuals stand on the deck of a ship, one raising a hand commandingly, as smoke rises dramatically in the backdrop.",
+      "persistent_entities": [
+        {
+          "entity_id": "vehicle_01",
+          "name": "main_ship",
+          "type": "vehicle",
+          "description": "The main ship prominently seen in the forefront of the panel.",
+          "visual_features": [
+            "large vessel",
+            "cabin details",
+            "smoke stack"
+          ],
+          "expected_target_role": "Provide a central subject and setting for character interaction and narrative progression."
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "smoke_stack",
+          "type": "scene_landmark",
+          "description": "A noticeable smoke stack indicating activity aboard the ship.",
+          "visual_features": [
+            "vertical column",
+            "produces smoke"
+          ],
+          "expected_target_role": "Gives context that links to the alarming situation described visually."
+        },
+        {
+          "entity_id": "bg_02",
+          "name": "deck_structure",
+          "type": "background_entity",
+          "description": "The deck of the ship from which the characters are shown.",
+          "visual_features": [
+            "flat top surface",
+            "details resembling railing"
+          ],
+          "expected_target_role": "Serves as a platform for character actions and interactions."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA fleet of ships battles with fierce waves under cloudy skies, with one vessel prominently in the foreground.\n\nTarget panel description:\nTwo individuals stand on the deck of a ship, one raising a hand commandingly, as smoke rises dramatically in the backdrop.\n\nPreserve the following recurring entities from the previous panel:\n1. main_ship: The main ship prominently seen in the forefront of the panel.. Visual features: large vessel; cabin details; smoke stack. Expected role in next panel: Provide a central subject and setting for character interaction and narrative progression.\n2. smoke_stack: A noticeable smoke stack indicating activity aboard the ship.. Visual features: vertical column; produces smoke. Expected role in next panel: Gives context that links to the alarming situation described visually.\n3. deck_structure: The deck of the ship from which the characters are shown.. Visual features: flat top surface; details resembling railing. Expected role in next panel: Serves as a platform for character actions and interactions.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: Two individuals stand on the deck of a ship, one raising a hand commandingly, as smoke rises dramatically in the backdrop. Keep these shared entities recognizable: main_ship, smoke_stack, deck_structure. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_009/clip_007/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_000648",
+      "clip_id": "clip_008",
+      "original_clip_id": "group_009__clip_008",
+      "source_image": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_009/clip_008/panel_001.png",
+      "target_reference_image": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_009/clip_008/panel_002.png",
+      "source_caption_en": "Several people are on a ship as two individuals ascend a ladder from the water below.",
+      "target_caption_en": "A group of men converse and seem to confront one another on the deck of the ship, with smoke rising around them.",
+      "persistent_entities": [
+        {
+          "entity_id": "supp_01",
+          "name": "Character ascending ladder",
+          "type": "supporting_character",
+          "description": "A man ascending the ladder from the water in the first panel, and interacting on the deck in the second.",
+          "visual_features": [
+            "posed on a ladder",
+            "facial hair"
+          ],
+          "expected_target_role": "main_character"
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Ship deck area",
+          "type": "scene_landmark",
+          "description": "The main deck of the ship present in both panels, acting as the main setting.",
+          "visual_features": [
+            "handrails",
+            "ship structural elements"
+          ],
+          "expected_target_role": "main_character"
+        },
+        {
+          "entity_id": "obj_01",
+          "name": "Flag on a pole",
+          "type": "prop",
+          "description": "A flag on a pole visible both on the deck in the panels, tying the setting together.",
+          "visual_features": [
+            "flags",
+            "banner symbols"
+          ],
+          "expected_target_role": "main_character"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nSeveral people are on a ship as two individuals ascend a ladder from the water below.\n\nTarget panel description:\nA group of men converse and seem to confront one another on the deck of the ship, with smoke rising around them.\n\nPreserve the following recurring entities from the previous panel:\n1. Character ascending ladder: A man ascending the ladder from the water in the first panel, and interacting on the deck in the second.. Visual features: posed on a ladder; facial hair. Expected role in next panel: main_character\n2. Ship deck area: The main deck of the ship present in both panels, acting as the main setting.. Visual features: handrails; ship structural elements. Expected role in next panel: main_character\n3. Flag on a pole: A flag on a pole visible both on the deck in the panels, tying the setting together.. Visual features: flags; banner symbols. Expected role in next panel: main_character\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: A group of men converse and seem to confront one another on the deck of the ship, with smoke rising around them. Keep these shared entities recognizable: Character ascending ladder, Ship deck area, Flag on a pole. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_009/clip_008/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_000649",
+      "clip_id": "clip_009",
+      "original_clip_id": "group_009__clip_009",
+      "source_image": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_009/clip_009/panel_001.png",
+      "target_reference_image": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_009/clip_009/panel_002.png",
+      "source_caption_en": "A crowd gathers outside a gated structure, with some people ascending the stairs while others move in various directions.",
+      "target_caption_en": "A person stands and addresses the gathered crowd on the steps as two armed individuals look on nearby.",
+      "persistent_entities": [
+        {
+          "entity_id": "bg_01",
+          "name": "Entrance gate",
+          "type": "scene_landmark",
+          "description": "The front facade of a gated structure with elaborate details.",
+          "visual_features": [
+            "arched gate",
+            "decorative details"
+          ],
+          "expected_target_role": "scene context"
+        },
+        {
+          "entity_id": "grp_01",
+          "name": "Gathered crowd",
+          "type": "crowd",
+          "description": "A group of individuals gathered in significant number, symbolizing the scene's crowd.",
+          "visual_features": [
+            "diverse individuals of various postures",
+            "large group"
+          ],
+          "expected_target_role": "scene focus"
+        },
+        {
+          "entity_id": "bg_02",
+          "name": "Staircase",
+          "type": "scene_landmark",
+          "description": "Stairs connecting the main level to the gates, central focus.",
+          "visual_features": [
+            "long flight of stairs",
+            "located in the central axis"
+          ],
+          "expected_target_role": "environment context"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA crowd gathers outside a gated structure, with some people ascending the stairs while others move in various directions.\n\nTarget panel description:\nA person stands and addresses the gathered crowd on the steps as two armed individuals look on nearby.\n\nPreserve the following recurring entities from the previous panel:\n1. Entrance gate: The front facade of a gated structure with elaborate details.. Visual features: arched gate; decorative details. Expected role in next panel: scene context\n2. Gathered crowd: A group of individuals gathered in significant number, symbolizing the scene's crowd.. Visual features: diverse individuals of various postures; large group. Expected role in next panel: scene focus\n3. Staircase: Stairs connecting the main level to the gates, central focus.. Visual features: long flight of stairs; located in the central axis. Expected role in next panel: environment context\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: A person stands and addresses the gathered crowd on the steps as two armed individuals look on nearby. Keep these shared entities recognizable: Entrance gate, Gathered crowd, Staircase. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/009_gu_dian_hua_ku/_vlm_refined_strict_clips/group_009/clip_009/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    }
+  ]
+}

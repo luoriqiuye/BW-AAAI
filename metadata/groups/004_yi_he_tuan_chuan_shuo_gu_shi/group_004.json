@@ -1,0 +1,1016 @@
+{
+  "book_name": "004_yi_he_tuan_chuan_shuo_gu_shi",
+  "group_id": "group_004",
+  "source_group_dir": "split_clip_data/004_yi_he_tuan_chuan_shuo_gu_shi/group_004",
+  "group_metadata_path": "metadata/groups/004_yi_he_tuan_chuan_shuo_gu_shi/group_004.json",
+  "num_clips": 19,
+  "clips": [
+    {
+      "sample_id": "sample_000239",
+      "clip_id": "clip_001",
+      "original_clip_id": "group_004__clip_001",
+      "source_image": "split_clip_data/004_yi_he_tuan_chuan_shuo_gu_shi/group_004/clip_001/panel_001.png",
+      "target_reference_image": "split_clip_data/004_yi_he_tuan_chuan_shuo_gu_shi/group_004/clip_001/panel_002.png",
+      "source_caption_en": "Several individuals are seated under a pine tree near the edge of a platform, engaging in a moment of rest with a bustling village scene in the background.",
+      "target_caption_en": "One individual stands with a staff near the tree, while the village scene in the background remains lively.",
+      "persistent_entities": [
+        {
+          "entity_id": "bg_01",
+          "name": "Pine Tree",
+          "type": "scene_landmark",
+          "description": "A large pine tree beside the platform featured in both panels.",
+          "visual_features": [
+            "branching structure",
+            "large presence",
+            "center location"
+          ],
+          "expected_target_role": "scene consistency"
+        },
+        {
+          "entity_id": "char_01",
+          "name": "Individual with Staff",
+          "type": "main_character",
+          "description": "A visually prominent man seated under the pine tree in the first panel and standing with a staff in the second panel.",
+          "visual_features": [
+            "human figure",
+            "hand gesture",
+            "staff presence"
+          ],
+          "expected_target_role": "main character"
+        },
+        {
+          "entity_id": "grp_01",
+          "name": "Village Crowd",
+          "type": "crowd",
+          "description": "Crowd of people visible in the background near a building and a market scene.",
+          "visual_features": [
+            "group of figures",
+            "movement",
+            "market setting"
+          ],
+          "expected_target_role": "background scene continuity"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nSeveral individuals are seated under a pine tree near the edge of a platform, engaging in a moment of rest with a bustling village scene in the background.\n\nTarget panel description:\nOne individual stands with a staff near the tree, while the village scene in the background remains lively.\n\nPreserve the following recurring entities from the previous panel:\n1. Pine Tree: A large pine tree beside the platform featured in both panels.. Visual features: branching structure; large presence; center location. Expected role in next panel: scene consistency\n2. Individual with Staff: A visually prominent man seated under the pine tree in the first panel and standing with a staff in the second panel.. Visual features: human figure; hand gesture; staff presence. Expected role in next panel: main character\n3. Village Crowd: Crowd of people visible in the background near a building and a market scene.. Visual features: group of figures; movement; market setting. Expected role in next panel: background scene continuity\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: One individual stands with a staff near the tree, while the village scene in the background remains lively. Keep these shared entities recognizable: Pine Tree, Individual with Staff, Village Crowd. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/004_yi_he_tuan_chuan_shuo_gu_shi/group_004/clip_001/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_000240",
+      "clip_id": "clip_002",
+      "original_clip_id": "group_004__clip_002",
+      "source_image": "split_clip_data/004_yi_he_tuan_chuan_shuo_gu_shi/group_004/clip_002/panel_001.png",
+      "target_reference_image": "split_clip_data/004_yi_he_tuan_chuan_shuo_gu_shi/group_004/clip_002/panel_002.png",
+      "source_caption_en": "A group of soldiers gathers as one speaks to another while pointing at the terrain ahead.",
+      "target_caption_en": "The soldiers set fire to the terrain, creating clouds of smoke and a blazing field.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Foreground soldier",
+          "type": "main_character",
+          "description": "A soldier positioned prominently in the foreground, wearing a noticeable uniform with specific gear.",
+          "visual_features": [
+            "Distinguished uniform",
+            "Standing posture",
+            "Engaging with others"
+          ],
+          "expected_target_role": "A key figure interacting with others actively in both panels."
+        },
+        {
+          "entity_id": "grp_01",
+          "name": "Group of soldiers",
+          "type": "crowd",
+          "description": "A collective of soldiers depicted in both panels as coordinated groups involved in shared action.",
+          "visual_features": [
+            "Soldiers holding rifles",
+            "Marching or standing together",
+            "Wearing similar attire"
+          ],
+          "expected_target_role": "Groups shown performing coordinated actions across the panels."
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Grassy terrain",
+          "type": "scene_landmark",
+          "description": "The physical landscape visible in both panels that serves as the location of the events.",
+          "visual_features": [
+            "Ground with foliage",
+            "Visible firefighting actions"
+          ],
+          "expected_target_role": "Terrain shown actively changing between the panels based on the narrative."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA group of soldiers gathers as one speaks to another while pointing at the terrain ahead.\n\nTarget panel description:\nThe soldiers set fire to the terrain, creating clouds of smoke and a blazing field.\n\nPreserve the following recurring entities from the previous panel:\n1. Foreground soldier: A soldier positioned prominently in the foreground, wearing a noticeable uniform with specific gear.. Visual features: Distinguished uniform; Standing posture; Engaging with others. Expected role in next panel: A key figure interacting with others actively in both panels.\n2. Group of soldiers: A collective of soldiers depicted in both panels as coordinated groups involved in shared action.. Visual features: Soldiers holding rifles; Marching or standing together; Wearing similar attire. Expected role in next panel: Groups shown performing coordinated actions across the panels.\n3. Grassy terrain: The physical landscape visible in both panels that serves as the location of the events.. Visual features: Ground with foliage; Visible firefighting actions. Expected role in next panel: Terrain shown actively changing between the panels based on the narrative.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The soldiers set fire to the terrain, creating clouds of smoke and a blazing field. Keep these shared entities recognizable: Foreground soldier, Group of soldiers, Grassy terrain. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/004_yi_he_tuan_chuan_shuo_gu_shi/group_004/clip_002/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_000241",
+      "clip_id": "clip_003",
+      "original_clip_id": "group_004__clip_003",
+      "source_image": "split_clip_data/004_yi_he_tuan_chuan_shuo_gu_shi/group_004/clip_003/panel_001.png",
+      "target_reference_image": "split_clip_data/004_yi_he_tuan_chuan_shuo_gu_shi/group_004/clip_003/panel_002.png",
+      "source_caption_en": "A group of people armed with weapons approach the entrance of a church marked with a cross on its steeple.",
+      "target_caption_en": "The group breaks through the church door and forces their way inside as individuals struggle against them.",
+      "persistent_entities": [
+        {
+          "entity_id": "bg_01",
+          "name": "church",
+          "type": "scene_landmark",
+          "description": "The church building with distinctive architecture, including its cross steeple and large entrance.",
+          "visual_features": [
+            "large building",
+            "steeple with cross",
+            "arched entrance"
+          ],
+          "expected_target_role": "Serves as the primary location for the scene's events."
+        },
+        {
+          "entity_id": "grp_01",
+          "name": "armed group",
+          "type": "crowd",
+          "description": "A crowd of armed individuals gathered together, visible interacting around the church in both panels.",
+          "visual_features": [
+            "group of individuals",
+            "varied clothing",
+            "carrying weapons"
+          ],
+          "expected_target_role": "Part of the group attacking and storming the church."
+        },
+        {
+          "entity_id": "bg_02",
+          "name": "large tree",
+          "type": "background_entity",
+          "description": "A prominent tree situated near the church, part of the background composition.",
+          "visual_features": [
+            "tree with branches",
+            "large and leafy"
+          ],
+          "expected_target_role": "Part of the environmental backdrop."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA group of people armed with weapons approach the entrance of a church marked with a cross on its steeple.\n\nTarget panel description:\nThe group breaks through the church door and forces their way inside as individuals struggle against them.\n\nPreserve the following recurring entities from the previous panel:\n1. church: The church building with distinctive architecture, including its cross steeple and large entrance.. Visual features: large building; steeple with cross; arched entrance. Expected role in next panel: Serves as the primary location for the scene's events.\n2. armed group: A crowd of armed individuals gathered together, visible interacting around the church in both panels.. Visual features: group of individuals; varied clothing; carrying weapons. Expected role in next panel: Part of the group attacking and storming the church.\n3. large tree: A prominent tree situated near the church, part of the background composition.. Visual features: tree with branches; large and leafy. Expected role in next panel: Part of the environmental backdrop.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The group breaks through the church door and forces their way inside as individuals struggle against them. Keep these shared entities recognizable: church, armed group, large tree. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/004_yi_he_tuan_chuan_shuo_gu_shi/group_004/clip_003/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_000242",
+      "clip_id": "clip_004",
+      "original_clip_id": "group_004__clip_004",
+      "source_image": "split_clip_data/004_yi_he_tuan_chuan_shuo_gu_shi/group_004/clip_004/panel_001.png",
+      "target_reference_image": "split_clip_data/004_yi_he_tuan_chuan_shuo_gu_shi/group_004/clip_004/panel_002.png",
+      "source_caption_en": "A man stands confidently amidst swirling clouds as soldiers on horseback appear in the foreground.",
+      "target_caption_en": "The scene transitions to chaos as the soldiers and horses are overwhelmed by raging waters in a flood-like environment.",
+      "persistent_entities": [
+        {
+          "entity_id": "grp_01",
+          "name": "Horse with soldier",
+          "type": "crowd",
+          "description": "A group of horses being ridden by soldiers depicted in both panels.",
+          "visual_features": [
+            "horse",
+            "mounted soldier"
+          ],
+          "expected_target_role": "Maintain the consistency of the identified soldier group and their involvement."
+        },
+        {
+          "entity_id": "char_01",
+          "name": "Man standing prominently",
+          "type": "main_character",
+          "description": "A man depicted prominently in panel 1, but visible amidst chaos in panel 2.",
+          "visual_features": [
+            "standing posture",
+            "clear figure depiction"
+          ],
+          "expected_target_role": "Center of the scene in Panel 1, amidst chaos in Panel 2."
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Swirling clouds or water",
+          "type": "background_entity",
+          "description": "A prevalent background feature indicative of both clouds and water.",
+          "visual_features": [
+            "swirls",
+            "water-like formations"
+          ],
+          "expected_target_role": "Emphasize the natural elements consistent across scenes."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA man stands confidently amidst swirling clouds as soldiers on horseback appear in the foreground.\n\nTarget panel description:\nThe scene transitions to chaos as the soldiers and horses are overwhelmed by raging waters in a flood-like environment.\n\nPreserve the following recurring entities from the previous panel:\n1. Horse with soldier: A group of horses being ridden by soldiers depicted in both panels.. Visual features: horse; mounted soldier. Expected role in next panel: Maintain the consistency of the identified soldier group and their involvement.\n2. Man standing prominently: A man depicted prominently in panel 1, but visible amidst chaos in panel 2.. Visual features: standing posture; clear figure depiction. Expected role in next panel: Center of the scene in Panel 1, amidst chaos in Panel 2.\n3. Swirling clouds or water: A prevalent background feature indicative of both clouds and water.. Visual features: swirls; water-like formations. Expected role in next panel: Emphasize the natural elements consistent across scenes.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The scene transitions to chaos as the soldiers and horses are overwhelmed by raging waters in a flood-like environment. Keep these shared entities recognizable: Horse with soldier, Man standing prominently, Swirling clouds or water. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/004_yi_he_tuan_chuan_shuo_gu_shi/group_004/clip_004/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_000243",
+      "clip_id": "clip_005",
+      "original_clip_id": "group_004__clip_005",
+      "source_image": "split_clip_data/004_yi_he_tuan_chuan_shuo_gu_shi/group_004/clip_005/panel_001.png",
+      "target_reference_image": "split_clip_data/004_yi_he_tuan_chuan_shuo_gu_shi/group_004/clip_005/panel_002.png",
+      "source_caption_en": "A large figure strikes down opponents with powerful blows as enemies surround the scene among swirling clouds.",
+      "target_caption_en": "The same figure uproots a massive tree, swinging it to fend off the surrounding enemies retreating in chaos.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Large Figure",
+          "type": "main_character",
+          "description": "The central character depicted as a large, powerful individual performing actions.",
+          "visual_features": [
+            "Robust stance",
+            "Bandana on head, flowing clothing",
+            "Dynamic poses illustrating action"
+          ],
+          "expected_target_role": "Central figure leading the action in both panels."
+        },
+        {
+          "entity_id": "grp_01",
+          "name": "Surrounding Enemies",
+          "type": "crowd",
+          "description": "Enemies surrounding the main character in the scene.",
+          "visual_features": [
+            "Groups in chaotic arrangement",
+            "Various dynamic poses"
+          ],
+          "expected_target_role": "Opponents engaged with the central figure."
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Swirling Clouds",
+          "type": "background_entity",
+          "description": "Artistic depiction of clouds contributing to the scene's atmosphere.",
+          "visual_features": [
+            "Cloud formations",
+            "Curved lines and voluminous shapes"
+          ],
+          "expected_target_role": "Environmental feature visible in both panels."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA large figure strikes down opponents with powerful blows as enemies surround the scene among swirling clouds.\n\nTarget panel description:\nThe same figure uproots a massive tree, swinging it to fend off the surrounding enemies retreating in chaos.\n\nPreserve the following recurring entities from the previous panel:\n1. Large Figure: The central character depicted as a large, powerful individual performing actions.. Visual features: Robust stance; Bandana on head, flowing clothing; Dynamic poses illustrating action. Expected role in next panel: Central figure leading the action in both panels.\n2. Surrounding Enemies: Enemies surrounding the main character in the scene.. Visual features: Groups in chaotic arrangement; Various dynamic poses. Expected role in next panel: Opponents engaged with the central figure.\n3. Swirling Clouds: Artistic depiction of clouds contributing to the scene's atmosphere.. Visual features: Cloud formations; Curved lines and voluminous shapes. Expected role in next panel: Environmental feature visible in both panels.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The same figure uproots a massive tree, swinging it to fend off the surrounding enemies retreating in chaos. Keep these shared entities recognizable: Large Figure, Surrounding Enemies, Swirling Clouds. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/004_yi_he_tuan_chuan_shuo_gu_shi/group_004/clip_005/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_000244",
+      "clip_id": "clip_006",
+      "original_clip_id": "group_004__clip_006",
+      "source_image": "split_clip_data/004_yi_he_tuan_chuan_shuo_gu_shi/group_004/clip_006/panel_001.png",
+      "target_reference_image": "split_clip_data/004_yi_he_tuan_chuan_shuo_gu_shi/group_004/clip_006/panel_002.png",
+      "source_caption_en": "The man on the horse points at the other character advancing boldly towards him, amid a crowd witnessing the scene.",
+      "target_caption_en": "The man riding the horse smirks at the advancing figure, addressing them with confidence, while the onlookers observe.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Young Man",
+          "type": "main_character",
+          "description": "A young character gesturing passionately, drawing attention.",
+          "visual_features": [
+            "stands on the left, pointing arm position, clothing style"
+          ],
+          "expected_target_role": "A primary character engaging in conflict."
+        },
+        {
+          "entity_id": "char_02",
+          "name": "Man on Horse",
+          "type": "main_character",
+          "description": "A mounted figure directing remarks at others.",
+          "visual_features": [
+            "horse-mounted figure, calm expression, outfit style"
+          ],
+          "expected_target_role": "A contrasting figure engaged in the scene."
+        },
+        {
+          "entity_id": "grp_01",
+          "name": "Crowd Observers",
+          "type": "crowd",
+          "description": "A group observing the scene attentively.",
+          "visual_features": [
+            "crowd stance, various outfits, attentive posture"
+          ],
+          "expected_target_role": "A passive crowd supporting narrative tension."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nThe man on the horse points at the other character advancing boldly towards him, amid a crowd witnessing the scene.\n\nTarget panel description:\nThe man riding the horse smirks at the advancing figure, addressing them with confidence, while the onlookers observe.\n\nPreserve the following recurring entities from the previous panel:\n1. Young Man: A young character gesturing passionately, drawing attention.. Visual features: stands on the left, pointing arm position, clothing style. Expected role in next panel: A primary character engaging in conflict.\n2. Man on Horse: A mounted figure directing remarks at others.. Visual features: horse-mounted figure, calm expression, outfit style. Expected role in next panel: A contrasting figure engaged in the scene.\n3. Crowd Observers: A group observing the scene attentively.. Visual features: crowd stance, various outfits, attentive posture. Expected role in next panel: A passive crowd supporting narrative tension.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The man riding the horse smirks at the advancing figure, addressing them with confidence, while the onlookers observe. Keep these shared entities recognizable: Young Man, Man on Horse, Crowd Observers. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/004_yi_he_tuan_chuan_shuo_gu_shi/group_004/clip_006/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_000245",
+      "clip_id": "clip_007",
+      "original_clip_id": "group_004__clip_007",
+      "source_image": "split_clip_data/004_yi_he_tuan_chuan_shuo_gu_shi/group_004/clip_007/panel_001.png",
+      "target_reference_image": "split_clip_data/004_yi_he_tuan_chuan_shuo_gu_shi/group_004/clip_007/panel_002.png",
+      "source_caption_en": "A group of armed individuals charges forward on a battlefield equipped with swords and spears, moving past a railway line towards a structure in the distance.",
+      "target_caption_en": "The group engages in a chaotic battle with opponents using firearms and cavalry, and a mounted figure leads a charge across the railway line.",
+      "persistent_entities": [
+        {
+          "entity_id": "grp_01",
+          "name": "Group of Advancing Soldiers",
+          "type": "crowd",
+          "description": "A group of soldiers advancing forward, holding various melee weapons.",
+          "visual_features": [
+            "group posture indicating movement",
+            "weapons visible such as swords and spears",
+            "distinct clothing styles suggesting a military group"
+          ],
+          "expected_target_role": "active participants in a battlefield scene"
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Railway Line",
+          "type": "scene_landmark",
+          "description": "A railway line spanning across the battlefield and featured in the background.",
+          "visual_features": [
+            "horizontal lines running across the ground",
+            "repetitive pattern resembling a train track"
+          ],
+          "expected_target_role": "important setting element in the scene"
+        },
+        {
+          "entity_id": "bg_02",
+          "name": "Distant Structure with Smoke",
+          "type": "background_entity",
+          "description": "A distant structure in the background that seems to be producing smoke.",
+          "visual_features": [
+            "building outline with low profile",
+            "smoke clouds emanating from it"
+          ],
+          "expected_target_role": "notable background landmark contributing to context"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA group of armed individuals charges forward on a battlefield equipped with swords and spears, moving past a railway line towards a structure in the distance.\n\nTarget panel description:\nThe group engages in a chaotic battle with opponents using firearms and cavalry, and a mounted figure leads a charge across the railway line.\n\nPreserve the following recurring entities from the previous panel:\n1. Group of Advancing Soldiers: A group of soldiers advancing forward, holding various melee weapons.. Visual features: group posture indicating movement; weapons visible such as swords and spears; distinct clothing styles suggesting a military group. Expected role in next panel: active participants in a battlefield scene\n2. Railway Line: A railway line spanning across the battlefield and featured in the background.. Visual features: horizontal lines running across the ground; repetitive pattern resembling a train track. Expected role in next panel: important setting element in the scene\n3. Distant Structure with Smoke: A distant structure in the background that seems to be producing smoke.. Visual features: building outline with low profile; smoke clouds emanating from it. Expected role in next panel: notable background landmark contributing to context\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The group engages in a chaotic battle with opponents using firearms and cavalry, and a mounted figure leads a charge across the railway line. Keep these shared entities recognizable: Group of Advancing Soldiers, Railway Line, Distant Structure with Smoke. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/004_yi_he_tuan_chuan_shuo_gu_shi/group_004/clip_007/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_000246",
+      "clip_id": "clip_008",
+      "original_clip_id": "group_004__clip_008",
+      "source_image": "split_clip_data/004_yi_he_tuan_chuan_shuo_gu_shi/group_004/clip_008/panel_001.png",
+      "target_reference_image": "split_clip_data/004_yi_he_tuan_chuan_shuo_gu_shi/group_004/clip_008/panel_002.png",
+      "source_caption_en": "A group of soldiers with rifles and bayonets advances towards a group of civilians near a riverbank.",
+      "target_caption_en": "As the soldiers engage, the civilians retaliate by overwhelming them, leading to a chaotic battle near the riverbank.",
+      "persistent_entities": [
+        {
+          "entity_id": "grp_01",
+          "name": "Soldier Group",
+          "type": "crowd",
+          "description": "A group of soldiers advancing with rifles and bayonets.",
+          "visual_features": [
+            "Uniforms",
+            "Rifles with bayonets"
+          ],
+          "expected_target_role": "Antagonists in the development of the battle."
+        },
+        {
+          "entity_id": "grp_02",
+          "name": "Civilian Crowd",
+          "type": "crowd",
+          "description": "A group of civilians reacting and resisting.",
+          "visual_features": [
+            "Diverse civilian attire",
+            "Holding random objects as potential weapons"
+          ],
+          "expected_target_role": "Participants in defending themselves, establishing resistance."
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Riverbank Landform",
+          "type": "scene_landmark",
+          "description": "The riverbank defining the battleground setting.",
+          "visual_features": [
+            "Winding river",
+            "Vegetated slopes and banks"
+          ],
+          "expected_target_role": "Establishes the location of the action."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA group of soldiers with rifles and bayonets advances towards a group of civilians near a riverbank.\n\nTarget panel description:\nAs the soldiers engage, the civilians retaliate by overwhelming them, leading to a chaotic battle near the riverbank.\n\nPreserve the following recurring entities from the previous panel:\n1. Soldier Group: A group of soldiers advancing with rifles and bayonets.. Visual features: Uniforms; Rifles with bayonets. Expected role in next panel: Antagonists in the development of the battle.\n2. Civilian Crowd: A group of civilians reacting and resisting.. Visual features: Diverse civilian attire; Holding random objects as potential weapons. Expected role in next panel: Participants in defending themselves, establishing resistance.\n3. Riverbank Landform: The riverbank defining the battleground setting.. Visual features: Winding river; Vegetated slopes and banks. Expected role in next panel: Establishes the location of the action.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: As the soldiers engage, the civilians retaliate by overwhelming them, leading to a chaotic battle near the riverbank. Keep these shared entities recognizable: Soldier Group, Civilian Crowd, Riverbank Landform. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/004_yi_he_tuan_chuan_shuo_gu_shi/group_004/clip_008/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_000247",
+      "clip_id": "clip_009",
+      "original_clip_id": "group_004__clip_009",
+      "source_image": "split_clip_data/004_yi_he_tuan_chuan_shuo_gu_shi/group_004/clip_009/panel_001.png",
+      "target_reference_image": "split_clip_data/004_yi_he_tuan_chuan_shuo_gu_shi/group_004/clip_009/panel_002.png",
+      "source_caption_en": "A man forcefully kicks away several opponents surrounding him during an intense battle.",
+      "target_caption_en": "The man swings a sword, advancing through his opponents who are falling back in his path of combat.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Main combatant",
+          "type": "main_character",
+          "description": "A central figure dynamically engaging in combat.",
+          "visual_features": [
+            "long robes",
+            "motion depiction"
+          ],
+          "expected_target_role": "Protagonist leading the combat."
+        },
+        {
+          "entity_id": "grp_01",
+          "name": "Opposing group",
+          "type": "crowd",
+          "description": "Group of adversaries interacting with the main character.",
+          "visual_features": [
+            "peripheral positioning",
+            "aggressive postures"
+          ],
+          "expected_target_role": "Act as opposition in the combat scenario."
+        },
+        {
+          "entity_id": "weapon_01",
+          "name": "Sword",
+          "type": "weapon",
+          "description": "A weapon used by the main character.",
+          "visual_features": [
+            "sharp blade",
+            "depicted in use"
+          ],
+          "expected_target_role": "Tool aiding the main character in combat."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA man forcefully kicks away several opponents surrounding him during an intense battle.\n\nTarget panel description:\nThe man swings a sword, advancing through his opponents who are falling back in his path of combat.\n\nPreserve the following recurring entities from the previous panel:\n1. Main combatant: A central figure dynamically engaging in combat.. Visual features: long robes; motion depiction. Expected role in next panel: Protagonist leading the combat.\n2. Opposing group: Group of adversaries interacting with the main character.. Visual features: peripheral positioning; aggressive postures. Expected role in next panel: Act as opposition in the combat scenario.\n3. Sword: A weapon used by the main character.. Visual features: sharp blade; depicted in use. Expected role in next panel: Tool aiding the main character in combat.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The man swings a sword, advancing through his opponents who are falling back in his path of combat. Keep these shared entities recognizable: Main combatant, Opposing group, Sword. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/004_yi_he_tuan_chuan_shuo_gu_shi/group_004/clip_009/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_000248",
+      "clip_id": "clip_010",
+      "original_clip_id": "group_004__clip_010",
+      "source_image": "split_clip_data/004_yi_he_tuan_chuan_shuo_gu_shi/group_004/clip_010/panel_001.png",
+      "target_reference_image": "split_clip_data/004_yi_he_tuan_chuan_shuo_gu_shi/group_004/clip_010/panel_002.png",
+      "source_caption_en": "Several figures engage in intense hand-to-hand combat on a chaotic battlefield, with weapons brandished and expressions of struggle visible.",
+      "target_caption_en": "A group of mounted soldiers charges into the fray, while opposing forces prepare to meet them in the midst of the battlefield.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Main figure with a raised sword",
+          "type": "main_character",
+          "description": "A figure standing at the forefront of the action, actively motivating or fighting among the forces.",
+          "visual_features": [
+            "holding a raised sword",
+            "leading a charge or fighting",
+            "dynamic posture"
+          ],
+          "expected_target_role": "A leading combatant visible in intense action in both panels."
+        },
+        {
+          "entity_id": "supp_01",
+          "name": "Group of mounted fighters",
+          "type": "supporting_character",
+          "description": "A small unit of fighters on horses, depicted as charging into the action.",
+          "visual_features": [
+            "riding horses",
+            "carrying weapons",
+            "engaged in direct battle"
+          ],
+          "expected_target_role": "Mounted combatants participating in the battle on both panels."
+        },
+        {
+          "entity_id": "animal_01",
+          "name": "Horses of the mounted fighters",
+          "type": "animal",
+          "description": "The horses ridden by the charging fighters, depicted as part of the mounted unit.",
+          "visual_features": [
+            "horses carrying riders",
+            "depicted in motion",
+            "playing a role in the battlefield"
+          ],
+          "expected_target_role": "Horses supporting the mounted combatants on both panels."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nSeveral figures engage in intense hand-to-hand combat on a chaotic battlefield, with weapons brandished and expressions of struggle visible.\n\nTarget panel description:\nA group of mounted soldiers charges into the fray, while opposing forces prepare to meet them in the midst of the battlefield.\n\nPreserve the following recurring entities from the previous panel:\n1. Main figure with a raised sword: A figure standing at the forefront of the action, actively motivating or fighting among the forces.. Visual features: holding a raised sword; leading a charge or fighting; dynamic posture. Expected role in next panel: A leading combatant visible in intense action in both panels.\n2. Group of mounted fighters: A small unit of fighters on horses, depicted as charging into the action.. Visual features: riding horses; carrying weapons; engaged in direct battle. Expected role in next panel: Mounted combatants participating in the battle on both panels.\n3. Horses of the mounted fighters: The horses ridden by the charging fighters, depicted as part of the mounted unit.. Visual features: horses carrying riders; depicted in motion; playing a role in the battlefield. Expected role in next panel: Horses supporting the mounted combatants on both panels.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: A group of mounted soldiers charges into the fray, while opposing forces prepare to meet them in the midst of the battlefield. Keep these shared entities recognizable: Main figure with a raised sword, Group of mounted fighters, Horses of the mounted fighters. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/004_yi_he_tuan_chuan_shuo_gu_shi/group_004/clip_010/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_000249",
+      "clip_id": "clip_011",
+      "original_clip_id": "group_004__clip_011",
+      "source_image": "split_clip_data/004_yi_he_tuan_chuan_shuo_gu_shi/group_004/clip_011/panel_001.png",
+      "target_reference_image": "split_clip_data/004_yi_he_tuan_chuan_shuo_gu_shi/group_004/clip_011/panel_002.png",
+      "source_caption_en": "A tall figure stands amidst swirling clouds, exuding power and authority.",
+      "target_caption_en": "The figure leaps through the air towards a group of panicked individuals below.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Tall figure in traditional attire",
+          "type": "main_character",
+          "description": "A tall figure wearing traditional attire, standing amidst ominous clouds in Panel 1, leaping towards a crowd in Panel 2.",
+          "visual_features": [
+            "human-like figure",
+            "wearing robe",
+            "dynamic stance"
+          ],
+          "expected_target_role": "main actor performing central actions and movements"
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Swirling clouds",
+          "type": "background_entity",
+          "description": "Swirling clouds featuring prominently above the ground, providing dramatic and stylistic depth.",
+          "visual_features": [
+            "patterns of swirls",
+            "adds to scene mood"
+          ],
+          "expected_target_role": "background element contributing to atmosphere and dynamic flow"
+        },
+        {
+          "entity_id": "grp_01",
+          "name": "Group of individuals below",
+          "type": "crowd",
+          "description": "Crowd of individuals depicted below with varied postures, now responding in panic in the second panel.",
+          "visual_features": [
+            "human figures",
+            "movement"
+          ],
+          "expected_target_role": "representation of collective emotional and narrative reaction"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA tall figure stands amidst swirling clouds, exuding power and authority.\n\nTarget panel description:\nThe figure leaps through the air towards a group of panicked individuals below.\n\nPreserve the following recurring entities from the previous panel:\n1. Tall figure in traditional attire: A tall figure wearing traditional attire, standing amidst ominous clouds in Panel 1, leaping towards a crowd in Panel 2.. Visual features: human-like figure; wearing robe; dynamic stance. Expected role in next panel: main actor performing central actions and movements\n2. Swirling clouds: Swirling clouds featuring prominently above the ground, providing dramatic and stylistic depth.. Visual features: patterns of swirls; adds to scene mood. Expected role in next panel: background element contributing to atmosphere and dynamic flow\n3. Group of individuals below: Crowd of individuals depicted below with varied postures, now responding in panic in the second panel.. Visual features: human figures; movement. Expected role in next panel: representation of collective emotional and narrative reaction\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The figure leaps through the air towards a group of panicked individuals below. Keep these shared entities recognizable: Tall figure in traditional attire, Swirling clouds, Group of individuals below. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/004_yi_he_tuan_chuan_shuo_gu_shi/group_004/clip_011/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_000250",
+      "clip_id": "clip_012",
+      "original_clip_id": "group_004__clip_012",
+      "source_image": "split_clip_data/004_yi_he_tuan_chuan_shuo_gu_shi/group_004/clip_012/panel_001.png",
+      "target_reference_image": "split_clip_data/004_yi_he_tuan_chuan_shuo_gu_shi/group_004/clip_012/panel_002.png",
+      "source_caption_en": "A man helps a kneeling woman to her feet as a crowd watches from behind.",
+      "target_caption_en": "The kneeling woman now stands among the crowd as individuals approach to engage with her.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Helping Man",
+          "type": "main_character",
+          "description": "A prominently depicted man wearing traditional attire who helps the woman in panel 1 and stands nearby in panel 2.",
+          "visual_features": [
+            "traditional attire",
+            "standing posture"
+          ],
+          "expected_target_role": "main_character"
+        },
+        {
+          "entity_id": "supp_01",
+          "name": "Kneeling Woman",
+          "type": "supporting_character",
+          "description": "A kneeling woman in panel 1 who is helped to her feet and stands among the crowd in panel 2.",
+          "visual_features": [
+            "traditional dress",
+            "standing posture"
+          ],
+          "expected_target_role": "supporting_character"
+        },
+        {
+          "entity_id": "grp_01",
+          "name": "Crowd",
+          "type": "crowd",
+          "description": "A group of individuals depicted as a crowd in the background of panel 1 and foreground of panel 2.",
+          "visual_features": [
+            "group of people",
+            "variety of poses"
+          ],
+          "expected_target_role": "background_entity"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA man helps a kneeling woman to her feet as a crowd watches from behind.\n\nTarget panel description:\nThe kneeling woman now stands among the crowd as individuals approach to engage with her.\n\nPreserve the following recurring entities from the previous panel:\n1. Helping Man: A prominently depicted man wearing traditional attire who helps the woman in panel 1 and stands nearby in panel 2.. Visual features: traditional attire; standing posture. Expected role in next panel: main_character\n2. Kneeling Woman: A kneeling woman in panel 1 who is helped to her feet and stands among the crowd in panel 2.. Visual features: traditional dress; standing posture. Expected role in next panel: supporting_character\n3. Crowd: A group of individuals depicted as a crowd in the background of panel 1 and foreground of panel 2.. Visual features: group of people; variety of poses. Expected role in next panel: background_entity\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The kneeling woman now stands among the crowd as individuals approach to engage with her. Keep these shared entities recognizable: Helping Man, Kneeling Woman, Crowd. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/004_yi_he_tuan_chuan_shuo_gu_shi/group_004/clip_012/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_000251",
+      "clip_id": "clip_013",
+      "original_clip_id": "group_004__clip_013",
+      "source_image": "split_clip_data/004_yi_he_tuan_chuan_shuo_gu_shi/group_004/clip_013/panel_001.png",
+      "target_reference_image": "split_clip_data/004_yi_he_tuan_chuan_shuo_gu_shi/group_004/clip_013/panel_002.png",
+      "source_caption_en": "A group of people gathered outside a village house, engaging in a conversation.",
+      "target_caption_en": "One of the men raises a hand as members of the crowd react energetically, making statements.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Prominent man in center",
+          "type": "main_character",
+          "description": "A male figure who is central to the composition and stands prominently amongst the group, depicted as raising his hand in the second panel to address the crowd.",
+          "visual_features": [
+            "standing in the center",
+            "visible upper body",
+            "raising his hand"
+          ],
+          "expected_target_role": "Leader or central figure in the scene"
+        },
+        {
+          "entity_id": "grp_01",
+          "name": "Mixed crowd",
+          "type": "crowd",
+          "description": "A group of people standing near the house, engaging in a conversation, some gesturing and actively participating.",
+          "visual_features": [
+            "several individuals with distinct clothing styles",
+            "grouped together in a discussion"
+          ],
+          "expected_target_role": "Group engaging in conversation"
+        },
+        {
+          "entity_id": "building_01",
+          "name": "Village houses",
+          "type": "building",
+          "description": "A cluster of village buildings serving as the backdrop of the scene, indicating the setting.",
+          "visual_features": [
+            "traditional style roofs",
+            "multiple structures in the background"
+          ],
+          "expected_target_role": "Setting the scene for the event"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA group of people gathered outside a village house, engaging in a conversation.\n\nTarget panel description:\nOne of the men raises a hand as members of the crowd react energetically, making statements.\n\nPreserve the following recurring entities from the previous panel:\n1. Prominent man in center: A male figure who is central to the composition and stands prominently amongst the group, depicted as raising his hand in the second panel to address the crowd.. Visual features: standing in the center; visible upper body; raising his hand. Expected role in next panel: Leader or central figure in the scene\n2. Mixed crowd: A group of people standing near the house, engaging in a conversation, some gesturing and actively participating.. Visual features: several individuals with distinct clothing styles; grouped together in a discussion. Expected role in next panel: Group engaging in conversation\n3. Village houses: A cluster of village buildings serving as the backdrop of the scene, indicating the setting.. Visual features: traditional style roofs; multiple structures in the background. Expected role in next panel: Setting the scene for the event\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: One of the men raises a hand as members of the crowd react energetically, making statements. Keep these shared entities recognizable: Prominent man in center, Mixed crowd, Village houses. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/004_yi_he_tuan_chuan_shuo_gu_shi/group_004/clip_013/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_000252",
+      "clip_id": "clip_014",
+      "original_clip_id": "group_004__clip_014",
+      "source_image": "split_clip_data/004_yi_he_tuan_chuan_shuo_gu_shi/group_004/clip_014/panel_001.png",
+      "target_reference_image": "split_clip_data/004_yi_he_tuan_chuan_shuo_gu_shi/group_004/clip_014/panel_002.png",
+      "source_caption_en": "A confrontation occurs in a bustling market, where a man throws another onto the ground near a horse and an observing crowd.",
+      "target_caption_en": "The crowd cheers as the situation escalates, and one man escapes rapidly while others stand in pursuit.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Man A",
+          "type": "main_character",
+          "description": "The central man actively involved in the confrontation, showing assertive body language.",
+          "visual_features": [
+            "standing, facing forward",
+            "gesturing with hand raised"
+          ],
+          "expected_target_role": "participant in the confrontation"
+        },
+        {
+          "entity_id": "grp_01",
+          "name": "Observing crowd",
+          "type": "crowd",
+          "description": "Crowd observing the ongoing confrontation, filling much of the background.",
+          "visual_features": [
+            "group of people",
+            "varied expressions, packed"
+          ],
+          "expected_target_role": "observers of the event"
+        },
+        {
+          "entity_id": "animal_01",
+          "name": "Horse",
+          "type": "animal",
+          "description": "A horse standing near the scene, calmly equipped with a saddle.",
+          "visual_features": [
+            "visible body with saddle",
+            "standing still"
+          ],
+          "expected_target_role": "present in the background, observing calmly"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA confrontation occurs in a bustling market, where a man throws another onto the ground near a horse and an observing crowd.\n\nTarget panel description:\nThe crowd cheers as the situation escalates, and one man escapes rapidly while others stand in pursuit.\n\nPreserve the following recurring entities from the previous panel:\n1. Man A: The central man actively involved in the confrontation, showing assertive body language.. Visual features: standing, facing forward; gesturing with hand raised. Expected role in next panel: participant in the confrontation\n2. Observing crowd: Crowd observing the ongoing confrontation, filling much of the background.. Visual features: group of people; varied expressions, packed. Expected role in next panel: observers of the event\n3. Horse: A horse standing near the scene, calmly equipped with a saddle.. Visual features: visible body with saddle; standing still. Expected role in next panel: present in the background, observing calmly\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The crowd cheers as the situation escalates, and one man escapes rapidly while others stand in pursuit. Keep these shared entities recognizable: Man A, Observing crowd, Horse. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/004_yi_he_tuan_chuan_shuo_gu_shi/group_004/clip_014/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_000253",
+      "clip_id": "clip_015",
+      "original_clip_id": "group_004__clip_015",
+      "source_image": "split_clip_data/004_yi_he_tuan_chuan_shuo_gu_shi/group_004/clip_015/panel_001.png",
+      "target_reference_image": "split_clip_data/004_yi_he_tuan_chuan_shuo_gu_shi/group_004/clip_015/panel_002.png",
+      "source_caption_en": "A character stands defiantly among spears and chaos, brandishing a knife while addressing adversaries with resolve.",
+      "target_caption_en": "The character begins running swiftly down a hillside, followed by a group of armed pursuers.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Protagonist",
+          "type": "main_character",
+          "description": "A prominent individual clothed in similar attire, actively engaged between panels.",
+          "visual_features": [
+            "wearing a tunic",
+            "wielding a knife",
+            "active motion visible"
+          ],
+          "expected_target_role": "Central participant transitioning from standing to swift action."
+        },
+        {
+          "entity_id": "grp_01",
+          "name": "Followers",
+          "type": "crowd",
+          "description": "Representing collective pursuit or adversaries, active within shared regions.",
+          "visual_features": [
+            "armed persuasion",
+            "group continuous engagement in both panels"
+          ],
+          "expected_target_role": "Consistent within the narrative."
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Foreground Hill",
+          "type": "scene_landmark",
+          "description": "Core environmental visual indication of panel continuity.",
+          "visual_features": [
+            "identical hillside region",
+            "environment traversed"
+          ],
+          "expected_target_role": "Setting reference point across interactions."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA character stands defiantly among spears and chaos, brandishing a knife while addressing adversaries with resolve.\n\nTarget panel description:\nThe character begins running swiftly down a hillside, followed by a group of armed pursuers.\n\nPreserve the following recurring entities from the previous panel:\n1. Protagonist: A prominent individual clothed in similar attire, actively engaged between panels.. Visual features: wearing a tunic; wielding a knife; active motion visible. Expected role in next panel: Central participant transitioning from standing to swift action.\n2. Followers: Representing collective pursuit or adversaries, active within shared regions.. Visual features: armed persuasion; group continuous engagement in both panels. Expected role in next panel: Consistent within the narrative.\n3. Foreground Hill: Core environmental visual indication of panel continuity.. Visual features: identical hillside region; environment traversed. Expected role in next panel: Setting reference point across interactions.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The character begins running swiftly down a hillside, followed by a group of armed pursuers. Keep these shared entities recognizable: Protagonist, Followers, Foreground Hill. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/004_yi_he_tuan_chuan_shuo_gu_shi/group_004/clip_015/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_000254",
+      "clip_id": "clip_016",
+      "original_clip_id": "group_004__clip_016",
+      "source_image": "split_clip_data/004_yi_he_tuan_chuan_shuo_gu_shi/group_004/clip_016/panel_001.png",
+      "target_reference_image": "split_clip_data/004_yi_he_tuan_chuan_shuo_gu_shi/group_004/clip_016/panel_002.png",
+      "source_caption_en": "A group of villagers with tools traverse a rugged path, seemingly heading to a gathering.",
+      "target_caption_en": "One villager with a staff observes a busy town square as people mingle and work.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Villager with staff",
+          "type": "main_character",
+          "description": "A prominently depicted villager carrying a staff, indicative of their role in their group.",
+          "visual_features": [
+            "staff in hand",
+            "simple clothing",
+            "feature visibility consistent across panels"
+          ],
+          "expected_target_role": "The observer of the town square in the target panel."
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Rugged path",
+          "type": "scene_landmark",
+          "description": "The rugged trail serves as the backdrop for the movement in the first panel and transitions into the town.",
+          "visual_features": [
+            "rocky surface",
+            "part of the trail leading scene",
+            "consistent visual depiction"
+          ],
+          "expected_target_role": "Continual environmental context."
+        },
+        {
+          "entity_id": "grp_01",
+          "name": "Group of villagers",
+          "type": "crowd",
+          "description": "A collective of townsfolk seen traversing the path, providing dynamic action continuity.",
+          "visual_features": [
+            "multiple figures walking together",
+            "carrying tools",
+            "consistent group composition"
+          ],
+          "expected_target_role": "Setting focus shifts from their collective movement to their gathering activities."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA group of villagers with tools traverse a rugged path, seemingly heading to a gathering.\n\nTarget panel description:\nOne villager with a staff observes a busy town square as people mingle and work.\n\nPreserve the following recurring entities from the previous panel:\n1. Villager with staff: A prominently depicted villager carrying a staff, indicative of their role in their group.. Visual features: staff in hand; simple clothing; feature visibility consistent across panels. Expected role in next panel: The observer of the town square in the target panel.\n2. Rugged path: The rugged trail serves as the backdrop for the movement in the first panel and transitions into the town.. Visual features: rocky surface; part of the trail leading scene; consistent visual depiction. Expected role in next panel: Continual environmental context.\n3. Group of villagers: A collective of townsfolk seen traversing the path, providing dynamic action continuity.. Visual features: multiple figures walking together; carrying tools; consistent group composition. Expected role in next panel: Setting focus shifts from their collective movement to their gathering activities.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: One villager with a staff observes a busy town square as people mingle and work. Keep these shared entities recognizable: Villager with staff, Rugged path, Group of villagers. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/004_yi_he_tuan_chuan_shuo_gu_shi/group_004/clip_016/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_000255",
+      "clip_id": "clip_017",
+      "original_clip_id": "group_004__clip_017",
+      "source_image": "split_clip_data/004_yi_he_tuan_chuan_shuo_gu_shi/group_004/clip_017/panel_001.png",
+      "target_reference_image": "split_clip_data/004_yi_he_tuan_chuan_shuo_gu_shi/group_004/clip_017/panel_002.png",
+      "source_caption_en": "A battle unfolds as soldiers retreat and regroup, some wounded or assisting others in the chaotic environment.",
+      "target_caption_en": "A group gathers by the riverside, supplies exchanged amid soldiers carrying flags and weapons.",
+      "persistent_entities": [
+        {
+          "entity_id": "supp_01",
+          "name": "Soldier with weapons",
+          "type": "supporting_character",
+          "description": "A soldier visible in both panels holding weapons.",
+          "visual_features": [
+            "standing posture",
+            "traditional clothing"
+          ],
+          "expected_target_role": "Active participant in events"
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Riverside shrubbery",
+          "type": "scene_landmark",
+          "description": "A riverside landscape visible in both panels.",
+          "visual_features": [
+            "shrubbery and grassland",
+            "near a river"
+          ],
+          "expected_target_role": "Setting for the depicted action"
+        },
+        {
+          "entity_id": "grp_01",
+          "name": "Gathered soldiers",
+          "type": "crowd",
+          "description": "A group of soldiers seen collectively in both panels.",
+          "visual_features": [
+            "group formation",
+            "varied expressions"
+          ],
+          "expected_target_role": "Background participants"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA battle unfolds as soldiers retreat and regroup, some wounded or assisting others in the chaotic environment.\n\nTarget panel description:\nA group gathers by the riverside, supplies exchanged amid soldiers carrying flags and weapons.\n\nPreserve the following recurring entities from the previous panel:\n1. Soldier with weapons: A soldier visible in both panels holding weapons.. Visual features: standing posture; traditional clothing. Expected role in next panel: Active participant in events\n2. Riverside shrubbery: A riverside landscape visible in both panels.. Visual features: shrubbery and grassland; near a river. Expected role in next panel: Setting for the depicted action\n3. Gathered soldiers: A group of soldiers seen collectively in both panels.. Visual features: group formation; varied expressions. Expected role in next panel: Background participants\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: A group gathers by the riverside, supplies exchanged amid soldiers carrying flags and weapons. Keep these shared entities recognizable: Soldier with weapons, Riverside shrubbery, Gathered soldiers. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/004_yi_he_tuan_chuan_shuo_gu_shi/group_004/clip_017/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_000256",
+      "clip_id": "clip_018",
+      "original_clip_id": "group_004__clip_018",
+      "source_image": "split_clip_data/004_yi_he_tuan_chuan_shuo_gu_shi/group_004/clip_018/panel_001.png",
+      "target_reference_image": "split_clip_data/004_yi_he_tuan_chuan_shuo_gu_shi/group_004/clip_018/panel_002.png",
+      "source_caption_en": "Soldiers armed with rifles and spears stand in a grouped formation while observing birds flying through dense grassland under a cloudy sky.",
+      "target_caption_en": "A soldier gestures while addressing another soldier who stands in front, as others remain nearby observing the exchange.",
+      "persistent_entities": [
+        {
+          "entity_id": "grp_01",
+          "name": "Armed soldiers with rifles",
+          "type": "crowd",
+          "description": "This is a group of armed soldiers with rifles depicted standing in both panels.",
+          "visual_features": [
+            "group formation",
+            "carrying rifles",
+            "military uniforms"
+          ],
+          "expected_target_role": "crowd"
+        },
+        {
+          "entity_id": "char_01",
+          "name": "Spear-carrying soldier",
+          "type": "main_character",
+          "description": "A soldier carrying a spear and visible at the center of the group, recognizable by their hat.",
+          "visual_features": [
+            "unique stance",
+            "holding a spear",
+            "wearing distinct hat"
+          ],
+          "expected_target_role": "main_character"
+        },
+        {
+          "entity_id": "supp_01",
+          "name": "Interacting soldier",
+          "type": "supporting_character",
+          "description": "A soldier visible interacting with another soldier while wearing distinct clothing.",
+          "visual_features": [
+            "engaged in conversation",
+            "distinct uniform",
+            "gesture with a hand"
+          ],
+          "expected_target_role": "supporting_character"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nSoldiers armed with rifles and spears stand in a grouped formation while observing birds flying through dense grassland under a cloudy sky.\n\nTarget panel description:\nA soldier gestures while addressing another soldier who stands in front, as others remain nearby observing the exchange.\n\nPreserve the following recurring entities from the previous panel:\n1. Armed soldiers with rifles: This is a group of armed soldiers with rifles depicted standing in both panels.. Visual features: group formation; carrying rifles; military uniforms. Expected role in next panel: crowd\n2. Spear-carrying soldier: A soldier carrying a spear and visible at the center of the group, recognizable by their hat.. Visual features: unique stance; holding a spear; wearing distinct hat. Expected role in next panel: main_character\n3. Interacting soldier: A soldier visible interacting with another soldier while wearing distinct clothing.. Visual features: engaged in conversation; distinct uniform; gesture with a hand. Expected role in next panel: supporting_character\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: A soldier gestures while addressing another soldier who stands in front, as others remain nearby observing the exchange. Keep these shared entities recognizable: Armed soldiers with rifles, Spear-carrying soldier, Interacting soldier. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/004_yi_he_tuan_chuan_shuo_gu_shi/group_004/clip_018/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_000257",
+      "clip_id": "clip_019",
+      "original_clip_id": "group_004__clip_019",
+      "source_image": "split_clip_data/004_yi_he_tuan_chuan_shuo_gu_shi/group_004/clip_019/panel_001.png",
+      "target_reference_image": "split_clip_data/004_yi_he_tuan_chuan_shuo_gu_shi/group_004/clip_019/panel_002.png",
+      "source_caption_en": "A procession of people, led by a figure in front, marches through a rocky landscape while carrying banners.",
+      "target_caption_en": "The group continues their march as another contingent of people approaches from the opposite direction.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "leader_at_front",
+          "type": "main_character",
+          "description": "The leading figure positioned at the front of the procession.",
+          "visual_features": [
+            "standing in front",
+            "leading the group"
+          ],
+          "expected_target_role": "Maintains leadership and motivates the group."
+        },
+        {
+          "entity_id": "grp_01",
+          "name": "marching_group",
+          "type": "crowd",
+          "description": "The larger group of individuals following the leader, marching collectively.",
+          "visual_features": [
+            "group of people",
+            "marching",
+            "carrying banners"
+          ],
+          "expected_target_role": "Represents the main group progressing through the story."
+        },
+        {
+          "entity_id": "obj_01",
+          "name": "banner_with_writing",
+          "type": "prop",
+          "description": "A visually distinctive banner carried by the crowd with textual markings likely symbolizing unity or purpose.",
+          "visual_features": [
+            "vertical banner",
+            "inscriptions"
+          ],
+          "expected_target_role": "Symbol of group identity or ideological representation."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA procession of people, led by a figure in front, marches through a rocky landscape while carrying banners.\n\nTarget panel description:\nThe group continues their march as another contingent of people approaches from the opposite direction.\n\nPreserve the following recurring entities from the previous panel:\n1. leader_at_front: The leading figure positioned at the front of the procession.. Visual features: standing in front; leading the group. Expected role in next panel: Maintains leadership and motivates the group.\n2. marching_group: The larger group of individuals following the leader, marching collectively.. Visual features: group of people; marching; carrying banners. Expected role in next panel: Represents the main group progressing through the story.\n3. banner_with_writing: A visually distinctive banner carried by the crowd with textual markings likely symbolizing unity or purpose.. Visual features: vertical banner; inscriptions. Expected role in next panel: Symbol of group identity or ideological representation.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The group continues their march as another contingent of people approaches from the opposite direction. Keep these shared entities recognizable: leader_at_front, marching_group, banner_with_writing. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/004_yi_he_tuan_chuan_shuo_gu_shi/group_004/clip_019/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    }
+  ]
+}

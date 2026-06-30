@@ -1,0 +1,105 @@
+{
+  "book_name": "024_lu_ban_de_chuan_shuo",
+  "group_id": "group_001",
+  "source_group_dir": "split_clip_data/024_lu_ban_de_chuan_shuo/_vlm_refined_strict_clips/group_001",
+  "group_metadata_path": "metadata/groups/024_lu_ban_de_chuan_shuo/group_001.json",
+  "num_clips": 2,
+  "clips": [
+    {
+      "sample_id": "sample_002231",
+      "clip_id": "clip_001",
+      "original_clip_id": "group_001__clip_001",
+      "source_image": "split_clip_data/024_lu_ban_de_chuan_shuo/_vlm_refined_strict_clips/group_001/clip_001/panel_001.png",
+      "target_reference_image": "split_clip_data/024_lu_ban_de_chuan_shuo/_vlm_refined_strict_clips/group_001/clip_001/panel_002.png",
+      "source_caption_en": "The man now adjusts the woven lid while the woman stands beside the table holding an object covered with fabric.",
+      "target_caption_en": "Standing, the man places a woven lid onto the table as the woman seated nearby gestures with one hand.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Man",
+          "type": "main_character",
+          "description": "A man with a traditional hairstyle and clothing standing beside or handling the woven lid.",
+          "visual_features": [
+            "Traditional hairstyle",
+            "Clothing folds",
+            "Standing posture"
+          ],
+          "expected_target_role": "Perform actions in both scenes."
+        },
+        {
+          "entity_id": "obj_01",
+          "name": "Table",
+          "type": "prop",
+          "description": "A rectangular wooden table visible in both panels with objects placed on it.",
+          "visual_features": [
+            "Rectangular structure",
+            "Slightly worn",
+            "Objects laid on"
+          ],
+          "expected_target_role": "Provide contextual and action-related reference."
+        },
+        {
+          "entity_id": "obj_02",
+          "name": "Woven Lid",
+          "type": "prop",
+          "description": "A woven basket lid being handled or adjusted by the characters.",
+          "visual_features": [
+            "Woven material",
+            "Circular shape"
+          ],
+          "expected_target_role": "Central object for the actions in both panels."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nThe man now adjusts the woven lid while the woman stands beside the table holding an object covered with fabric.\n\nTarget panel description:\nStanding, the man places a woven lid onto the table as the woman seated nearby gestures with one hand.\n\nPreserve the following recurring entities from the previous panel:\n1. Man: A man with a traditional hairstyle and clothing standing beside or handling the woven lid.. Visual features: Traditional hairstyle; Clothing folds; Standing posture. Expected role in next panel: Perform actions in both scenes.\n2. Table: A rectangular wooden table visible in both panels with objects placed on it.. Visual features: Rectangular structure; Slightly worn; Objects laid on. Expected role in next panel: Provide contextual and action-related reference.\n3. Woven Lid: A woven basket lid being handled or adjusted by the characters.. Visual features: Woven material; Circular shape. Expected role in next panel: Central object for the actions in both panels.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: Standing, the man places a woven lid onto the table as the woman seated nearby gestures with one hand. Keep these shared entities recognizable: Man, Table, Woven Lid. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/024_lu_ban_de_chuan_shuo/_vlm_refined_strict_clips/group_001/clip_001/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_002232",
+      "clip_id": "clip_002",
+      "original_clip_id": "group_001__clip_002",
+      "source_image": "split_clip_data/024_lu_ban_de_chuan_shuo/_vlm_refined_strict_clips/group_001/clip_002/panel_001.png",
+      "target_reference_image": "split_clip_data/024_lu_ban_de_chuan_shuo/_vlm_refined_strict_clips/group_001/clip_002/panel_002.png",
+      "source_caption_en": "Two people work together, one with a bowl in hand and the other arranging items on a table near chickens.",
+      "target_caption_en": "A seated person uses a stylus tool on a table with crafted circles and containers present.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Seated Individual",
+          "type": "main_character",
+          "description": "A person preparing items on the table in both panels.",
+          "visual_features": [
+            "hair arranged with a knot",
+            "traditional clothing"
+          ],
+          "expected_target_role": "main subject performing actions"
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Wooden Table",
+          "type": "scene_landmark",
+          "description": "The table being utilized in the process by both individuals.",
+          "visual_features": [
+            "rectangular shape",
+            "wooden material",
+            "standing legs"
+          ],
+          "expected_target_role": "central object for interactions"
+        }
+      ],
+      "entity_status": "usable_low_entity_count",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nTwo people work together, one with a bowl in hand and the other arranging items on a table near chickens.\n\nTarget panel description:\nA seated person uses a stylus tool on a table with crafted circles and containers present.\n\nPreserve the following recurring entities from the previous panel:\n1. Seated Individual: A person preparing items on the table in both panels.. Visual features: hair arranged with a knot; traditional clothing. Expected role in next panel: main subject performing actions\n2. Wooden Table: The table being utilized in the process by both individuals.. Visual features: rectangular shape; wooden material; standing legs. Expected role in next panel: central object for interactions\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: A seated person uses a stylus tool on a table with crafted circles and containers present. Keep these shared entities recognizable: Seated Individual, Wooden Table. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/024_lu_ban_de_chuan_shuo/_vlm_refined_strict_clips/group_001/clip_002/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": "Included entity metadata with status=usable_low_entity_count: Entities extracted are consistent between the two comic panels."
+    }
+  ]
+}

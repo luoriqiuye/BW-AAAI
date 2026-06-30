@@ -1,0 +1,155 @@
+{
+  "book_name": "019_piao_liang_de_peng_you",
+  "group_id": "group_003",
+  "source_group_dir": "split_clip_data/019_piao_liang_de_peng_you/_vlm_refined_strict_clips/group_003",
+  "group_metadata_path": "metadata/groups/019_piao_liang_de_peng_you/group_003.json",
+  "num_clips": 3,
+  "clips": [
+    {
+      "sample_id": "sample_001705",
+      "clip_id": "clip_001",
+      "original_clip_id": "group_003__clip_001",
+      "source_image": "split_clip_data/019_piao_liang_de_peng_you/_vlm_refined_strict_clips/group_003/clip_001/panel_001.png",
+      "target_reference_image": "split_clip_data/019_piao_liang_de_peng_you/_vlm_refined_strict_clips/group_003/clip_001/panel_002.png",
+      "source_caption_en": "A person sits at a desk surrounded by papers and appears to be reviewing documents.",
+      "target_caption_en": "The person modifies text on a typewriter at their desk, adjusting the stack of documents nearby.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Character at the desk",
+          "type": "main_character",
+          "description": "A person sitting at a desk working on documents.",
+          "visual_features": [
+            "short hair",
+            "sitting posture"
+          ],
+          "expected_target_role": "Primary subject of the actions in the scene."
+        },
+        {
+          "entity_id": "obj_01",
+          "name": "Document stacks",
+          "type": "prop",
+          "description": "Piles of documents placed on the desk.",
+          "visual_features": [
+            "stacked",
+            "rectangular"
+          ],
+          "expected_target_role": "Background elements enhancing professional setting."
+        },
+        {
+          "entity_id": "obj_02",
+          "name": "Typewriter",
+          "type": "prop",
+          "description": "Typewriter on the desk of the character.",
+          "visual_features": [
+            "mechanical",
+            "on the desk"
+          ],
+          "expected_target_role": "Used by the character to modify documents."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA person sits at a desk surrounded by papers and appears to be reviewing documents.\n\nTarget panel description:\nThe person modifies text on a typewriter at their desk, adjusting the stack of documents nearby.\n\nPreserve the following recurring entities from the previous panel:\n1. Character at the desk: A person sitting at a desk working on documents.. Visual features: short hair; sitting posture. Expected role in next panel: Primary subject of the actions in the scene.\n2. Document stacks: Piles of documents placed on the desk.. Visual features: stacked; rectangular. Expected role in next panel: Background elements enhancing professional setting.\n3. Typewriter: Typewriter on the desk of the character.. Visual features: mechanical; on the desk. Expected role in next panel: Used by the character to modify documents.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The person modifies text on a typewriter at their desk, adjusting the stack of documents nearby. Keep these shared entities recognizable: Character at the desk, Document stacks, Typewriter. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/019_piao_liang_de_peng_you/_vlm_refined_strict_clips/group_003/clip_001/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001706",
+      "clip_id": "clip_002",
+      "original_clip_id": "group_003__clip_002",
+      "source_image": "split_clip_data/019_piao_liang_de_peng_you/_vlm_refined_strict_clips/group_003/clip_002/panel_001.png",
+      "target_reference_image": "split_clip_data/019_piao_liang_de_peng_you/_vlm_refined_strict_clips/group_003/clip_002/panel_002.png",
+      "source_caption_en": "A man walks along a street with tall buildings nearby under a cloudy sky.",
+      "target_caption_en": "Two men stand near a gated estate surrounded by trees and discuss important news.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "man",
+          "type": "main_character",
+          "description": "A man wearing formal attire standing on a street.",
+          "visual_features": [
+            "standing silhouette",
+            "formal attire"
+          ],
+          "expected_target_role": "maintain consistent presence"
+        },
+        {
+          "entity_id": "building_01",
+          "name": "tall_building",
+          "type": "building",
+          "description": "A tall, ornate building with visible windows and architectural details.",
+          "visual_features": [
+            "tall structure",
+            "visible windows",
+            "architectural details"
+          ],
+          "expected_target_role": "scene continuity"
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "decorative_gate",
+          "type": "background_entity",
+          "description": "Decorative gate visible at the entrance of a building.",
+          "visual_features": [
+            "visible gate pattern",
+            "nearby trees"
+          ],
+          "expected_target_role": "scene continuity"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA man walks along a street with tall buildings nearby under a cloudy sky.\n\nTarget panel description:\nTwo men stand near a gated estate surrounded by trees and discuss important news.\n\nPreserve the following recurring entities from the previous panel:\n1. man: A man wearing formal attire standing on a street.. Visual features: standing silhouette; formal attire. Expected role in next panel: maintain consistent presence\n2. tall_building: A tall, ornate building with visible windows and architectural details.. Visual features: tall structure; visible windows; architectural details. Expected role in next panel: scene continuity\n3. decorative_gate: Decorative gate visible at the entrance of a building.. Visual features: visible gate pattern; nearby trees. Expected role in next panel: scene continuity\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: Two men stand near a gated estate surrounded by trees and discuss important news. Keep these shared entities recognizable: man, tall_building, decorative_gate. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/019_piao_liang_de_peng_you/_vlm_refined_strict_clips/group_003/clip_002/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001707",
+      "clip_id": "clip_003",
+      "original_clip_id": "group_003__clip_003",
+      "source_image": "split_clip_data/019_piao_liang_de_peng_you/_vlm_refined_strict_clips/group_003/clip_003/panel_001.png",
+      "target_reference_image": "split_clip_data/019_piao_liang_de_peng_you/_vlm_refined_strict_clips/group_003/clip_003/panel_002.png",
+      "source_caption_en": "Two figures stand near a curtain, facing away and appearing to converse.",
+      "target_caption_en": "The two figures stand closer, looking at framed items on the wall, with one gesturing or speaking.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Left figure",
+          "type": "main_character",
+          "description": "A figure with curly short hair visible mainly from behind in both panels.",
+          "visual_features": [
+            "silhouette of a person with short hair",
+            "upper body visible from back angle"
+          ],
+          "expected_target_role": "main character"
+        },
+        {
+          "entity_id": "char_02",
+          "name": "Right figure",
+          "type": "main_character",
+          "description": "A figure with a distinctive hairstyle, seen facing away and slightly sideward in both panels.",
+          "visual_features": [
+            "silhouette of a person with slightly longer hair",
+            "visible from behind and partially from the side"
+          ],
+          "expected_target_role": "main character"
+        }
+      ],
+      "entity_status": "usable_low_entity_count",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nTwo figures stand near a curtain, facing away and appearing to converse.\n\nTarget panel description:\nThe two figures stand closer, looking at framed items on the wall, with one gesturing or speaking.\n\nPreserve the following recurring entities from the previous panel:\n1. Left figure: A figure with curly short hair visible mainly from behind in both panels.. Visual features: silhouette of a person with short hair; upper body visible from back angle. Expected role in next panel: main character\n2. Right figure: A figure with a distinctive hairstyle, seen facing away and slightly sideward in both panels.. Visual features: silhouette of a person with slightly longer hair; visible from behind and partially from the side. Expected role in next panel: main character\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The two figures stand closer, looking at framed items on the wall, with one gesturing or speaking. Keep these shared entities recognizable: Left figure, Right figure. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/019_piao_liang_de_peng_you/_vlm_refined_strict_clips/group_003/clip_003/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": "Included entity metadata with status=usable_low_entity_count: Fewer than 3 persistent entities were extracted."
+    }
+  ]
+}

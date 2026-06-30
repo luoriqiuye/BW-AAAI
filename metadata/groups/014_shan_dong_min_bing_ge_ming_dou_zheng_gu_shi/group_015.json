@@ -1,0 +1,232 @@
+{
+  "book_name": "014_shan_dong_min_bing_ge_ming_dou_zheng_gu_shi",
+  "group_id": "group_015",
+  "source_group_dir": "split_clip_data/014_shan_dong_min_bing_ge_ming_dou_zheng_gu_shi/_vlm_refined_strict_clips/group_015",
+  "group_metadata_path": "metadata/groups/014_shan_dong_min_bing_ge_ming_dou_zheng_gu_shi/group_015.json",
+  "num_clips": 4,
+  "clips": [
+    {
+      "sample_id": "sample_001315",
+      "clip_id": "clip_001",
+      "original_clip_id": "group_015__clip_001",
+      "source_image": "split_clip_data/014_shan_dong_min_bing_ge_ming_dou_zheng_gu_shi/_vlm_refined_strict_clips/group_015/clip_001/panel_001.png",
+      "target_reference_image": "split_clip_data/014_shan_dong_min_bing_ge_ming_dou_zheng_gu_shi/_vlm_refined_strict_clips/group_015/clip_001/panel_002.png",
+      "source_caption_en": "A woman cuts vegetables on a table while a man wearing a uniform enters holding a basket.",
+      "target_caption_en": "The man in uniform confronts another individual in the room, holding papers in one hand.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "man in uniform",
+          "type": "main_character",
+          "description": "A man wearing a uniform and a cap, prominently visible in both panels.",
+          "visual_features": [
+            "cap",
+            "uniform",
+            "standing posture"
+          ],
+          "expected_target_role": "main_character"
+        },
+        {
+          "entity_id": "char_02",
+          "name": "woman with patterned shirt",
+          "type": "main_character",
+          "description": "A woman wearing a patterned shirt, visible in both panels positioned differently.",
+          "visual_features": [
+            "patterned shirt",
+            "standing posture",
+            "hair style"
+          ],
+          "expected_target_role": "main_character"
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "brick wall",
+          "type": "background_entity",
+          "description": "A brick wall in the background, consistently positioned in both panels.",
+          "visual_features": [
+            "brick texture",
+            "rectangular shape",
+            "outdoor appearance"
+          ],
+          "expected_target_role": "background_entity"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA woman cuts vegetables on a table while a man wearing a uniform enters holding a basket.\n\nTarget panel description:\nThe man in uniform confronts another individual in the room, holding papers in one hand.\n\nPreserve the following recurring entities from the previous panel:\n1. man in uniform: A man wearing a uniform and a cap, prominently visible in both panels.. Visual features: cap; uniform; standing posture. Expected role in next panel: main_character\n2. woman with patterned shirt: A woman wearing a patterned shirt, visible in both panels positioned differently.. Visual features: patterned shirt; standing posture; hair style. Expected role in next panel: main_character\n3. brick wall: A brick wall in the background, consistently positioned in both panels.. Visual features: brick texture; rectangular shape; outdoor appearance. Expected role in next panel: background_entity\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The man in uniform confronts another individual in the room, holding papers in one hand. Keep these shared entities recognizable: man in uniform, woman with patterned shirt, brick wall. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/014_shan_dong_min_bing_ge_ming_dou_zheng_gu_shi/_vlm_refined_strict_clips/group_015/clip_001/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001316",
+      "clip_id": "clip_002",
+      "original_clip_id": "group_015__clip_002",
+      "source_image": "split_clip_data/014_shan_dong_min_bing_ge_ming_dou_zheng_gu_shi/_vlm_refined_strict_clips/group_015/clip_002/panel_001.png",
+      "target_reference_image": "split_clip_data/014_shan_dong_min_bing_ge_ming_dou_zheng_gu_shi/_vlm_refined_strict_clips/group_015/clip_002/panel_002.png",
+      "source_caption_en": "A standing person gestures with one hand while another individual kneels and watches cautiously in a room with a table and various items.",
+      "target_caption_en": "The standing person picks up an item from the table, as the kneeling individual observes within the interior containing shelves and goods.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Standing Individual",
+          "type": "main_character",
+          "description": "A person positioned upright wearing patterned attire.",
+          "visual_features": [
+            "patterned clothing"
+          ],
+          "expected_target_role": "central to the narrative and interacting actively with the environment."
+        },
+        {
+          "entity_id": "obj_01",
+          "name": "Knife on the Table",
+          "type": "prop",
+          "description": "A knife resting on the table, possibly a tool relevant to the scene.",
+          "visual_features": [
+            "straight blade",
+            "flat placement"
+          ],
+          "expected_target_role": "an object picked up or otherwise interacted with."
+        },
+        {
+          "entity_id": "supp_01",
+          "name": "Kneeling Individual",
+          "type": "supporting_character",
+          "description": "A character in a kneeling pose, dressed in uniform indicative of authority or service.",
+          "visual_features": [
+            "military-style hat",
+            "uniform"
+          ],
+          "expected_target_role": "minor character observing or reacting to events."
+        },
+        {
+          "entity_id": "obj_02",
+          "name": "Rounded Vessel",
+          "type": "prop",
+          "description": "A large decorative container.",
+          "visual_features": [
+            "rounded shape",
+            "decorative patterns"
+          ],
+          "expected_target_role": "background element for continuity."
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Wooden Table",
+          "type": "scene_landmark",
+          "description": "A primary furniture piece.",
+          "visual_features": [
+            "wooden texture",
+            "rectangular shape"
+          ],
+          "expected_target_role": "central setting element."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA standing person gestures with one hand while another individual kneels and watches cautiously in a room with a table and various items.\n\nTarget panel description:\nThe standing person picks up an item from the table, as the kneeling individual observes within the interior containing shelves and goods.\n\nPreserve the following recurring entities from the previous panel:\n1. Standing Individual: A person positioned upright wearing patterned attire.. Visual features: patterned clothing. Expected role in next panel: central to the narrative and interacting actively with the environment.\n2. Knife on the Table: A knife resting on the table, possibly a tool relevant to the scene.. Visual features: straight blade; flat placement. Expected role in next panel: an object picked up or otherwise interacted with.\n3. Kneeling Individual: A character in a kneeling pose, dressed in uniform indicative of authority or service.. Visual features: military-style hat; uniform. Expected role in next panel: minor character observing or reacting to events.\n4. Rounded Vessel: A large decorative container.. Visual features: rounded shape; decorative patterns. Expected role in next panel: background element for continuity.\n5. Wooden Table: A primary furniture piece.. Visual features: wooden texture; rectangular shape. Expected role in next panel: central setting element.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The standing person picks up an item from the table, as the kneeling individual observes within the interior containing shelves and goods. Keep these shared entities recognizable: Standing Individual, Knife on the Table, Kneeling Individual, Rounded Vessel, Wooden Table. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/014_shan_dong_min_bing_ge_ming_dou_zheng_gu_shi/_vlm_refined_strict_clips/group_015/clip_002/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001317",
+      "clip_id": "clip_003",
+      "original_clip_id": "group_015__clip_003",
+      "source_image": "split_clip_data/014_shan_dong_min_bing_ge_ming_dou_zheng_gu_shi/_vlm_refined_strict_clips/group_015/clip_003/panel_001.png",
+      "target_reference_image": "split_clip_data/014_shan_dong_min_bing_ge_ming_dou_zheng_gu_shi/_vlm_refined_strict_clips/group_015/clip_003/panel_002.png",
+      "source_caption_en": "A figure dressed in uniform enters a building and converses with a person standing at the doorway.",
+      "target_caption_en": "The person inside pours tea while the figure in uniform smokes and engages in conversation.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Uniformed Figure",
+          "type": "main_character",
+          "description": "A figure in uniform seen entering the building and conversing with another character.",
+          "visual_features": [
+            "wearing a uniform",
+            "engaging with the surrounding environment"
+          ],
+          "expected_target_role": "main_actor"
+        },
+        {
+          "entity_id": "supp_01",
+          "name": "Resident",
+          "type": "supporting_character",
+          "description": "A person greeting the uniformed figure and pouring tea in the subsequent panel after interaction.",
+          "visual_features": [
+            "distinct attire with patterned design",
+            "engaging with the main character"
+          ],
+          "expected_target_role": "supporting_actor"
+        }
+      ],
+      "entity_status": "usable_low_entity_count",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA figure dressed in uniform enters a building and converses with a person standing at the doorway.\n\nTarget panel description:\nThe person inside pours tea while the figure in uniform smokes and engages in conversation.\n\nPreserve the following recurring entities from the previous panel:\n1. Uniformed Figure: A figure in uniform seen entering the building and conversing with another character.. Visual features: wearing a uniform; engaging with the surrounding environment. Expected role in next panel: main_actor\n2. Resident: A person greeting the uniformed figure and pouring tea in the subsequent panel after interaction.. Visual features: distinct attire with patterned design; engaging with the main character. Expected role in next panel: supporting_actor\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The person inside pours tea while the figure in uniform smokes and engages in conversation. Keep these shared entities recognizable: Uniformed Figure, Resident. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/014_shan_dong_min_bing_ge_ming_dou_zheng_gu_shi/_vlm_refined_strict_clips/group_015/clip_003/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": "Included entity metadata with status=usable_low_entity_count: Entities selected are based on their appearance in both panels, ensuring consistency. Additional entities may exist, but clarity of visibility was prioritized."
+    },
+    {
+      "sample_id": "sample_001318",
+      "clip_id": "clip_004",
+      "original_clip_id": "group_015__clip_004",
+      "source_image": "split_clip_data/014_shan_dong_min_bing_ge_ming_dou_zheng_gu_shi/_vlm_refined_strict_clips/group_015/clip_004/panel_001.png",
+      "target_reference_image": "split_clip_data/014_shan_dong_min_bing_ge_ming_dou_zheng_gu_shi/_vlm_refined_strict_clips/group_015/clip_004/panel_002.png",
+      "source_caption_en": "A man kicks another man, propelling him backwards near a house's entrance, amidst a garden with jars and a tree.",
+      "target_caption_en": "Two individuals restrain and drag the man into a courtyard with household items and cover nearby.",
+      "persistent_entities": [
+        {
+          "entity_id": "supp_01",
+          "name": "Kicked individual",
+          "type": "supporting_character",
+          "description": "The individual that gets kicked in panel 1 and is handled by others in panel 2.",
+          "visual_features": [
+            "human-like",
+            "being restrained",
+            "standard clothing"
+          ],
+          "expected_target_role": "being restrained and moved in panel 2"
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "House entrance",
+          "type": "scene_landmark",
+          "description": "The set location near the house visible as the entry point in panels 1 and 2.",
+          "visual_features": [
+            "brick structure",
+            "near-door location"
+          ],
+          "expected_target_role": "serving as a setting for events"
+        },
+        {
+          "entity_id": "obj_01",
+          "name": "Clay jars",
+          "type": "prop",
+          "description": "Large jars visible in the yard adjacent in panels 1 and 2.",
+          "visual_features": [
+            "cylindrical",
+            "textured container",
+            "decorative placement"
+          ],
+          "expected_target_role": "props in the setting"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA man kicks another man, propelling him backwards near a house's entrance, amidst a garden with jars and a tree.\n\nTarget panel description:\nTwo individuals restrain and drag the man into a courtyard with household items and cover nearby.\n\nPreserve the following recurring entities from the previous panel:\n1. Kicked individual: The individual that gets kicked in panel 1 and is handled by others in panel 2.. Visual features: human-like; being restrained; standard clothing. Expected role in next panel: being restrained and moved in panel 2\n2. House entrance: The set location near the house visible as the entry point in panels 1 and 2.. Visual features: brick structure; near-door location. Expected role in next panel: serving as a setting for events\n3. Clay jars: Large jars visible in the yard adjacent in panels 1 and 2.. Visual features: cylindrical; textured container; decorative placement. Expected role in next panel: props in the setting\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: Two individuals restrain and drag the man into a courtyard with household items and cover nearby. Keep these shared entities recognizable: Kicked individual, House entrance, Clay jars. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/014_shan_dong_min_bing_ge_ming_dou_zheng_gu_shi/_vlm_refined_strict_clips/group_015/clip_004/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    }
+  ]
+}

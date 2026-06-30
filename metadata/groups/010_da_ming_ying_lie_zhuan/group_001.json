@@ -1,0 +1,117 @@
+{
+  "book_name": "010_da_ming_ying_lie_zhuan",
+  "group_id": "group_001",
+  "source_group_dir": "split_clip_data/010_da_ming_ying_lie_zhuan/group_001",
+  "group_metadata_path": "metadata/groups/010_da_ming_ying_lie_zhuan/group_001.json",
+  "num_clips": 2,
+  "clips": [
+    {
+      "sample_id": "sample_000752",
+      "clip_id": "clip_001",
+      "original_clip_id": "group_001__clip_001",
+      "source_image": "split_clip_data/010_da_ming_ying_lie_zhuan/group_001/clip_001/panel_001.png",
+      "target_reference_image": "split_clip_data/010_da_ming_ying_lie_zhuan/group_001/clip_001/panel_002.png",
+      "source_caption_en": "Several characters are surrounding and restraining a cow near a tree in a countryside setting.",
+      "target_caption_en": "More characters join, with one holding an ax and appearing ready to intervene as the cow is restrained.",
+      "persistent_entities": [
+        {
+          "entity_id": "bg_01",
+          "name": "tree_near_characters",
+          "type": "scene_landmark",
+          "description": "A large prominent tree near the group of characters.",
+          "visual_features": [
+            "tree",
+            "tall",
+            "branches and leaves"
+          ],
+          "expected_target_role": "Maintain scene continuity in the setting."
+        },
+        {
+          "entity_id": "animal_01",
+          "name": "cow",
+          "type": "animal",
+          "description": "The restrained cow involved in the scene.",
+          "visual_features": [
+            "domestic",
+            "lying down"
+          ],
+          "expected_target_role": "Central animal being restrained in the scene"
+        },
+        {
+          "entity_id": "supp_01",
+          "name": "character_with_dot_robe",
+          "type": "supporting_character",
+          "description": "A man wearing a rob with a distinct dot pattern assisting in holding the cow.",
+          "visual_features": [
+            "robe with dot pattern",
+            "male",
+            "seated"
+          ],
+          "expected_target_role": "Support character managing the cow restraint."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nSeveral characters are surrounding and restraining a cow near a tree in a countryside setting.\n\nTarget panel description:\nMore characters join, with one holding an ax and appearing ready to intervene as the cow is restrained.\n\nPreserve the following recurring entities from the previous panel:\n1. tree_near_characters: A large prominent tree near the group of characters.. Visual features: tree; tall; branches and leaves. Expected role in next panel: Maintain scene continuity in the setting.\n2. cow: The restrained cow involved in the scene.. Visual features: domestic; lying down. Expected role in next panel: Central animal being restrained in the scene\n3. character_with_dot_robe: A man wearing a rob with a distinct dot pattern assisting in holding the cow.. Visual features: robe with dot pattern; male; seated. Expected role in next panel: Support character managing the cow restraint.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: More characters join, with one holding an ax and appearing ready to intervene as the cow is restrained. Keep these shared entities recognizable: tree_near_characters, cow, character_with_dot_robe. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/010_da_ming_ying_lie_zhuan/group_001/clip_001/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_000753",
+      "clip_id": "clip_002",
+      "original_clip_id": "group_001__clip_002",
+      "source_image": "split_clip_data/010_da_ming_ying_lie_zhuan/group_001/clip_002/panel_001.png",
+      "target_reference_image": "split_clip_data/010_da_ming_ying_lie_zhuan/group_001/clip_002/panel_002.png",
+      "source_caption_en": "Several characters surround a tripod where food is being roasted over an open fire while others gather firewood nearby.",
+      "target_caption_en": "Characters enjoy roasted food while sitting on rocks as others tend to the fire in the background.",
+      "persistent_entities": [
+        {
+          "entity_id": "bg_01",
+          "name": "Tripod setup roasting food",
+          "type": "background_entity",
+          "description": "A cooking setup above an open flame with a tripod structure.",
+          "visual_features": [
+            "wood tripod",
+            "hanging food",
+            "open fire"
+          ],
+          "expected_target_role": "Key background feature of roasting food process observed in both panels."
+        },
+        {
+          "entity_id": "char_01",
+          "name": "Man next to fire tending food",
+          "type": "main_character",
+          "description": "A person standing near the fire and interacting with the setup in both panels.",
+          "visual_features": [
+            "traditional attire",
+            "holding utensils"
+          ],
+          "expected_target_role": "Participant in cooking and subsequent food interaction."
+        },
+        {
+          "entity_id": "char_02",
+          "name": "Man sitting on rock enjoying food",
+          "type": "main_character",
+          "description": "Individual seated enjoying prepared food; appears prominently in both panels.",
+          "visual_features": [
+            "traditional attire",
+            "rock seat",
+            "eating gesture"
+          ],
+          "expected_target_role": "Kindly consuming prepared food in depiction."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nSeveral characters surround a tripod where food is being roasted over an open fire while others gather firewood nearby.\n\nTarget panel description:\nCharacters enjoy roasted food while sitting on rocks as others tend to the fire in the background.\n\nPreserve the following recurring entities from the previous panel:\n1. Tripod setup roasting food: A cooking setup above an open flame with a tripod structure.. Visual features: wood tripod; hanging food; open fire. Expected role in next panel: Key background feature of roasting food process observed in both panels.\n2. Man next to fire tending food: A person standing near the fire and interacting with the setup in both panels.. Visual features: traditional attire; holding utensils. Expected role in next panel: Participant in cooking and subsequent food interaction.\n3. Man sitting on rock enjoying food: Individual seated enjoying prepared food; appears prominently in both panels.. Visual features: traditional attire; rock seat; eating gesture. Expected role in next panel: Kindly consuming prepared food in depiction.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: Characters enjoy roasted food while sitting on rocks as others tend to the fire in the background. Keep these shared entities recognizable: Tripod setup roasting food, Man next to fire tending food, Man sitting on rock enjoying food. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/010_da_ming_ying_lie_zhuan/group_001/clip_002/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    }
+  ]
+}

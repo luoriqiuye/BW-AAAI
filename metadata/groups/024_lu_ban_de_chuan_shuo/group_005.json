@@ -1,0 +1,81 @@
+{
+  "book_name": "024_lu_ban_de_chuan_shuo",
+  "group_id": "group_005",
+  "source_group_dir": "split_clip_data/024_lu_ban_de_chuan_shuo/_vlm_refined_strict_clips/group_005",
+  "group_metadata_path": "metadata/groups/024_lu_ban_de_chuan_shuo/group_005.json",
+  "num_clips": 2,
+  "clips": [
+    {
+      "sample_id": "sample_002236",
+      "clip_id": "clip_001",
+      "original_clip_id": "group_005__clip_001",
+      "source_image": "split_clip_data/024_lu_ban_de_chuan_shuo/_vlm_refined_strict_clips/group_005/clip_001/panel_001.png",
+      "target_reference_image": "split_clip_data/024_lu_ban_de_chuan_shuo/_vlm_refined_strict_clips/group_005/clip_001/panel_002.png",
+      "source_caption_en": "A figure in ornate robes is approached by another figure bowing respectfully, while two individuals converse in the foreground.",
+      "target_caption_en": "A seated figure gestures intensely towards a kneeling individual as they engage in discussion near a grand building with towers visible in the background.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Seated figure",
+          "type": "main_character",
+          "description": "The figure depicted in a seated and interacting posture; wears detailed robes and interacts directly with another entity.",
+          "visual_features": [
+            "ornate robes",
+            "seated position",
+            "gesturing"
+          ],
+          "expected_target_role": "central conversational figure"
+        },
+        {
+          "entity_id": "supp_01",
+          "name": "Kneeling individual",
+          "type": "supporting_character",
+          "description": "A figure shown in a submissive or interactive posture in front of the seated figure; contributes to the dialogue in the scene.",
+          "visual_features": [
+            "bowing forward",
+            "loose robe or cloak",
+            "interacting with seated figure"
+          ],
+          "expected_target_role": "subordinate or interacting figure"
+        }
+      ],
+      "entity_status": "usable_low_entity_count",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA figure in ornate robes is approached by another figure bowing respectfully, while two individuals converse in the foreground.\n\nTarget panel description:\nA seated figure gestures intensely towards a kneeling individual as they engage in discussion near a grand building with towers visible in the background.\n\nPreserve the following recurring entities from the previous panel:\n1. Seated figure: The figure depicted in a seated and interacting posture; wears detailed robes and interacts directly with another entity.. Visual features: ornate robes; seated position; gesturing. Expected role in next panel: central conversational figure\n2. Kneeling individual: A figure shown in a submissive or interactive posture in front of the seated figure; contributes to the dialogue in the scene.. Visual features: bowing forward; loose robe or cloak; interacting with seated figure. Expected role in next panel: subordinate or interacting figure\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: A seated figure gestures intensely towards a kneeling individual as they engage in discussion near a grand building with towers visible in the background. Keep these shared entities recognizable: Seated figure, Kneeling individual. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/024_lu_ban_de_chuan_shuo/_vlm_refined_strict_clips/group_005/clip_001/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": "Included entity metadata with status=usable_low_entity_count: The analysis revealed two clearly shared persistent visual entities across the two panels."
+    },
+    {
+      "sample_id": "sample_002237",
+      "clip_id": "clip_002",
+      "original_clip_id": "group_005__clip_002",
+      "source_image": "split_clip_data/024_lu_ban_de_chuan_shuo/_vlm_refined_strict_clips/group_005/clip_002/panel_001.png",
+      "target_reference_image": "split_clip_data/024_lu_ban_de_chuan_shuo/_vlm_refined_strict_clips/group_005/clip_002/panel_002.png",
+      "source_caption_en": "A seated figure communicates with others in a spacious hall while another man is held by his arms.",
+      "target_caption_en": "A standing woman gestures and speaks to others gathered, including a man held by his arms in the hall.",
+      "persistent_entities": [
+        {
+          "entity_id": "bg_01",
+          "name": "main_character_royal_debater-only-thumbs",
+          "type": "background_entity",
+          "description": "a literal-robed man facing environment with focus as listening exclusively,... surrounded by focused decorated objects,.. main structure 'royal stage', precise target stage 'captured drama hall'",
+          "visual_features": [
+            "hands non visual"
+          ],
+          "expected_target_role": "presenting dialogue to characters..."
+        }
+      ],
+      "entity_status": "usable_low_entity_count",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA seated figure communicates with others in a spacious hall while another man is held by his arms.\n\nTarget panel description:\nA standing woman gestures and speaks to others gathered, including a man held by his arms in the hall.\n\nPreserve the following recurring entities from the previous panel:\n1. main_character_royal_debater-only-thumbs: a literal-robed man facing environment with focus as listening exclusively,... surrounded by focused decorated objects,.. main structure 'royal stage', precise target stage 'captured drama hall'. Visual features: hands non visual. Expected role in next panel: presenting dialogue to characters...\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: A standing woman gestures and speaks to others gathered, including a man held by his arms in the hall. Keep these shared entities recognizable: main_character_royal_debater-only-thumbs. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/024_lu_ban_de_chuan_shuo/_vlm_refined_strict_clips/group_005/clip_002/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": "Included entity metadata with status=usable_low_entity_count: 3 clear shared entities were extracted based on persistence and visual detail shared between both panels."
+    }
+  ]
+}

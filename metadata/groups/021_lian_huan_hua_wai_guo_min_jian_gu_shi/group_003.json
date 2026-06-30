@@ -1,0 +1,372 @@
+{
+  "book_name": "021_lian_huan_hua_wai_guo_min_jian_gu_shi",
+  "group_id": "group_003",
+  "source_group_dir": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_003",
+  "group_metadata_path": "metadata/groups/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_003.json",
+  "num_clips": 7,
+  "clips": [
+    {
+      "sample_id": "sample_001753",
+      "clip_id": "001_clip",
+      "original_clip_id": "group_003__001_clip",
+      "source_image": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_003/001_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_003/001_clip/panel_002.png",
+      "source_caption_en": "An elderly woman lies in bed, speaking to a person who sits by her holding her hand.",
+      "target_caption_en": "The person near the elderly woman gestures while speaking, pointing to a collection of feathers on a table.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Elderly woman",
+          "type": "main_character",
+          "description": "An elderly woman speaking while lying in bed.",
+          "visual_features": [
+            "elderly attire",
+            "lying posture",
+            "gray hair"
+          ],
+          "expected_target_role": "main subject delivering dialogue"
+        },
+        {
+          "entity_id": "supp_01",
+          "name": "Companion",
+          "type": "supporting_character",
+          "description": "A person sitting by the elderly woman's bedside, involved in conversation.",
+          "visual_features": [
+            "head covering",
+            "hand gesture",
+            "proximity to the elderly woman"
+          ],
+          "expected_target_role": "secondary subject participating in the interaction"
+        },
+        {
+          "entity_id": "obj_01",
+          "name": "Stacked papers or books",
+          "type": "prop",
+          "description": "A stack of books or papers near the bed.",
+          "visual_features": [
+            "rectangular shape",
+            "multiple stacked sheets",
+            "proximity to the bed"
+          ],
+          "expected_target_role": "background detail to provide scene context"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nAn elderly woman lies in bed, speaking to a person who sits by her holding her hand.\n\nTarget panel description:\nThe person near the elderly woman gestures while speaking, pointing to a collection of feathers on a table.\n\nPreserve the following recurring entities from the previous panel:\n1. Elderly woman: An elderly woman speaking while lying in bed.. Visual features: elderly attire; lying posture; gray hair. Expected role in next panel: main subject delivering dialogue\n2. Companion: A person sitting by the elderly woman's bedside, involved in conversation.. Visual features: head covering; hand gesture; proximity to the elderly woman. Expected role in next panel: secondary subject participating in the interaction\n3. Stacked papers or books: A stack of books or papers near the bed.. Visual features: rectangular shape; multiple stacked sheets; proximity to the bed. Expected role in next panel: background detail to provide scene context\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The person near the elderly woman gestures while speaking, pointing to a collection of feathers on a table. Keep these shared entities recognizable: Elderly woman, Companion, Stacked papers or books. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_003/001_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001754",
+      "clip_id": "002_clip",
+      "original_clip_id": "group_003__002_clip",
+      "source_image": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_003/002_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_003/002_clip/panel_002.png",
+      "source_caption_en": "A man is struggling to crawl near a stone well surrounded by foliage on a rugged hill terrain.",
+      "target_caption_en": "The man reaches the hilltop and notices a small figure emerging from the well as he rests on the edge.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Man",
+          "type": "main_character",
+          "description": "The man crawling and later seen on the hilltop.",
+          "visual_features": [
+            "long hair",
+            "wearing a tattered shirt and pants",
+            "one hand on the ground"
+          ],
+          "expected_target_role": "central character"
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Stone well",
+          "type": "scene_landmark",
+          "description": "A conspicuous stone well visible in both panels.",
+          "visual_features": [
+            "circular",
+            "made from stone bricks"
+          ],
+          "expected_target_role": "scene context"
+        },
+        {
+          "entity_id": "bg_02",
+          "name": "Foliage",
+          "type": "background_entity",
+          "description": "Abundant greenery and foliage surrounding the scene in both panels.",
+          "visual_features": [
+            "various vegetation",
+            "grass and bushes"
+          ],
+          "expected_target_role": "background"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA man is struggling to crawl near a stone well surrounded by foliage on a rugged hill terrain.\n\nTarget panel description:\nThe man reaches the hilltop and notices a small figure emerging from the well as he rests on the edge.\n\nPreserve the following recurring entities from the previous panel:\n1. Man: The man crawling and later seen on the hilltop.. Visual features: long hair; wearing a tattered shirt and pants; one hand on the ground. Expected role in next panel: central character\n2. Stone well: A conspicuous stone well visible in both panels.. Visual features: circular; made from stone bricks. Expected role in next panel: scene context\n3. Foliage: Abundant greenery and foliage surrounding the scene in both panels.. Visual features: various vegetation; grass and bushes. Expected role in next panel: background\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The man reaches the hilltop and notices a small figure emerging from the well as he rests on the edge. Keep these shared entities recognizable: Man, Stone well, Foliage. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_003/002_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001755",
+      "clip_id": "003_clip",
+      "original_clip_id": "group_003__003_clip",
+      "source_image": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_003/003_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_003/003_clip/panel_002.png",
+      "source_caption_en": "A person in traditional attire holds a long tool near a well surrounded by vegetation.",
+      "target_caption_en": "The person uses the tool to extract water from the well, splashing it around.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "person in traditional attire",
+          "type": "main_character",
+          "description": "A person dressed in traditional clothing, prominently positioned in the panels, involved with extracting water from the well.",
+          "visual_features": [
+            "traditional attire",
+            "holding a long tool"
+          ],
+          "expected_target_role": "main actor in the scene, performing the described action"
+        },
+        {
+          "entity_id": "obj_01",
+          "name": "long tool",
+          "type": "prop",
+          "description": "A long-handed tool held and used for handling water.",
+          "visual_features": [
+            "long",
+            "used for extracting water"
+          ],
+          "expected_target_role": "tool manipulated by main character"
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "stone well",
+          "type": "scene_landmark",
+          "description": "A circular stone structure that functions as a water well.",
+          "visual_features": [
+            "stone structure",
+            "circular",
+            "water source"
+          ],
+          "expected_target_role": "scene element providing context"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA person in traditional attire holds a long tool near a well surrounded by vegetation.\n\nTarget panel description:\nThe person uses the tool to extract water from the well, splashing it around.\n\nPreserve the following recurring entities from the previous panel:\n1. person in traditional attire: A person dressed in traditional clothing, prominently positioned in the panels, involved with extracting water from the well.. Visual features: traditional attire; holding a long tool. Expected role in next panel: main actor in the scene, performing the described action\n2. long tool: A long-handed tool held and used for handling water.. Visual features: long; used for extracting water. Expected role in next panel: tool manipulated by main character\n3. stone well: A circular stone structure that functions as a water well.. Visual features: stone structure; circular; water source. Expected role in next panel: scene element providing context\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The person uses the tool to extract water from the well, splashing it around. Keep these shared entities recognizable: person in traditional attire, long tool, stone well. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_003/003_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001756",
+      "clip_id": "004_clip",
+      "original_clip_id": "group_003__004_clip",
+      "source_image": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_003/004_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_003/004_clip/panel_002.png",
+      "source_caption_en": "A man stands near a tree and appears to be confronting someone while holding a stick.",
+      "target_caption_en": "The man moves towards a pond with urgency, extending his hand forward.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Main male character",
+          "type": "main_character",
+          "description": "The primary character moving through the scene. He is actively interacting with both panels.",
+          "visual_features": [
+            "long-sleeved shirt",
+            "hat",
+            "holding a stick"
+          ],
+          "expected_target_role": "protagonist"
+        },
+        {
+          "entity_id": "obj_01",
+          "name": "Stick",
+          "type": "prop",
+          "description": "A stick held by the main male character, present in both scenes and used for interaction.",
+          "visual_features": [
+            "long, cylindrical",
+            "carried by main character"
+          ],
+          "expected_target_role": "tool"
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Foreground plants",
+          "type": "background_entity",
+          "description": "Small plants and dense foliage forming part of the scene's environment, appearing prominently in both panels.",
+          "visual_features": [
+            "small plants",
+            "dense foliage"
+          ],
+          "expected_target_role": "environmental continuity"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA man stands near a tree and appears to be confronting someone while holding a stick.\n\nTarget panel description:\nThe man moves towards a pond with urgency, extending his hand forward.\n\nPreserve the following recurring entities from the previous panel:\n1. Main male character: The primary character moving through the scene. He is actively interacting with both panels.. Visual features: long-sleeved shirt; hat; holding a stick. Expected role in next panel: protagonist\n2. Stick: A stick held by the main male character, present in both scenes and used for interaction.. Visual features: long, cylindrical; carried by main character. Expected role in next panel: tool\n3. Foreground plants: Small plants and dense foliage forming part of the scene's environment, appearing prominently in both panels.. Visual features: small plants; dense foliage. Expected role in next panel: environmental continuity\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The man moves towards a pond with urgency, extending his hand forward. Keep these shared entities recognizable: Main male character, Stick, Foreground plants. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_003/004_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001757",
+      "clip_id": "005_clip",
+      "original_clip_id": "group_003__005_clip",
+      "source_image": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_003/005_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_003/005_clip/panel_002.png",
+      "source_caption_en": "A woman in a flowing dress offers a tray piled with treasures to a man standing nearby.",
+      "target_caption_en": "The woman reappears holding a different tray and continues her interaction with the man, who gestures in response.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Woman offering items",
+          "type": "main_character",
+          "description": "A woman holding a tray, wearing a gown and depicted interacting with another character.",
+          "visual_features": [
+            "visible gown with flowing details",
+            "long hair or headdress visible",
+            "holding a tray"
+          ],
+          "expected_target_role": "To perform an interaction with the other character, progressing the story."
+        },
+        {
+          "entity_id": "char_02",
+          "name": "Man receiving offer",
+          "type": "main_character",
+          "description": "A man facing the woman, gesturing with his hand, wearing simple clothing and a headpiece.",
+          "visual_features": [
+            "simple attire with long-sleeved top",
+            "headwear visible",
+            "gesturing with hand"
+          ],
+          "expected_target_role": "To receive or reject the offering, moving the scene's narrative forward."
+        }
+      ],
+      "entity_status": "usable_low_entity_count",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA woman in a flowing dress offers a tray piled with treasures to a man standing nearby.\n\nTarget panel description:\nThe woman reappears holding a different tray and continues her interaction with the man, who gestures in response.\n\nPreserve the following recurring entities from the previous panel:\n1. Woman offering items: A woman holding a tray, wearing a gown and depicted interacting with another character.. Visual features: visible gown with flowing details; long hair or headdress visible; holding a tray. Expected role in next panel: To perform an interaction with the other character, progressing the story.\n2. Man receiving offer: A man facing the woman, gesturing with his hand, wearing simple clothing and a headpiece.. Visual features: simple attire with long-sleeved top; headwear visible; gesturing with hand. Expected role in next panel: To receive or reject the offering, moving the scene's narrative forward.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The woman reappears holding a different tray and continues her interaction with the man, who gestures in response. Keep these shared entities recognizable: Woman offering items, Man receiving offer. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_003/005_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": "Included entity metadata with status=usable_low_entity_count: Fewer than 3 persistent entities were extracted."
+    },
+    {
+      "sample_id": "sample_001758",
+      "clip_id": "006_clip",
+      "original_clip_id": "group_003__006_clip",
+      "source_image": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_003/006_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_003/006_clip/panel_002.png",
+      "source_caption_en": "A man encounters a woman holding a tray of berries in a field and gestures while engaged in conversation.",
+      "target_caption_en": "The woman speaks to the man, offering the tray of berries with decorative feathers.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Man",
+          "type": "main_character",
+          "description": "A man wearing a cap and simple clothes, gesturing during a conversation.",
+          "visual_features": [
+            "short cap",
+            "simple tunic",
+            "gesture with hand"
+          ],
+          "expected_target_role": "main participant in the dialogue."
+        },
+        {
+          "entity_id": "supp_01",
+          "name": "Woman",
+          "type": "supporting_character",
+          "description": "A woman wearing a headscarf and embroidered dress holding a tray of berries.",
+          "visual_features": [
+            "headscarf",
+            "decorated dress",
+            "tray held in hands"
+          ],
+          "expected_target_role": "Interaction counterpart, proposing offer."
+        },
+        {
+          "entity_id": "obj_01",
+          "name": "Berry Tray",
+          "type": "prop",
+          "description": "A tray filled with berries, held by the woman during the scene.",
+          "visual_features": [
+            "berries clustered together",
+            "tray easily handheld"
+          ],
+          "expected_target_role": "Object of offer during interaction."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA man encounters a woman holding a tray of berries in a field and gestures while engaged in conversation.\n\nTarget panel description:\nThe woman speaks to the man, offering the tray of berries with decorative feathers.\n\nPreserve the following recurring entities from the previous panel:\n1. Man: A man wearing a cap and simple clothes, gesturing during a conversation.. Visual features: short cap; simple tunic; gesture with hand. Expected role in next panel: main participant in the dialogue.\n2. Woman: A woman wearing a headscarf and embroidered dress holding a tray of berries.. Visual features: headscarf; decorated dress; tray held in hands. Expected role in next panel: Interaction counterpart, proposing offer.\n3. Berry Tray: A tray filled with berries, held by the woman during the scene.. Visual features: berries clustered together; tray easily handheld. Expected role in next panel: Object of offer during interaction.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The woman speaks to the man, offering the tray of berries with decorative feathers. Keep these shared entities recognizable: Man, Woman, Berry Tray. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_003/006_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001759",
+      "clip_id": "007_clip",
+      "original_clip_id": "group_003__007_clip",
+      "source_image": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_003/007_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_003/007_clip/panel_002.png",
+      "source_caption_en": "The young woman, dressed in traditional attire, gestures emphatically while engaging with the man nearby in an outdoor setting.",
+      "target_caption_en": "The young woman gestures outward, providing an explanation while the man listens attentively.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Young woman",
+          "type": "main_character",
+          "description": "A woman wearing traditional attire, depicted as the primary figure in the interaction.",
+          "visual_features": [
+            "braided hairstyle",
+            "traditional dress"
+          ],
+          "expected_target_role": "Reappears as the main character providing explanations."
+        },
+        {
+          "entity_id": "supp_01",
+          "name": "Man",
+          "type": "supporting_character",
+          "description": "A man engaging in conversation with the woman, noteworthy for his gesturing.",
+          "visual_features": [
+            "traditional cap",
+            "detailed attire"
+          ],
+          "expected_target_role": "Reappears listening attentively to the woman."
+        },
+        {
+          "entity_id": "obj_01",
+          "name": "Basket",
+          "type": "prop",
+          "description": "A basket carried by the woman, integral to her depiction in the scene.",
+          "visual_features": [
+            "wicker material",
+            "carried"
+          ],
+          "expected_target_role": "Provides continuity as it is persistently carried by the woman."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nThe young woman, dressed in traditional attire, gestures emphatically while engaging with the man nearby in an outdoor setting.\n\nTarget panel description:\nThe young woman gestures outward, providing an explanation while the man listens attentively.\n\nPreserve the following recurring entities from the previous panel:\n1. Young woman: A woman wearing traditional attire, depicted as the primary figure in the interaction.. Visual features: braided hairstyle; traditional dress. Expected role in next panel: Reappears as the main character providing explanations.\n2. Man: A man engaging in conversation with the woman, noteworthy for his gesturing.. Visual features: traditional cap; detailed attire. Expected role in next panel: Reappears listening attentively to the woman.\n3. Basket: A basket carried by the woman, integral to her depiction in the scene.. Visual features: wicker material; carried. Expected role in next panel: Provides continuity as it is persistently carried by the woman.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The young woman gestures outward, providing an explanation while the man listens attentively. Keep these shared entities recognizable: Young woman, Man, Basket. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/021_lian_huan_hua_wai_guo_min_jian_gu_shi/group_003/007_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    }
+  ]
+}

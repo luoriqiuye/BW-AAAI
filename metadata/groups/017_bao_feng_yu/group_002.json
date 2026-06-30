@@ -1,0 +1,873 @@
+{
+  "book_name": "017_bao_feng_yu",
+  "group_id": "group_002",
+  "source_group_dir": "split_clip_data/017_bao_feng_yu/group_002",
+  "group_metadata_path": "metadata/groups/017_bao_feng_yu/group_002.json",
+  "num_clips": 16,
+  "clips": [
+    {
+      "sample_id": "sample_001431",
+      "clip_id": "001_clip",
+      "original_clip_id": "group_002__001_clip",
+      "source_image": "split_clip_data/017_bao_feng_yu/group_002/001_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/017_bao_feng_yu/group_002/001_clip/panel_002.png",
+      "source_caption_en": "A group of people sit around tables in a cafe, conversing while holding cups of coffee.",
+      "target_caption_en": "The individuals continue their discussions; laughter and conversation fill the room.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "female patron",
+          "type": "main_character",
+          "description": "A woman in a cafe talking with a male character.",
+          "visual_features": [
+            "short curly hair",
+            "seated at a table",
+            "holding cup"
+          ],
+          "expected_target_role": "Continues conversation across both panels."
+        },
+        {
+          "entity_id": "char_02",
+          "name": "male patron at right",
+          "type": "main_character",
+          "description": "A man wearing a suit conversing with the female patron.",
+          "visual_features": [
+            "short hair",
+            "seated at a table",
+            "holding cup"
+          ],
+          "expected_target_role": "Engages in discussion at the cafe across panels."
+        },
+        {
+          "entity_id": "obj_01",
+          "name": "table with coffee cups",
+          "type": "prop",
+          "description": "Table used for conversation and coffee drinking by male and female patrons.",
+          "visual_features": [
+            "round",
+            "tablecloth",
+            "two cups"
+          ],
+          "expected_target_role": "Appears as the setting for the main interaction across panels."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA group of people sit around tables in a cafe, conversing while holding cups of coffee.\n\nTarget panel description:\nThe individuals continue their discussions; laughter and conversation fill the room.\n\nPreserve the following recurring entities from the previous panel:\n1. female patron: A woman in a cafe talking with a male character.. Visual features: short curly hair; seated at a table; holding cup. Expected role in next panel: Continues conversation across both panels.\n2. male patron at right: A man wearing a suit conversing with the female patron.. Visual features: short hair; seated at a table; holding cup. Expected role in next panel: Engages in discussion at the cafe across panels.\n3. table with coffee cups: Table used for conversation and coffee drinking by male and female patrons.. Visual features: round; tablecloth; two cups. Expected role in next panel: Appears as the setting for the main interaction across panels.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The individuals continue their discussions; laughter and conversation fill the room. Keep these shared entities recognizable: female patron, male patron at right, table with coffee cups. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/017_bao_feng_yu/group_002/001_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001432",
+      "clip_id": "002_clip",
+      "original_clip_id": "group_002__002_clip",
+      "source_image": "split_clip_data/017_bao_feng_yu/group_002/002_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/017_bao_feng_yu/group_002/002_clip/panel_002.png",
+      "source_caption_en": "A man and a woman walk together near a stream surrounded by trees, dressed in formal coats.",
+      "target_caption_en": "The couple walks along an urban street lined with trees, with a sign and other people visible in the background.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Man in coat",
+          "type": "main_character",
+          "description": "A man accompanying a woman, dressed in a formal coat.",
+          "visual_features": [
+            "formal coat",
+            "short hair",
+            "standing posture"
+          ],
+          "expected_target_role": "main"
+        },
+        {
+          "entity_id": "char_02",
+          "name": "Woman in coat",
+          "type": "main_character",
+          "description": "A woman accompanying the man, dressed in a formal coat.",
+          "visual_features": [
+            "formal coat",
+            "medium-length hair",
+            "standing posture"
+          ],
+          "expected_target_role": "main"
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Trees",
+          "type": "background_entity",
+          "description": "Trees forming the background scenery in both panels.",
+          "visual_features": [
+            "bare branches",
+            "in background"
+          ],
+          "expected_target_role": "background"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA man and a woman walk together near a stream surrounded by trees, dressed in formal coats.\n\nTarget panel description:\nThe couple walks along an urban street lined with trees, with a sign and other people visible in the background.\n\nPreserve the following recurring entities from the previous panel:\n1. Man in coat: A man accompanying a woman, dressed in a formal coat.. Visual features: formal coat; short hair; standing posture. Expected role in next panel: main\n2. Woman in coat: A woman accompanying the man, dressed in a formal coat.. Visual features: formal coat; medium-length hair; standing posture. Expected role in next panel: main\n3. Trees: Trees forming the background scenery in both panels.. Visual features: bare branches; in background. Expected role in next panel: background\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The couple walks along an urban street lined with trees, with a sign and other people visible in the background. Keep these shared entities recognizable: Man in coat, Woman in coat, Trees. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/017_bao_feng_yu/group_002/002_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001433",
+      "clip_id": "003_clip",
+      "original_clip_id": "group_002__003_clip",
+      "source_image": "split_clip_data/017_bao_feng_yu/group_002/003_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/017_bao_feng_yu/group_002/003_clip/panel_002.png",
+      "source_caption_en": "Three individuals sit at a dining table engaged in conversation during a meal, with dishes and drinks in front of them.",
+      "target_caption_en": "A fourth individual joins the conversation, gesturing with a hand towards one of the seated people.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Seated Individual Left",
+          "type": "main_character",
+          "description": "A seated individual on the left in the central conversation.",
+          "visual_features": [
+            "seated posture",
+            "short hairstyle",
+            "plain clothing"
+          ],
+          "expected_target_role": "participant in the conversation"
+        },
+        {
+          "entity_id": "char_02",
+          "name": "Seated Individual Center",
+          "type": "main_character",
+          "description": "A seated individual in the center with distinguishing attire.",
+          "visual_features": [
+            "seated posture",
+            "formal attire",
+            "active gesture with hands"
+          ],
+          "expected_target_role": "participant in the conversation"
+        },
+        {
+          "entity_id": "char_03",
+          "name": "Seated Individual Right",
+          "type": "main_character",
+          "description": "A seated individual to the right contributing to the discussion.",
+          "visual_features": [
+            "seated posture",
+            "distinctive hairstyle",
+            "neck accessory"
+          ],
+          "expected_target_role": "participant in the conversation"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nThree individuals sit at a dining table engaged in conversation during a meal, with dishes and drinks in front of them.\n\nTarget panel description:\nA fourth individual joins the conversation, gesturing with a hand towards one of the seated people.\n\nPreserve the following recurring entities from the previous panel:\n1. Seated Individual Left: A seated individual on the left in the central conversation.. Visual features: seated posture; short hairstyle; plain clothing. Expected role in next panel: participant in the conversation\n2. Seated Individual Center: A seated individual in the center with distinguishing attire.. Visual features: seated posture; formal attire; active gesture with hands. Expected role in next panel: participant in the conversation\n3. Seated Individual Right: A seated individual to the right contributing to the discussion.. Visual features: seated posture; distinctive hairstyle; neck accessory. Expected role in next panel: participant in the conversation\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: A fourth individual joins the conversation, gesturing with a hand towards one of the seated people. Keep these shared entities recognizable: Seated Individual Left, Seated Individual Center, Seated Individual Right. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/017_bao_feng_yu/group_002/003_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001434",
+      "clip_id": "004_clip",
+      "original_clip_id": "group_002__004_clip",
+      "source_image": "split_clip_data/017_bao_feng_yu/group_002/004_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/017_bao_feng_yu/group_002/004_clip/panel_002.png",
+      "source_caption_en": "Several officers discuss while pointing out something in a forested area where artillery barrels are visible among the foliage.",
+      "target_caption_en": "The group of officers continues their strategic discussion, gesturing and exchanging ideas while near concealed artillery.",
+      "persistent_entities": [
+        {
+          "entity_id": "grp_01",
+          "name": "Group of officers",
+          "type": "crowd",
+          "description": "A group of officers conversing, acting as the main participants of the scene.",
+          "visual_features": [
+            "Military uniforms",
+            "Gesturing postures",
+            "Group arrangement"
+          ],
+          "expected_target_role": "Convey the strategic discussion theme of the panels."
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Forested landscape",
+          "type": "scene_landmark",
+          "description": "Part of a woodland setting, emphasizing concealment.",
+          "visual_features": [
+            "Dense foliage",
+            "Hidden artillery components"
+          ],
+          "expected_target_role": "Set the strategic discussion atmosphere."
+        },
+        {
+          "entity_id": "obj_01",
+          "name": "Concealed artillery",
+          "type": "prop",
+          "description": "Appears as barrels suggesting artillery placement within the forest.",
+          "visual_features": [
+            "Cylindrical barrels",
+            "Concealed in foliage"
+          ],
+          "expected_target_role": "Represent the military context actively visible in the panels."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nSeveral officers discuss while pointing out something in a forested area where artillery barrels are visible among the foliage.\n\nTarget panel description:\nThe group of officers continues their strategic discussion, gesturing and exchanging ideas while near concealed artillery.\n\nPreserve the following recurring entities from the previous panel:\n1. Group of officers: A group of officers conversing, acting as the main participants of the scene.. Visual features: Military uniforms; Gesturing postures; Group arrangement. Expected role in next panel: Convey the strategic discussion theme of the panels.\n2. Forested landscape: Part of a woodland setting, emphasizing concealment.. Visual features: Dense foliage; Hidden artillery components. Expected role in next panel: Set the strategic discussion atmosphere.\n3. Concealed artillery: Appears as barrels suggesting artillery placement within the forest.. Visual features: Cylindrical barrels; Concealed in foliage. Expected role in next panel: Represent the military context actively visible in the panels.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The group of officers continues their strategic discussion, gesturing and exchanging ideas while near concealed artillery. Keep these shared entities recognizable: Group of officers, Forested landscape, Concealed artillery. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/017_bao_feng_yu/group_002/004_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001435",
+      "clip_id": "005_clip",
+      "original_clip_id": "group_002__005_clip",
+      "source_image": "split_clip_data/017_bao_feng_yu/group_002/005_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/017_bao_feng_yu/group_002/005_clip/panel_002.png",
+      "source_caption_en": "Two individuals in pilot outfits converse with a uniformed man inside a building.",
+      "target_caption_en": "Outside near a vehicle, the individuals in pilot outfits discuss with the uniformed man while gesturing.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Pilot 1",
+          "type": "main_character",
+          "description": "A person wearing a pilot outfit, showing distinct headgear and uniform elements.",
+          "visual_features": [
+            "Pilot uniform",
+            "Helmet with goggles"
+          ],
+          "expected_target_role": "main_pilot"
+        },
+        {
+          "entity_id": "supp_01",
+          "name": "Pilot 2",
+          "type": "supporting_character",
+          "description": "Another individual in a similar pilot outfit located adjacent to the other pilot.",
+          "visual_features": [
+            "Pilot uniform",
+            "Helmet with goggles"
+          ],
+          "expected_target_role": "assistant_pilot"
+        },
+        {
+          "entity_id": "char_02",
+          "name": "Uniformed Man",
+          "type": "main_character",
+          "description": "A person wearing a uniform, visibly interacting with the pilots in both panels.",
+          "visual_features": [
+            "Uniform with epaulettes",
+            "Cap"
+          ],
+          "expected_target_role": "station_officer"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nTwo individuals in pilot outfits converse with a uniformed man inside a building.\n\nTarget panel description:\nOutside near a vehicle, the individuals in pilot outfits discuss with the uniformed man while gesturing.\n\nPreserve the following recurring entities from the previous panel:\n1. Pilot 1: A person wearing a pilot outfit, showing distinct headgear and uniform elements.. Visual features: Pilot uniform; Helmet with goggles. Expected role in next panel: main_pilot\n2. Pilot 2: Another individual in a similar pilot outfit located adjacent to the other pilot.. Visual features: Pilot uniform; Helmet with goggles. Expected role in next panel: assistant_pilot\n3. Uniformed Man: A person wearing a uniform, visibly interacting with the pilots in both panels.. Visual features: Uniform with epaulettes; Cap. Expected role in next panel: station_officer\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: Outside near a vehicle, the individuals in pilot outfits discuss with the uniformed man while gesturing. Keep these shared entities recognizable: Pilot 1, Pilot 2, Uniformed Man. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/017_bao_feng_yu/group_002/005_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001436",
+      "clip_id": "006_clip",
+      "original_clip_id": "group_002__006_clip",
+      "source_image": "split_clip_data/017_bao_feng_yu/group_002/006_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/017_bao_feng_yu/group_002/006_clip/panel_002.png",
+      "source_caption_en": "Two military officers sit across from three armed individuals discussing a situation in an office with a map on the wall.",
+      "target_caption_en": "The discussion continues with a group of people, including a woman, joining the conversation around the table with the officers.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Military Officer.",
+          "type": "main_character",
+          "description": "A military officer in the room.",
+          "visual_features": [
+            "Military uniform",
+            "Medals",
+            "Cap"
+          ],
+          "expected_target_role": "Part of the discussion participants."
+        },
+        {
+          "entity_id": "supp_01",
+          "name": "Armed Soldier",
+          "type": "supporting_character",
+          "description": "A soldier carrying a rifle standing in the meeting room.",
+          "visual_features": [
+            "Military uniform with gear",
+            "Rifle",
+            "Standing posture"
+          ],
+          "expected_target_role": "Supporting the group discussion."
+        },
+        {
+          "entity_id": "obj_01",
+          "name": "Office Table",
+          "type": "prop",
+          "description": "The office table surrounded by participants.",
+          "visual_features": [
+            "Covered with tablecloth",
+            "Documents and stationery placed on top"
+          ],
+          "expected_target_role": "Scene centerpiece, facilitating the discussion."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nTwo military officers sit across from three armed individuals discussing a situation in an office with a map on the wall.\n\nTarget panel description:\nThe discussion continues with a group of people, including a woman, joining the conversation around the table with the officers.\n\nPreserve the following recurring entities from the previous panel:\n1. Military Officer.: A military officer in the room.. Visual features: Military uniform; Medals; Cap. Expected role in next panel: Part of the discussion participants.\n2. Armed Soldier: A soldier carrying a rifle standing in the meeting room.. Visual features: Military uniform with gear; Rifle; Standing posture. Expected role in next panel: Supporting the group discussion.\n3. Office Table: The office table surrounded by participants.. Visual features: Covered with tablecloth; Documents and stationery placed on top. Expected role in next panel: Scene centerpiece, facilitating the discussion.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The discussion continues with a group of people, including a woman, joining the conversation around the table with the officers. Keep these shared entities recognizable: Military Officer., Armed Soldier, Office Table. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/017_bao_feng_yu/group_002/006_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001437",
+      "clip_id": "007_clip",
+      "original_clip_id": "group_002__007_clip",
+      "source_image": "split_clip_data/017_bao_feng_yu/group_002/007_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/017_bao_feng_yu/group_002/007_clip/panel_002.png",
+      "source_caption_en": "Several tanks move across a river via a bridge in a mountainous area with soldiers supporting them.",
+      "target_caption_en": "A battle ensues with tanks engaging in combat, explosions occurring, and soldiers visible on the ground.",
+      "persistent_entities": [
+        {
+          "entity_id": "vehicle_01",
+          "name": "Tank with star marking",
+          "type": "vehicle",
+          "description": "A tank visible across the bridge and involved in combat.",
+          "visual_features": [
+            "star marking",
+            "turret",
+            "tracks"
+          ],
+          "expected_target_role": "Depicts the same tank in combat."
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Mountain landscapes",
+          "type": "scene_landmark",
+          "description": "The general mountainous area setting featuring prominently behind the scenes.",
+          "visual_features": [
+            "mountains",
+            "scenic backdrop"
+          ],
+          "expected_target_role": "Serves as the main spatial backdrop."
+        },
+        {
+          "entity_id": "grp_01",
+          "name": "Group of supporting soldiers",
+          "type": "crowd",
+          "description": "Soldiers can be seen accompanying the tanks and participating in the battle.",
+          "visual_features": [
+            "visible army uniforms",
+            "in motion"
+          ],
+          "expected_target_role": "Involved in the action, supplementing the scene."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nSeveral tanks move across a river via a bridge in a mountainous area with soldiers supporting them.\n\nTarget panel description:\nA battle ensues with tanks engaging in combat, explosions occurring, and soldiers visible on the ground.\n\nPreserve the following recurring entities from the previous panel:\n1. Tank with star marking: A tank visible across the bridge and involved in combat.. Visual features: star marking; turret; tracks. Expected role in next panel: Depicts the same tank in combat.\n2. Mountain landscapes: The general mountainous area setting featuring prominently behind the scenes.. Visual features: mountains; scenic backdrop. Expected role in next panel: Serves as the main spatial backdrop.\n3. Group of supporting soldiers: Soldiers can be seen accompanying the tanks and participating in the battle.. Visual features: visible army uniforms; in motion. Expected role in next panel: Involved in the action, supplementing the scene.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: A battle ensues with tanks engaging in combat, explosions occurring, and soldiers visible on the ground. Keep these shared entities recognizable: Tank with star marking, Mountain landscapes, Group of supporting soldiers. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/017_bao_feng_yu/group_002/007_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001438",
+      "clip_id": "008_clip",
+      "original_clip_id": "group_002__008_clip",
+      "source_image": "split_clip_data/017_bao_feng_yu/group_002/008_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/017_bao_feng_yu/group_002/008_clip/panel_002.png",
+      "source_caption_en": "Medical staff examine the condition of an injured patient lying in a hospital bed.",
+      "target_caption_en": "A caregiver sits by the injured patient's bedside, monitoring their condition through the night.",
+      "persistent_entities": [
+        {
+          "entity_id": "bg_01",
+          "name": "hospital bed",
+          "type": "scene_landmark",
+          "description": "A hospital bed accommodating the injured patient.",
+          "visual_features": [
+            "simple frame",
+            "visible bedding",
+            "situated centrally"
+          ],
+          "expected_target_role": "scene_landmark"
+        },
+        {
+          "entity_id": "char_01",
+          "name": "injured patient",
+          "type": "main_character",
+          "description": "A bandaged injured patient lying in bed.",
+          "visual_features": [
+            "head wrapped with bandages",
+            "stationary figure"
+          ],
+          "expected_target_role": "main_character"
+        }
+      ],
+      "entity_status": "usable_low_entity_count",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nMedical staff examine the condition of an injured patient lying in a hospital bed.\n\nTarget panel description:\nA caregiver sits by the injured patient's bedside, monitoring their condition through the night.\n\nPreserve the following recurring entities from the previous panel:\n1. hospital bed: A hospital bed accommodating the injured patient.. Visual features: simple frame; visible bedding; situated centrally. Expected role in next panel: scene_landmark\n2. injured patient: A bandaged injured patient lying in bed.. Visual features: head wrapped with bandages; stationary figure. Expected role in next panel: main_character\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: A caregiver sits by the injured patient's bedside, monitoring their condition through the night. Keep these shared entities recognizable: hospital bed, injured patient. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/017_bao_feng_yu/group_002/008_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": "Included entity metadata with status=usable_low_entity_count: The analysis of the panels revealed shared structures and objects crucial for consistency evaluation."
+    },
+    {
+      "sample_id": "sample_001439",
+      "clip_id": "009_clip",
+      "original_clip_id": "group_002__009_clip",
+      "source_image": "split_clip_data/017_bao_feng_yu/group_002/009_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/017_bao_feng_yu/group_002/009_clip/panel_002.png",
+      "source_caption_en": "A group of soldiers marches forward with weapons at the ready along a forested path.",
+      "target_caption_en": "The soldiers are standing in a forest, appearing to plan their next course of action.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Lead soldier",
+          "type": "main_character",
+          "description": "A soldier located at the front of the formation, prominently identifiable by their raised weapon and position.",
+          "visual_features": [
+            "military uniform",
+            "holding a weapon",
+            "standing in a forest environment"
+          ],
+          "expected_target_role": "main_character"
+        },
+        {
+          "entity_id": "grp_01",
+          "name": "Soldiers",
+          "type": "crowd",
+          "description": "A group of soldiers following the leading figures, representing the troop.",
+          "visual_features": [
+            "individual soldiers wearing uniforms and holding weaponry",
+            "group formation",
+            "visible in a forest path"
+          ],
+          "expected_target_role": "crowd"
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Forested Path",
+          "type": "scene_landmark",
+          "description": "A surrounding forested area providing the backdrop with visible trees and pathways in both panels.",
+          "visual_features": [
+            "trees",
+            "dirt path",
+            "natural environment"
+          ],
+          "expected_target_role": "background_entity"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA group of soldiers marches forward with weapons at the ready along a forested path.\n\nTarget panel description:\nThe soldiers are standing in a forest, appearing to plan their next course of action.\n\nPreserve the following recurring entities from the previous panel:\n1. Lead soldier: A soldier located at the front of the formation, prominently identifiable by their raised weapon and position.. Visual features: military uniform; holding a weapon; standing in a forest environment. Expected role in next panel: main_character\n2. Soldiers: A group of soldiers following the leading figures, representing the troop.. Visual features: individual soldiers wearing uniforms and holding weaponry; group formation; visible in a forest path. Expected role in next panel: crowd\n3. Forested Path: A surrounding forested area providing the backdrop with visible trees and pathways in both panels.. Visual features: trees; dirt path; natural environment. Expected role in next panel: background_entity\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The soldiers are standing in a forest, appearing to plan their next course of action. Keep these shared entities recognizable: Lead soldier, Soldiers, Forested Path. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/017_bao_feng_yu/group_002/009_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001440",
+      "clip_id": "010_clip",
+      "original_clip_id": "group_002__010_clip",
+      "source_image": "split_clip_data/017_bao_feng_yu/group_002/010_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/017_bao_feng_yu/group_002/010_clip/panel_002.png",
+      "source_caption_en": "Two individuals wave at each other amidst a setting of ruins.",
+      "target_caption_en": "The two individuals embrace warmly, conveying a sense of connection and relief.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Person 1",
+          "type": "main_character",
+          "description": "The individual wearing a cap and boots, standing to the left in the first panel and embracing in the second panel.",
+          "visual_features": [
+            "Wearing cap",
+            "Military-style outfit"
+          ],
+          "expected_target_role": "Protagonist interacting with Person 2"
+        },
+        {
+          "entity_id": "char_02",
+          "name": "Person 2",
+          "type": "main_character",
+          "description": "The individual in a coat, standing to the right in the first panel and embracing Person 1 in the second panel.",
+          "visual_features": [
+            "Wearing coat",
+            "Short hair"
+          ],
+          "expected_target_role": "Protagonist interacting with Person 1"
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Ruined structures",
+          "type": "background_entity",
+          "description": "The remains of buildings visible in the background in both panels.",
+          "visual_features": [
+            "Ruins",
+            "Broken walls"
+          ],
+          "expected_target_role": "Setting backdrop"
+        },
+        {
+          "entity_id": "bg_02",
+          "name": "Fence",
+          "type": "scene_landmark",
+          "description": "The damaged fence visible in the foreground in both panels.",
+          "visual_features": [
+            "Wooden",
+            "Damaged"
+          ],
+          "expected_target_role": "Environmental feature in the setting"
+        },
+        {
+          "entity_id": "bg_03",
+          "name": "Tree stump",
+          "type": "scene_landmark",
+          "description": "The tree stump located near the characters on the right in both panels.",
+          "visual_features": [
+            "Tree stump",
+            "Near ground"
+          ],
+          "expected_target_role": "Environmental detail adding realism"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nTwo individuals wave at each other amidst a setting of ruins.\n\nTarget panel description:\nThe two individuals embrace warmly, conveying a sense of connection and relief.\n\nPreserve the following recurring entities from the previous panel:\n1. Person 1: The individual wearing a cap and boots, standing to the left in the first panel and embracing in the second panel.. Visual features: Wearing cap; Military-style outfit. Expected role in next panel: Protagonist interacting with Person 2\n2. Person 2: The individual in a coat, standing to the right in the first panel and embracing Person 1 in the second panel.. Visual features: Wearing coat; Short hair. Expected role in next panel: Protagonist interacting with Person 1\n3. Ruined structures: The remains of buildings visible in the background in both panels.. Visual features: Ruins; Broken walls. Expected role in next panel: Setting backdrop\n4. Fence: The damaged fence visible in the foreground in both panels.. Visual features: Wooden; Damaged. Expected role in next panel: Environmental feature in the setting\n5. Tree stump: The tree stump located near the characters on the right in both panels.. Visual features: Tree stump; Near ground. Expected role in next panel: Environmental detail adding realism\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The two individuals embrace warmly, conveying a sense of connection and relief. Keep these shared entities recognizable: Person 1, Person 2, Ruined structures, Fence, Tree stump. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/017_bao_feng_yu/group_002/010_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001441",
+      "clip_id": "011_clip",
+      "original_clip_id": "group_002__011_clip",
+      "source_image": "split_clip_data/017_bao_feng_yu/group_002/011_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/017_bao_feng_yu/group_002/011_clip/panel_002.png",
+      "source_caption_en": "Soldiers prepare a large artillery gun while others stand in the background near a wooded area.",
+      "target_caption_en": "A commander addresses a group of soldiers gathered near multiple artillery guns.",
+      "persistent_entities": [
+        {
+          "entity_id": "weapon_01",
+          "name": "large artillery gun",
+          "type": "weapon",
+          "description": "A large artillery gun visible prominently.",
+          "visual_features": [
+            "wheel details",
+            "barrel structure"
+          ],
+          "expected_target_role": "foreground element"
+        },
+        {
+          "entity_id": "grp_01",
+          "name": "soldiers group in background",
+          "type": "crowd",
+          "description": "Group of soldiers assembled in the rear.",
+          "visual_features": [
+            "multiple figures in uniform"
+          ],
+          "expected_target_role": "group element"
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "grass-covered terrain",
+          "type": "scene_landmark",
+          "description": "Grassy field forming part of the setting.",
+          "visual_features": [
+            "short grass",
+            "open ground"
+          ],
+          "expected_target_role": "foreground element"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nSoldiers prepare a large artillery gun while others stand in the background near a wooded area.\n\nTarget panel description:\nA commander addresses a group of soldiers gathered near multiple artillery guns.\n\nPreserve the following recurring entities from the previous panel:\n1. large artillery gun: A large artillery gun visible prominently.. Visual features: wheel details; barrel structure. Expected role in next panel: foreground element\n2. soldiers group in background: Group of soldiers assembled in the rear.. Visual features: multiple figures in uniform. Expected role in next panel: group element\n3. grass-covered terrain: Grassy field forming part of the setting.. Visual features: short grass; open ground. Expected role in next panel: foreground element\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: A commander addresses a group of soldiers gathered near multiple artillery guns. Keep these shared entities recognizable: large artillery gun, soldiers group in background, grass-covered terrain. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/017_bao_feng_yu/group_002/011_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001442",
+      "clip_id": "012_clip",
+      "original_clip_id": "group_002__012_clip",
+      "source_image": "split_clip_data/017_bao_feng_yu/group_002/012_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/017_bao_feng_yu/group_002/012_clip/panel_002.png",
+      "source_caption_en": "An elderly man kneels and speaks to a soldier who is standing near a vehicle.",
+      "target_caption_en": "A uniformed officer is addressing the group and gesturing to the elderly man.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "helmeted soldier",
+          "type": "main_character",
+          "description": "A soldier wearing a helmet and uniform, interacting with other characters.",
+          "visual_features": [
+            "helmet",
+            "uniform"
+          ],
+          "expected_target_role": "participant in key events"
+        },
+        {
+          "entity_id": "char_02",
+          "name": "elderly man",
+          "type": "main_character",
+          "description": "An elderly man with distinctive beard, who appears to interact significantly with the soldier.",
+          "visual_features": [
+            "bearded",
+            "aged appearance"
+          ],
+          "expected_target_role": "participant in key events"
+        },
+        {
+          "entity_id": "obj_01",
+          "name": "cart",
+          "type": "prop",
+          "description": "A wheeled cart or vehicle in the background.",
+          "visual_features": [
+            "wheels",
+            "positioned centrally in both panels"
+          ],
+          "expected_target_role": "background element consistency"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nAn elderly man kneels and speaks to a soldier who is standing near a vehicle.\n\nTarget panel description:\nA uniformed officer is addressing the group and gesturing to the elderly man.\n\nPreserve the following recurring entities from the previous panel:\n1. helmeted soldier: A soldier wearing a helmet and uniform, interacting with other characters.. Visual features: helmet; uniform. Expected role in next panel: participant in key events\n2. elderly man: An elderly man with distinctive beard, who appears to interact significantly with the soldier.. Visual features: bearded; aged appearance. Expected role in next panel: participant in key events\n3. cart: A wheeled cart or vehicle in the background.. Visual features: wheels; positioned centrally in both panels. Expected role in next panel: background element consistency\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: A uniformed officer is addressing the group and gesturing to the elderly man. Keep these shared entities recognizable: helmeted soldier, elderly man, cart. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/017_bao_feng_yu/group_002/012_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001443",
+      "clip_id": "013_clip",
+      "original_clip_id": "group_002__013_clip",
+      "source_image": "split_clip_data/017_bao_feng_yu/group_002/013_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/017_bao_feng_yu/group_002/013_clip/panel_002.png",
+      "source_caption_en": "Soldiers operate a large artillery piece, preparing to fire amidst a battlefield setting with smoke in the background.",
+      "target_caption_en": "The artillery team advances their attack, focused on targets among the ruins of buildings in the battle area.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Commander",
+          "type": "main_character",
+          "description": "The lead soldier giving orders to the team",
+          "visual_features": [
+            "standing posture",
+            "military coat",
+            "directing gesture"
+          ],
+          "expected_target_role": "Coordinate the operations of the artillery team."
+        },
+        {
+          "entity_id": "weapon_01",
+          "name": "Artillery Piece",
+          "type": "weapon",
+          "description": "A large gun operated by the team",
+          "visual_features": [
+            "large setup",
+            "wheels",
+            "angled barrel"
+          ],
+          "expected_target_role": "To serve as the main weapon for the attack."
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Ruined Buildings",
+          "type": "scene_landmark",
+          "description": "Destroyed structures visible in the background",
+          "visual_features": [
+            "debris",
+            "partial walls",
+            "smoke"
+          ],
+          "expected_target_role": "Background setting indicating the battlefield environment."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nSoldiers operate a large artillery piece, preparing to fire amidst a battlefield setting with smoke in the background.\n\nTarget panel description:\nThe artillery team advances their attack, focused on targets among the ruins of buildings in the battle area.\n\nPreserve the following recurring entities from the previous panel:\n1. Commander: The lead soldier giving orders to the team. Visual features: standing posture; military coat; directing gesture. Expected role in next panel: Coordinate the operations of the artillery team.\n2. Artillery Piece: A large gun operated by the team. Visual features: large setup; wheels; angled barrel. Expected role in next panel: To serve as the main weapon for the attack.\n3. Ruined Buildings: Destroyed structures visible in the background. Visual features: debris; partial walls; smoke. Expected role in next panel: Background setting indicating the battlefield environment.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The artillery team advances their attack, focused on targets among the ruins of buildings in the battle area. Keep these shared entities recognizable: Commander, Artillery Piece, Ruined Buildings. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/017_bao_feng_yu/group_002/013_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001444",
+      "clip_id": "014_clip",
+      "original_clip_id": "group_002__014_clip",
+      "source_image": "split_clip_data/017_bao_feng_yu/group_002/014_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/017_bao_feng_yu/group_002/014_clip/panel_002.png",
+      "source_caption_en": "A filming crew is outdoors with equipment, featuring a man holding a script and another standing with a prop rifle.",
+      "target_caption_en": "The filming crew transitions indoors with a woman in costume and a man beside her, preparing for recording.",
+      "persistent_entities": [
+        {
+          "entity_id": "supp_01",
+          "name": "camera operator",
+          "type": "supporting_character",
+          "description": "A man present in both scenes associated with the filming crew.",
+          "visual_features": [
+            "standing posture",
+            "corporate attire"
+          ],
+          "expected_target_role": "supporting_character"
+        },
+        {
+          "entity_id": "obj_01",
+          "name": "filming equipment",
+          "type": "prop",
+          "description": "The filming equipment visible in both panels.",
+          "visual_features": [
+            "large frame",
+            "mechanical design"
+          ],
+          "expected_target_role": "prop"
+        },
+        {
+          "entity_id": "obj_02",
+          "name": "lighting rig",
+          "type": "prop",
+          "description": "Lighting equipment used during the filming.",
+          "visual_features": [
+            "lamp design",
+            "adjustable frame"
+          ],
+          "expected_target_role": "prop"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA filming crew is outdoors with equipment, featuring a man holding a script and another standing with a prop rifle.\n\nTarget panel description:\nThe filming crew transitions indoors with a woman in costume and a man beside her, preparing for recording.\n\nPreserve the following recurring entities from the previous panel:\n1. camera operator: A man present in both scenes associated with the filming crew.. Visual features: standing posture; corporate attire. Expected role in next panel: supporting_character\n2. filming equipment: The filming equipment visible in both panels.. Visual features: large frame; mechanical design. Expected role in next panel: prop\n3. lighting rig: Lighting equipment used during the filming.. Visual features: lamp design; adjustable frame. Expected role in next panel: prop\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The filming crew transitions indoors with a woman in costume and a man beside her, preparing for recording. Keep these shared entities recognizable: camera operator, filming equipment, lighting rig. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/017_bao_feng_yu/group_002/014_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001445",
+      "clip_id": "015_clip",
+      "original_clip_id": "group_002__015_clip",
+      "source_image": "split_clip_data/017_bao_feng_yu/group_002/015_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/017_bao_feng_yu/group_002/015_clip/panel_002.png",
+      "source_caption_en": "A woman stands by a table and looks towards a radio set in a well-furnished room.",
+      "target_caption_en": "The woman sits at the table listening attentively as the radio broadcasts a news update.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "woman",
+          "type": "main_character",
+          "description": "A woman sitting and listening attentively to a radio.",
+          "visual_features": [
+            "hair style",
+            "posture",
+            "clothing style"
+          ],
+          "expected_target_role": "Listener and primary focus."
+        },
+        {
+          "entity_id": "obj_01",
+          "name": "radio",
+          "type": "prop",
+          "description": "A radio set placed prominently on the table.",
+          "visual_features": [
+            "shape",
+            "buttons",
+            "position"
+          ],
+          "expected_target_role": "Central object of focus relating news."
+        },
+        {
+          "entity_id": "obj_02",
+          "name": "table",
+          "type": "prop",
+          "description": "A table holding a radio and other objects.",
+          "visual_features": [
+            "shape",
+            "edges",
+            "placement on table"
+          ],
+          "expected_target_role": "Supporting furniture for radio placement."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA woman stands by a table and looks towards a radio set in a well-furnished room.\n\nTarget panel description:\nThe woman sits at the table listening attentively as the radio broadcasts a news update.\n\nPreserve the following recurring entities from the previous panel:\n1. woman: A woman sitting and listening attentively to a radio.. Visual features: hair style; posture; clothing style. Expected role in next panel: Listener and primary focus.\n2. radio: A radio set placed prominently on the table.. Visual features: shape; buttons; position. Expected role in next panel: Central object of focus relating news.\n3. table: A table holding a radio and other objects.. Visual features: shape; edges; placement on table. Expected role in next panel: Supporting furniture for radio placement.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The woman sits at the table listening attentively as the radio broadcasts a news update. Keep these shared entities recognizable: woman, radio, table. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/017_bao_feng_yu/group_002/015_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    },
+    {
+      "sample_id": "sample_001446",
+      "clip_id": "016_clip",
+      "original_clip_id": "group_002__016_clip",
+      "source_image": "split_clip_data/017_bao_feng_yu/group_002/016_clip/panel_001.png",
+      "target_reference_image": "split_clip_data/017_bao_feng_yu/group_002/016_clip/panel_002.png",
+      "source_caption_en": "A man in uniform carrying a briefcase enters a room where a woman is waiting and reacting to his arrival.",
+      "target_caption_en": "The man and woman embrace in a room while a baby sleeps on a nearby bed, surrounded by household items and a warm atmosphere.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Man in uniform",
+          "type": "main_character",
+          "description": "A man wearing a uniform depicted as entering a room in one panel and embracing another character in the second.",
+          "visual_features": [
+            "wearing a military-style uniform",
+            "carrying a briefcase"
+          ],
+          "expected_target_role": "main_character"
+        },
+        {
+          "entity_id": "supp_01",
+          "name": "Woman",
+          "type": "supporting_character",
+          "description": "A woman waiting for the man in one panel and interacting with him in the next.",
+          "visual_features": [
+            "adult female",
+            "wearing a dress"
+          ],
+          "expected_target_role": "supporting_character"
+        },
+        {
+          "entity_id": "bg_01",
+          "name": "Room",
+          "type": "scene_landmark",
+          "description": "A room setting that includes indoor walls with basic furnishing elements shown in both panels.",
+          "visual_features": [
+            "indoor environment",
+            "walls shown with cross-hatch wallpaper"
+          ],
+          "expected_target_role": "background_entity"
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nA man in uniform carrying a briefcase enters a room where a woman is waiting and reacting to his arrival.\n\nTarget panel description:\nThe man and woman embrace in a room while a baby sleeps on a nearby bed, surrounded by household items and a warm atmosphere.\n\nPreserve the following recurring entities from the previous panel:\n1. Man in uniform: A man wearing a uniform depicted as entering a room in one panel and embracing another character in the second.. Visual features: wearing a military-style uniform; carrying a briefcase. Expected role in next panel: main_character\n2. Woman: A woman waiting for the man in one panel and interacting with him in the next.. Visual features: adult female; wearing a dress. Expected role in next panel: supporting_character\n3. Room: A room setting that includes indoor walls with basic furnishing elements shown in both panels.. Visual features: indoor environment; walls shown with cross-hatch wallpaper. Expected role in next panel: background_entity\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: The man and woman embrace in a room while a baby sleeps on a nearby bed, surrounded by household items and a warm atmosphere. Keep these shared entities recognizable: Man in uniform, Woman, Room. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/017_bao_feng_yu/group_002/016_clip/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    }
+  ]
+}

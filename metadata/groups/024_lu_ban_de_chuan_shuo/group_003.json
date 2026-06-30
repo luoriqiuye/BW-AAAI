@@ -1,0 +1,64 @@
+{
+  "book_name": "024_lu_ban_de_chuan_shuo",
+  "group_id": "group_003",
+  "source_group_dir": "split_clip_data/024_lu_ban_de_chuan_shuo/_vlm_refined_strict_clips/group_003",
+  "group_metadata_path": "metadata/groups/024_lu_ban_de_chuan_shuo/group_003.json",
+  "num_clips": 1,
+  "clips": [
+    {
+      "sample_id": "sample_002234",
+      "clip_id": "clip_001",
+      "original_clip_id": "group_003__clip_001",
+      "source_image": "split_clip_data/024_lu_ban_de_chuan_shuo/_vlm_refined_strict_clips/group_003/clip_001/panel_001.png",
+      "target_reference_image": "split_clip_data/024_lu_ban_de_chuan_shuo/_vlm_refined_strict_clips/group_003/clip_001/panel_002.png",
+      "source_caption_en": "Several individuals work cooperatively to manipulate a saw on a wooden beam placed on a raised platform, while others observe closely.",
+      "target_caption_en": "A group of workers engage with tools to shape and prepare the wooden beam on the platform, with others watching and holding relevant items.",
+      "persistent_entities": [
+        {
+          "entity_id": "char_01",
+          "name": "Character 1",
+          "type": "main_character",
+          "description": "A man working and interacting with the wooden beam.",
+          "visual_features": [
+            "short hair",
+            "wearing robe",
+            "holding a tool"
+          ],
+          "expected_target_role": "Continue working on shaping the beam."
+        },
+        {
+          "entity_id": "supp_01",
+          "name": "Character 2",
+          "type": "supporting_character",
+          "description": "An individual observing the work but not actively engaged.",
+          "visual_features": [
+            "tied hair",
+            "standing position",
+            "observing"
+          ],
+          "expected_target_role": "Continued observer."
+        },
+        {
+          "entity_id": "obj_01",
+          "name": "Wooden beam",
+          "type": "prop",
+          "description": "A wooden beam used in the task of construction or shaping by the workers.",
+          "visual_features": [
+            "long rectangular",
+            "textured surface",
+            "center of activity"
+          ],
+          "expected_target_role": "Remain the main focus of the workers' efforts."
+        }
+      ],
+      "entity_status": "ready",
+      "generation_prompt": "Create the next panel of a black-and-white Chinese lianhuanhua comic.\n\nStyle requirements:\nTraditional black-and-white Chinese comic line-art, clear ink outlines, grayscale shading, hand-drawn narrative illustration style, no color, no photorealism, no 3D render, no modern manga style.\n\nPrevious panel description:\nSeveral individuals work cooperatively to manipulate a saw on a wooden beam placed on a raised platform, while others observe closely.\n\nTarget panel description:\nA group of workers engage with tools to shape and prepare the wooden beam on the platform, with others watching and holding relevant items.\n\nPreserve the following recurring entities from the previous panel:\n1. Character 1: A man working and interacting with the wooden beam.. Visual features: short hair; wearing robe; holding a tool. Expected role in next panel: Continue working on shaping the beam.\n2. Character 2: An individual observing the work but not actively engaged.. Visual features: tied hair; standing position; observing. Expected role in next panel: Continued observer.\n3. Wooden beam: A wooden beam used in the task of construction or shaping by the workers.. Visual features: long rectangular; textured surface; center of activity. Expected role in next panel: Remain the main focus of the workers' efforts.\n\nThe new panel should follow the target panel description while preserving the recurring characters, objects, scene elements, and visual style from the previous panel.\nDo not simply copy the previous panel. Show clear event progression.\n\nImportant:\n- Do not include speech bubbles.\n- Do not include printed captions.\n- Do not include page borders.\n- Use a clean black-and-white comic panel style.\n- Keep the composition readable.\n",
+      "prompt_path": "",
+      "edit_prompt": "Transform the reference comic panel into the next story panel. Target scene: A group of workers engage with tools to shape and prepare the wooden beam on the platform, with others watching and holding relevant items. Keep these shared entities recognizable: Character 1, Character 2, Wooden beam. Preserve black-and-white Chinese lianhuanhua ink line art. Change poses, actions, and composition to show story progression. Do not copy the source panel. No speech bubbles, printed captions, borders, color, or photorealism.",
+      "edit_prompt_path": "split_clip_data/024_lu_ban_de_chuan_shuo/_vlm_refined_strict_clips/group_003/clip_001/edit_prompt.txt",
+      "sample_metadata_path": "",
+      "status": "ready",
+      "notes": ""
+    }
+  ]
+}
